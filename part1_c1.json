@@ -1,0 +1,322 @@
+[
+  {
+    "id": "V1.1",
+    "c": 1,
+    "n": 1,
+    "lvl": "vua",
+    "q": "Một sinh viên có rất nhiều tri thức khoa học về tự nhiên và xã hội từ sách vở, nhưng chưa từng kiểm nghiệm và chưa chuyển hóa thành niềm tin định hướng hành động. Theo kết cấu thế giới quan, các tri thức đó đang ở trạng thái nào?",
+    "opts": [
+      "Đã trở thành lý tưởng — trình độ phát triển cao nhất của thế giới quan cá nhân",
+      "Chưa thực sự gia nhập vào thế giới quan để chỉ dẫn hành động thực tiễn",
+      "Đã tự động cấu thành thế giới quan duy vật biện chứng hoàn chỉnh của sinh viên",
+      "Chỉ có thể chuyển hóa thành thế giới quan tôn giáo nếu được lặp lại nhiều lần"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Tri thức là cơ sở trực tiếp hình thành thế giới quan, nhưng tri thức chỉ gia nhập thế giới quan khi đã được kiểm nghiệm ít nhiều trong thực tiễn và trở thành niềm tin (Giáo trình, tr. 29)."
+  },
+  {
+    "id": "V1.2",
+    "c": 1,
+    "n": 2,
+    "lvl": "kho",
+    "q": "Một nhà khoa học tự nhiên tuyên bố: \"Tôi chỉ làm thực nghiệm trong phòng thí nghiệm, triết học là chuyện viển vông không liên quan đến tôi\". Vận dụng luận điểm của Ph.Ăngghen trong Biện chứng của tự nhiên, nhận xét nào đánh giá đúng thực chất lập trường này?",
+    "opts": [
+      "Nhà khoa học đã thoát khỏi mọi ảnh hưởng của triết học để đạt tới tính khách quan tuyệt đối",
+      "Khoa học thực nghiệm vốn có phương pháp riêng nên hoàn toàn độc lập với mọi loại thế giới quan",
+      "Dù phủ nhận triết học, họ vẫn bị chi phối tự phát bởi thứ triết học tầm thường, thông tục",
+      "Chối bỏ hoàn toàn triết học là điều kiện bắt buộc để tránh rơi vào bệnh giáo điều trong nghiên cứu"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Ph.Ăngghen chỉ rõ: những ai phỉ báng triết học nhiều nhất lại chính là nô lệ của những tàn tích thông tục hóa tồi tệ nhất của các học thuyết triết học; vấn đề chỉ là họ bị chi phối bởi thứ triết học nào (Giáo trình, tr. 32-33)."
+  },
+  {
+    "id": "V1.3",
+    "c": 1,
+    "n": 3,
+    "lvl": "vua",
+    "q": "Khi giải thích các hiện tượng vật lý, một người dựa vào quy luật tự nhiên khách quan, nhưng khi lý giải nguồn gốc đạo đức và lịch sử xã hội lại quy về \"ý chí tối cao\". Lập trường triết học của người này bộc lộ xu hướng nào và xét đến cùng thuộc về đâu?",
+    "opts": [
+      "Nhất nguyên luận duy vật, vì đã thừa nhận tính khách quan của các quy luật trong giới tự nhiên",
+      "Chủ nghĩa duy vật chất phác, vì còn pha trộn giữa quan sát trực quan cảm tính với niềm tin tôn giáo",
+      "Thuyết bất khả tri, vì không khẳng định rõ bản chất thật sự của giới tự nhiên lẫn xã hội loài người",
+      "Nhị nguyên luận, và xét đến cùng xu hướng này vẫn trượt về phía chủ nghĩa duy tâm"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Nhị nguyên luận ở vấn đề này là duy vật nhưng ở vấn đề khác lại duy tâm; xét đến cùng nhị nguyên luận thuộc về chủ nghĩa duy tâm (Giáo trình, tr. 39)."
+  },
+  {
+    "id": "V1.4",
+    "c": 1,
+    "n": 4,
+    "lvl": "kho",
+    "q": "Việc các nhà hóa học tổng hợp nhân tạo thành công các hợp chất hữu cơ phức tạp vốn trước đây chỉ tìm thấy trong cơ thể sinh vật đã trực tiếp bác bỏ luận điểm cốt lõi nào của thuyết bất khả tri theo tinh thần phê phán của Ph.Ăngghen?",
+    "opts": [
+      "Quan niệm về \"vật tự nó\" bất khả tri của Kant thông qua khả năng tự tái tạo đối tượng trong thực tiễn",
+      "Giả thuyết của chủ nghĩa duy vật siêu hình cho rằng mọi vật thể đều cấu tạo từ nguyên tử bất biến không thể phân chia",
+      "Quan niệm của chủ nghĩa duy tâm chủ quan khi phủ nhận hoàn toàn vai trò của giác quan và cảm giác trong nhận thức",
+      "Phương pháp suy lý quy nạp của khoa học tự nhiên cổ điển khi nghiên cứu cấu trúc của thế giới vi mô"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Ph.Ăngghen khẳng định: khi ta tự làm ra hiện tượng từ những điều kiện của nó và bắt nó phục vụ mục đích của ta thì không còn \"vật tự nó\" không thể nắm được của Kant nữa (Giáo trình, tr. 42-43)."
+  },
+  {
+    "id": "V1.5",
+    "c": 1,
+    "n": 5,
+    "lvl": "vua",
+    "q": "Khi đánh giá một chính sách mới, một cán bộ lập luận cứng nhắc: \"Chính sách này hoặc là hoàn toàn đúng, hoặc là hoàn toàn sai, không thể vừa có mặt tích cực vừa tồn tại hạn chế\". Cách lập luận này phản ánh đặc trưng của phương pháp tư duy nào?",
+    "opts": [
+      "Phương pháp tư duy biện chứng tự phát của các nhà tư tưởng thời cổ đại",
+      "Phương pháp phân tích lịch sử - cụ thể trong nhận thức hiện tượng xã hội",
+      "Phương pháp hoài nghi khoa học nhằm kiểm chứng tính đúng đắn của chân lý",
+      "Phương pháp tư duy siêu hình tuyệt đối hóa các ranh giới đối lập"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Tư duy siêu hình chỉ dựa trên những phản đề tuyệt đối \"hoặc là... hoặc là...\", phủ nhận sự tồn tại đồng thời và sự chuyển hóa giữa các mặt đối lập (Giáo trình, tr. 45-46)."
+  },
+  {
+    "id": "V1.6",
+    "c": 1,
+    "n": 6,
+    "lvl": "kho",
+    "q": "Một bài viết cho rằng: \"Triết học Mác thực chất chỉ là phép cộng cơ học giữa chủ nghĩa duy vật của Feuerbach với phép biện chứng của Hegel\". Nhận định đó sai lầm căn bản ở điểm nào?",
+    "opts": [
+      "C.Mác và Ph.Ăngghen đã cải tạo về chất cả hai nguồn lý luận đó thành chỉnh thể thống nhất mới",
+      "C.Mác và Ph.Ăngghen hoàn toàn phủ nhận, không kế thừa bất kỳ hạt nhân hợp lý nào từ Feuerbach và Hegel",
+      "Nguồn gốc lý luận trực tiếp của triết học Mác không phải triết học cổ điển Đức mà là triết học cổ đại Hy Lạp",
+      "Triết học Hegel vốn là phép biện chứng duy vật hoàn bị nên C.Mác chỉ cần giữ nguyên mà không phải cải tạo"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Chủ nghĩa duy vật và phép biện chứng trong triết học Mác đều có sự biến đổi về chất so với nguồn gốc; hiểu như sự lắp ghép cơ học thì sẽ không hiểu được triết học Mác (Giáo trình, tr. 53-54)."
+  },
+  {
+    "id": "V1.7",
+    "c": 1,
+    "n": 7,
+    "lvl": "vua",
+    "q": "Xét trên bình diện nhận thức luận, vì sao ba phát minh lớn trong khoa học tự nhiên nửa đầu thế kỷ XIX (định luật bảo toàn năng lượng, thuyết tế bào, thuyết tiến hóa) lại làm phá sản tư duy siêu hình?",
+    "opts": [
+      "Chúng chứng minh mọi hiện tượng tự nhiên từ vô cơ đến hữu cơ đều chỉ tuân theo định luật cơ học cổ điển",
+      "Chúng vạch ra tính thống nhất vật chất, sự liên hệ, chuyển hóa và phát triển biện chứng trong tự nhiên",
+      "Chúng khẳng định vật chất có thể tự tiêu tan thành năng lượng phi vật chất trong quá trình chuyển hóa",
+      "Chúng thay thế hoàn toàn nhu cầu nghiên cứu triết học bằng các bộ môn khoa học tự nhiên thực nghiệm"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Ba phát minh lớn vạch ra mối liên hệ thống nhất giữa các dạng tồn tại, các hình thức vận động trong tính thống nhất vật chất và tính biện chứng của tự nhiên (Giáo trình, tr. 56)."
+  },
+  {
+    "id": "V1.8",
+    "c": 1,
+    "n": 8,
+    "lvl": "vua",
+    "q": "Luận điểm kinh điển của C.Mác trong Luận cương về Phoiơbắc: \"Các nhà triết học đã chỉ giải thích thế giới bằng nhiều cách khác nhau, song vấn đề là cải tạo thế giới\" đánh dấu bước ngoặt căn bản nào?",
+    "opts": [
+      "Phủ nhận hoàn toàn giá trị của hoạt động nhận thức lý luận, chỉ đề cao hoạt động thực tiễn tự phát hằng ngày",
+      "Khẳng định triết học phải thay thế mọi ngành khoa học cụ thể để trực tiếp sản xuất ra của cải vật chất xã hội",
+      "Chuyển chức năng triết học từ chiêm nghiệm giải thích sang công cụ nhận thức khoa học để cải tạo thế giới",
+      "Chứng minh rằng mọi học thuyết triết học trước C.Mác đều hoàn toàn sai lầm và không có đóng góp lịch sử nào"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Với triết học Mác, triết học không chỉ giải thích thế giới mà còn trở thành công cụ nhận thức khoa học để cải tạo thế giới bằng cách mạng (Giáo trình, tr. 75)."
+  },
+  {
+    "id": "V1.9",
+    "c": 1,
+    "n": 9,
+    "lvl": "kho",
+    "q": "Có ý kiến cho rằng: \"Triết học Mác - Lênin công khai đứng trên lập trường giai cấp công nhân (tính đảng) nên tất yếu sẽ đánh mất tính khách quan, khoa học\". Lập luận phản bác nào sau đây là đúng nhất?",
+    "opts": [
+      "Triết học Mác - Lênin thực chất là học thuyết trung lập đứng trên mọi giai cấp nên hoàn toàn không mang tính đảng",
+      "Trong triết học Mác - Lênin, tính đảng được đặt cao hơn tính khoa học nên có thể bỏ qua những quy luật khách quan",
+      "Tính khoa học của triết học Mác - Lênin chỉ thể hiện ở lĩnh vực tự nhiên, còn tính đảng chỉ thể hiện ở lĩnh vực xã hội",
+      "Lợi ích giai cấp công nhân thống nhất với quy luật phát triển khách quan của lịch sử nên tính đảng thống nhất với tính khoa học"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Ở triết học Mác, tính đảng và tính khoa học thống nhất hữu cơ; càng thể hiện tính đảng duy vật biện chứng triệt để thì càng mang bản chất khoa học và cách mạng sâu sắc (Giáo trình, tr. 76)."
+  },
+  {
+    "id": "V1.10",
+    "c": 1,
+    "n": 10,
+    "lvl": "kho",
+    "q": "Trước cuộc \"khủng hoảng trong vật lý học hiện đại\" cuối thế kỷ XIX đầu thế kỷ XX, V.I.Lênin đã chỉ ra thực chất của cuộc khủng hoảng và lối thoát khoa học duy nhất là gì?",
+    "opts": [
+      "Là khủng hoảng thế giới quan và phương pháp luận; lối thoát là thay duy vật siêu hình bằng duy vật biện chứng",
+      "Là sự sụp đổ tất yếu của bản thân chủ nghĩa duy vật nói chung; lối thoát là thừa nhận thuyết tương đối duy tâm",
+      "Là sự thiếu hụt công cụ đo đạc thực nghiệm vi mô; lối thoát là tách rời hoàn toàn vật lý học khỏi mọi triết học",
+      "Là sự thất bại của phép biện chứng duy vật; lối thoát là quay về củng cố các định luật cơ học cổ điển của Newton"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "V.I.Lênin chỉ rõ thực chất khủng hoảng vật lý học là khủng hoảng thế giới quan, phương pháp luận; con đường thoát là thay CNDV siêu hình bằng CNDV biện chứng (Giáo trình, tr. 85, 124)."
+  },
+  {
+    "id": "V1.11",
+    "c": 1,
+    "n": 11,
+    "lvl": "vua",
+    "q": "Tác phẩm nào được xem là \"di chúc triết học\" của V.I.Lênin, trong đó vạch ra cơ sở khoa học, phương hướng và biện pháp công tác của đảng cộng sản trên mặt trận triết học và giáo dục vô thần khoa học?",
+    "opts": [
+      "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán",
+      "Bút ký triết học và các ghi chép về phép biện chứng",
+      "Bệnh ấu trĩ \"tả khuynh\" trong phong trào cộng sản",
+      "Về tác dụng của chủ nghĩa duy vật chiến đấu"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Tác phẩm Về tác dụng của chủ nghĩa duy vật chiến đấu được coi là di chúc triết học của V.I.Lênin (Giáo trình, tr. 90)."
+  },
+  {
+    "id": "V1.12",
+    "c": 1,
+    "n": 12,
+    "lvl": "vua",
+    "q": "Một địa phương muốn nhanh chóng xóa bỏ ảnh hưởng tiêu cực của tôn giáo nên ban hành mệnh lệnh hành chính cấm đoán toàn bộ sinh hoạt tín ngưỡng. Xét theo phương pháp luận duy vật biện chứng, cách làm này mắc sai lầm gì?",
+    "opts": [
+      "Rơi vào lập trường duy tâm khi dùng ý chí, cấm đoán hành chính thay vì xóa bỏ nguồn gốc vật chất - xã hội",
+      "Rơi vào chủ nghĩa duy vật tầm thường khi quá đề cao điều kiện kinh tế mà coi nhẹ công tác quản lý hành chính",
+      "Vận dụng triệt để lập trường duy vật biện chứng nhưng còn thiếu những biện pháp chế tài cưỡng chế mạnh hơn nữa",
+      "Thực hiện đúng nguyên tắc kết hợp giữa tôn trọng tự do tín ngưỡng với xây dựng đời sống văn hóa tiến bộ"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Dùng ý chí, cấm đoán hành chính để loại trừ tôn giáo là lập trường duy tâm; lập trường duy vật đòi hỏi tôn trọng tự do tín ngưỡng đồng thời xóa bỏ nguồn gốc xã hội như áp bức, bất công (Giáo trình, tr. 104-105)."
+  },
+  {
+    "id": "V1.13",
+    "c": 1,
+    "n": 13,
+    "lvl": "kho",
+    "q": "Một doanh nghiệp gặp khủng hoảng chiến lược nhưng ban lãnh đạo cho rằng không cần giải quyết quan điểm định hướng chung, cứ gặp sự cố cụ thể nào thì xử lý tình thế ngay lúc đó. Vận dụng lời cảnh báo của V.I.Lênin về quan hệ giữa vấn đề chung và riêng, hệ quả tất yếu là gì?",
+    "opts": [
+      "Giúp tiết kiệm nguồn lực đáng kể vì tránh sa vào những vấn đề lý luận trừu tượng ít gắn với hoạt động sản xuất",
+      "Sẽ mù quáng \"vấp phải\" vấn đề chung một cách không tự giác, đưa chính sách đến dao động và mất nguyên tắc",
+      "Giúp tổ chức nhanh chóng phát hiện quy luật khách quan thông qua việc tích lũy các kinh nghiệm xử lý sự cố rời rạc",
+      "Chỉ gây ảnh hưởng nhẹ trong dài hạn chứ không tác động tiêu cực đến tính nhất quán của từng quyết sách cụ thể"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "V.I.Lênin chỉ rõ: người nào bắt tay vào vấn đề riêng trước khi giải quyết vấn đề chung sẽ không tránh khỏi \"vấp phải\" vấn đề chung một cách không tự giác, đưa chính sách đến dao động tồi tệ và mất nguyên tắc (Giáo trình, tr. 106)."
+  },
+  {
+    "id": "V1.14",
+    "c": 1,
+    "n": 14,
+    "lvl": "vua",
+    "q": "Một nhà quản lý tin rằng chỉ cần học thuộc lòng các nguyên lý của triết học Mác - Lênin thì tự khắc có ngay đáp án cho mọi bài toán kinh doanh cụ thể mà không cần khảo sát thị trường hay tri thức chuyên ngành. Sai lầm này thuộc thái cực nào?",
+    "opts": [
+      "Chủ nghĩa kinh nghiệm hẹp hòi do xem thường vai trò định hướng thế giới quan của lý luận triết học",
+      "Thuyết hoài nghi khoa học do không tin vào khả năng nhận thức các quy luật kinh tế của con người",
+      "Chủ nghĩa giáo điều do tuyệt đối hóa triết học thành \"chìa khóa vạn năng\" và áp dụng máy móc",
+      "Chủ nghĩa duy vật chất phác do đồng nhất tri thức triết học trừu tượng với cảm giác trực quan bề ngoài"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Triết học không phải \"đơn thuốc vạn năng\"; tuyệt đối hóa vai trò của triết học mà bỏ qua tình hình cụ thể và tri thức chuyên ngành sẽ sa vào chủ nghĩa giáo điều, máy móc (Giáo trình, tr. 101, 108-109)."
+  },
+  {
+    "id": "V1.15",
+    "c": 1,
+    "n": 15,
+    "lvl": "kho",
+    "q": "Theo tinh thần V.I.Lênin được trình bày trong Giáo trình, để vận dụng đúng đắn mỗi nguyên lý chung của triết học Mác - Lênin vào thực tiễn mà không rơi vào máy móc, cần xem xét nguyên lý đó theo bộ ba yêu cầu nào?",
+    "opts": [
+      "Theo ý chí chủ quan của chủ thể; theo mô hình chuẩn hóa quốc tế; và tách rời hẳn các nguyên lý khác",
+      "Theo lập trường duy tâm khách quan; gắn với các tín điều cố định; và loại trừ mọi biến đổi ngẫu nhiên",
+      "Theo quy luật cơ học cổ điển; gắn với phương pháp cô lập đối tượng; và giữ nguyên mọi hình thức áp dụng cũ",
+      "Theo quan điểm lịch sử; gắn liền với những nguyên lý khác; và gắn với kinh nghiệm cụ thể của lịch sử"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "V.I.Lênin nhấn mạnh mỗi nguyên lý chung phải được xem xét: (a) theo quan điểm lịch sử; (b) gắn liền với những nguyên lý khác; (c) gắn liền với kinh nghiệm cụ thể của lịch sử (Giáo trình, tr. 109)."
+  },
+  {
+    "id": "V1.16",
+    "c": 1,
+    "n": 16,
+    "lvl": "vua",
+    "q": "Tại sao sự kết hợp giữa triết học Mác - Lênin với phong trào công nhân đã tạo ra bước chuyển biến về chất đối với phong trào công nhân?",
+    "opts": [
+      "Đưa phong trào công nhân từ trình độ tự phát lên trình độ tự giác trong thực hiện sứ mệnh lịch sử",
+      "Giúp giai cấp công nhân từ bỏ hoàn toàn đấu tranh chính trị để tập trung thuần túy vào đấu tranh kinh tế",
+      "Giúp giai cấp công nhân hòa giải triệt để mọi mâu thuẫn lợi ích với giai cấp tư sản mà không cần cách mạng",
+      "Biến toàn bộ công nhân sản xuất trở thành các nhà nghiên cứu lý luận chuyên nghiệp thay vì lao động nhà máy"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Sự kết hợp nhuần nhuyễn giữa lý luận chủ nghĩa Mác với phong trào công nhân tạo bước chuyển biến về chất từ tự phát lên tự giác (Giáo trình, tr. 76)."
+  },
+  {
+    "id": "V1.17",
+    "c": 1,
+    "n": 17,
+    "lvl": "kho",
+    "q": "C.Mác và Ph.Ăngghen viết trong Hệ tư tưởng Đức: \"Chủ nghĩa cộng sản không phải là một trạng thái cần phải sáng tạo ra, không phải là một lý tưởng mà hiện thực phải khuôn theo. Chúng ta gọi chủ nghĩa cộng sản là một phong trào hiện thực...\". Luận điểm này gợi mở bài học gì cho xây dựng chủ nghĩa xã hội ở Việt Nam?",
+    "opts": [
+      "Có thể sao chép nguyên mẫu một mô hình đã định sẵn từ bên ngoài rồi ép thực tiễn trong nước khuôn theo",
+      "Phải xuất phát từ điểm xuất phát và thực tiễn sinh động của đất nước để tìm hình thức, bước đi thích hợp",
+      "Không cần định hướng lý tưởng lâu dài, chỉ cần để nền kinh tế thị trường vận động hoàn toàn tự phát không điều tiết",
+      "Phải xóa bỏ ngay lập tức mọi yếu tố cũ bằng mệnh lệnh hành chính để đạt tới trạng thái lý tưởng tức thì"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Thực hiện lý tưởng cộng sản với mục tiêu, con đường và bước đi nào phải tùy thuộc vào điểm xuất phát và chỉ qua phong trào thực tiễn mới tìm ra hình thức thích hợp (Giáo trình, tr. 68)."
+  },
+  {
+    "id": "V1.18",
+    "c": 1,
+    "n": 18,
+    "lvl": "vua",
+    "q": "Nhìn từ phương pháp luận của triết học Mác - Lênin trong bối cảnh thế kỷ XXI, thực chất của xu thế toàn cầu hóa hiện nay cần được nhận thức như thế nào cho đúng?",
+    "opts": [
+      "Là quá trình thuần túy tích cực, tự động xóa bỏ mọi chênh lệch và bất bình đẳng giữa các nhóm quốc gia",
+      "Là một âm mưu hoàn toàn tiêu cực nên các nước đang phát triển cần đóng cửa, tách biệt hoàn toàn để tự vệ",
+      "Là quá trình phức tạp, đầy mâu thuẫn, vừa chứa đựng thời cơ lẫn thách thức và cuộc đấu tranh giữa các lực lượng",
+      "Là hiện tượng nhất thời chỉ diễn ra trong lĩnh vực giao lưu văn hóa mà không ảnh hưởng đến nền sản xuất vật chất"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Toàn cầu hóa làm tăng mạnh mối liên hệ, phụ thuộc lẫn nhau; là quá trình phức tạp, đầy mâu thuẫn, chứa đựng cả tích cực và tiêu cực, cả thời cơ và thách thức (Giáo trình, tr. 111)."
+  },
+  {
+    "id": "V1.19",
+    "c": 1,
+    "n": 19,
+    "lvl": "kho",
+    "q": "Trong sự nghiệp đổi mới ở Việt Nam, trên cơ sở vận dụng phương pháp luận của triết học Mác - Lênin, mối quan hệ nào được Giáo trình xác định là \"mối quan hệ cốt lõi, mang tính nền tảng cho việc giải quyết các mối quan hệ khác\"?",
+    "opts": [
+      "Mối quan hệ giữa tăng trưởng kinh tế ngắn hạn và phát triển văn hóa nghệ thuật truyền thống",
+      "Mối quan hệ giữa xu thế khu vực hóa quốc tế và bảo tồn bản sắc riêng của từng cộng đồng",
+      "Mối quan hệ giữa nghiên cứu khoa học cơ bản thuần túy và triển khai khoa học ứng dụng",
+      "Mối quan hệ giữa đổi mới kinh tế và đổi mới chính trị"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Dựa trên phương pháp luận triết học Mác - Lênin, ta giải quyết tốt các mối quan hệ cơ bản của đổi mới, trong đó mối quan hệ giữa đổi mới kinh tế và đổi mới chính trị là cốt lõi, nền tảng (Giáo trình, tr. 115)."
+  },
+  {
+    "id": "V1.20",
+    "c": 1,
+    "n": 20,
+    "lvl": "vua",
+    "q": "Trong lịch sử tư tưởng triết học, vì sao sự ra đời của chủ nghĩa duy vật lịch sử được đánh giá là \"nội dung chủ yếu của bước ngoặt cách mạng trong triết học\" do C.Mác và Ph.Ăngghen thực hiện?",
+    "opts": [
+      "Mở rộng chủ nghĩa duy vật từ giới tự nhiên sang lịch sử xã hội, khắc phục quan niệm duy tâm về xã hội",
+      "Lần đầu tiên trong lịch sử các nhà triết học thừa nhận giới tự nhiên tồn tại khách quan độc lập với thần linh",
+      "Chứng minh lịch sử xã hội loài người vận động hoàn toàn giống với các quy luật cơ học và sinh học tự nhiên",
+      "Khẳng định ý thức xã hội hoàn toàn thụ động và không có vai trò tác động trở lại đời sống vật chất xã hội"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Các nhà duy vật trước Mác chỉ duy vật về tự nhiên, vẫn duy tâm về xã hội; C.Mác và Ph.Ăngghen mở rộng CNDVBC sang nhận thức xã hội, tạo nên chủ nghĩa duy vật lịch sử hoàn bị (Giáo trình, tr. 73-74)."
+  }
+]

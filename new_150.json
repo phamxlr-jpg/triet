@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "V1.1",
+    "c": 1,
+    "n": 1,
+    "lvl": "vua",
+    "q": "Một sinh viên có rất nhiều tri thức khoa học về tự nhiên và xã hội từ sách vở, nhưng chưa từng kiểm nghiệm và chưa chuyển hóa thành niềm tin định hướng hành động. Theo kết cấu thế giới quan, các tri thức đó đang ở trạng thái nào?",
+    "opts": [
+      "Đã trở thành lý tưởng — trình độ phát triển cao nhất của thế giới quan cá nhân",
+      "Chưa thực sự gia nhập vào thế giới quan để chỉ dẫn hành động thực tiễn",
+      "Đã tự động cấu thành thế giới quan duy vật biện chứng hoàn chỉnh của sinh viên",
+      "Chỉ có thể chuyển hóa thành thế giới quan tôn giáo nếu được lặp lại nhiều lần"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Tri thức là cơ sở trực tiếp hình thành thế giới quan, nhưng tri thức chỉ gia nhập thế giới quan khi đã được kiểm nghiệm ít nhiều trong thực tiễn và trở thành niềm tin (Giáo trình, tr. 29)."
+  },
+  {
+    "id": "V1.2",
+    "c": 1,
+    "n": 2,
+    "lvl": "kho",
+    "q": "Một nhà khoa học tự nhiên tuyên bố: \"Tôi chỉ làm thực nghiệm trong phòng thí nghiệm, triết học là chuyện viển vông không liên quan đến tôi\". Vận dụng luận điểm của Ph.Ăngghen trong Biện chứng của tự nhiên, nhận xét nào đánh giá đúng thực chất lập trường này?",
+    "opts": [
+      "Nhà khoa học đã thoát khỏi mọi ảnh hưởng của triết học để đạt tới tính khách quan tuyệt đối",
+      "Khoa học thực nghiệm vốn có phương pháp riêng nên hoàn toàn độc lập với mọi loại thế giới quan",
+      "Dù phủ nhận triết học, họ vẫn bị chi phối tự phát bởi thứ triết học tầm thường, thông tục",
+      "Chối bỏ hoàn toàn triết học là điều kiện bắt buộc để tránh rơi vào bệnh giáo điều trong nghiên cứu"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Ph.Ăngghen chỉ rõ: những ai phỉ báng triết học nhiều nhất lại chính là nô lệ của những tàn tích thông tục hóa tồi tệ nhất của các học thuyết triết học; vấn đề chỉ là họ bị chi phối bởi thứ triết học nào (Giáo trình, tr. 32-33)."
+  },
+  {
+    "id": "V1.3",
+    "c": 1,
+    "n": 3,
+    "lvl": "vua",
+    "q": "Khi giải thích các hiện tượng vật lý, một người dựa vào quy luật tự nhiên khách quan, nhưng khi lý giải nguồn gốc đạo đức và lịch sử xã hội lại quy về \"ý chí tối cao\". Lập trường triết học của người này bộc lộ xu hướng nào và xét đến cùng thuộc về đâu?",
+    "opts": [
+      "Nhất nguyên luận duy vật, vì đã thừa nhận tính khách quan của các quy luật trong giới tự nhiên",
+      "Chủ nghĩa duy vật chất phác, vì còn pha trộn giữa quan sát trực quan cảm tính với niềm tin tôn giáo",
+      "Thuyết bất khả tri, vì không khẳng định rõ bản chất thật sự của giới tự nhiên lẫn xã hội loài người",
+      "Nhị nguyên luận, và xét đến cùng xu hướng này vẫn trượt về phía chủ nghĩa duy tâm"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Nhị nguyên luận ở vấn đề này là duy vật nhưng ở vấn đề khác lại duy tâm; xét đến cùng nhị nguyên luận thuộc về chủ nghĩa duy tâm (Giáo trình, tr. 39)."
+  },
+  {
+    "id": "V1.4",
+    "c": 1,
+    "n": 4,
+    "lvl": "kho",
+    "q": "Việc các nhà hóa học tổng hợp nhân tạo thành công các hợp chất hữu cơ phức tạp vốn trước đây chỉ tìm thấy trong cơ thể sinh vật đã trực tiếp bác bỏ luận điểm cốt lõi nào của thuyết bất khả tri theo tinh thần phê phán của Ph.Ăngghen?",
+    "opts": [
+      "Quan niệm về \"vật tự nó\" bất khả tri của Kant thông qua khả năng tự tái tạo đối tượng trong thực tiễn",
+      "Giả thuyết của chủ nghĩa duy vật siêu hình cho rằng mọi vật thể đều cấu tạo từ nguyên tử bất biến không thể phân chia",
+      "Quan niệm của chủ nghĩa duy tâm chủ quan khi phủ nhận hoàn toàn vai trò của giác quan và cảm giác trong nhận thức",
+      "Phương pháp suy lý quy nạp của khoa học tự nhiên cổ điển khi nghiên cứu cấu trúc của thế giới vi mô"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Ph.Ăngghen khẳng định: khi ta tự làm ra hiện tượng từ những điều kiện của nó và bắt nó phục vụ mục đích của ta thì không còn \"vật tự nó\" không thể nắm được của Kant nữa (Giáo trình, tr. 42-43)."
+  },
+  {
+    "id": "V1.5",
+    "c": 1,
+    "n": 5,
+    "lvl": "vua",
+    "q": "Khi đánh giá một chính sách mới, một cán bộ lập luận cứng nhắc: \"Chính sách này hoặc là hoàn toàn đúng, hoặc là hoàn toàn sai, không thể vừa có mặt tích cực vừa tồn tại hạn chế\". Cách lập luận này phản ánh đặc trưng của phương pháp tư duy nào?",
+    "opts": [
+      "Phương pháp tư duy biện chứng tự phát của các nhà tư tưởng thời cổ đại",
+      "Phương pháp phân tích lịch sử - cụ thể trong nhận thức hiện tượng xã hội",
+      "Phương pháp hoài nghi khoa học nhằm kiểm chứng tính đúng đắn của chân lý",
+      "Phương pháp tư duy siêu hình tuyệt đối hóa các ranh giới đối lập"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Tư duy siêu hình chỉ dựa trên những phản đề tuyệt đối \"hoặc là... hoặc là...\", phủ nhận sự tồn tại đồng thời và sự chuyển hóa giữa các mặt đối lập (Giáo trình, tr. 45-46)."
+  },
+  {
+    "id": "V1.6",
+    "c": 1,
+    "n": 6,
+    "lvl": "kho",
+    "q": "Một bài viết cho rằng: \"Triết học Mác thực chất chỉ là phép cộng cơ học giữa chủ nghĩa duy vật của Feuerbach với phép biện chứng của Hegel\". Nhận định đó sai lầm căn bản ở điểm nào?",
+    "opts": [
+      "C.Mác và Ph.Ăngghen đã cải tạo về chất cả hai nguồn lý luận đó thành chỉnh thể thống nhất mới",
+      "C.Mác và Ph.Ăngghen hoàn toàn phủ nhận, không kế thừa bất kỳ hạt nhân hợp lý nào từ Feuerbach và Hegel",
+      "Nguồn gốc lý luận trực tiếp của triết học Mác không phải triết học cổ điển Đức mà là triết học cổ đại Hy Lạp",
+      "Triết học Hegel vốn là phép biện chứng duy vật hoàn bị nên C.Mác chỉ cần giữ nguyên mà không phải cải tạo"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Chủ nghĩa duy vật và phép biện chứng trong triết học Mác đều có sự biến đổi về chất so với nguồn gốc; hiểu như sự lắp ghép cơ học thì sẽ không hiểu được triết học Mác (Giáo trình, tr. 53-54)."
+  },
+  {
+    "id": "V1.7",
+    "c": 1,
+    "n": 7,
+    "lvl": "vua",
+    "q": "Xét trên bình diện nhận thức luận, vì sao ba phát minh lớn trong khoa học tự nhiên nửa đầu thế kỷ XIX (định luật bảo toàn năng lượng, thuyết tế bào, thuyết tiến hóa) lại làm phá sản tư duy siêu hình?",
+    "opts": [
+      "Chúng chứng minh mọi hiện tượng tự nhiên từ vô cơ đến hữu cơ đều chỉ tuân theo định luật cơ học cổ điển",
+      "Chúng vạch ra tính thống nhất vật chất, sự liên hệ, chuyển hóa và phát triển biện chứng trong tự nhiên",
+      "Chúng khẳng định vật chất có thể tự tiêu tan thành năng lượng phi vật chất trong quá trình chuyển hóa",
+      "Chúng thay thế hoàn toàn nhu cầu nghiên cứu triết học bằng các bộ môn khoa học tự nhiên thực nghiệm"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Ba phát minh lớn vạch ra mối liên hệ thống nhất giữa các dạng tồn tại, các hình thức vận động trong tính thống nhất vật chất và tính biện chứng của tự nhiên (Giáo trình, tr. 56)."
+  },
+  {
+    "id": "V1.8",
+    "c": 1,
+    "n": 8,
+    "lvl": "vua",
+    "q": "Luận điểm kinh điển của C.Mác trong Luận cương về Phoiơbắc: \"Các nhà triết học đã chỉ giải thích thế giới bằng nhiều cách khác nhau, song vấn đề là cải tạo thế giới\" đánh dấu bước ngoặt căn bản nào?",
+    "opts": [
+      "Phủ nhận hoàn toàn giá trị của hoạt động nhận thức lý luận, chỉ đề cao hoạt động thực tiễn tự phát hằng ngày",
+      "Khẳng định triết học phải thay thế mọi ngành khoa học cụ thể để trực tiếp sản xuất ra của cải vật chất xã hội",
+      "Chuyển chức năng triết học từ chiêm nghiệm giải thích sang công cụ nhận thức khoa học để cải tạo thế giới",
+      "Chứng minh rằng mọi học thuyết triết học trước C.Mác đều hoàn toàn sai lầm và không có đóng góp lịch sử nào"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Với triết học Mác, triết học không chỉ giải thích thế giới mà còn trở thành công cụ nhận thức khoa học để cải tạo thế giới bằng cách mạng (Giáo trình, tr. 75)."
+  },
+  {
+    "id": "V1.9",
+    "c": 1,
+    "n": 9,
+    "lvl": "kho",
+    "q": "Có ý kiến cho rằng: \"Triết học Mác - Lênin công khai đứng trên lập trường giai cấp công nhân (tính đảng) nên tất yếu sẽ đánh mất tính khách quan, khoa học\". Lập luận phản bác nào sau đây là đúng nhất?",
+    "opts": [
+      "Triết học Mác - Lênin thực chất là học thuyết trung lập đứng trên mọi giai cấp nên hoàn toàn không mang tính đảng",
+      "Trong triết học Mác - Lênin, tính đảng được đặt cao hơn tính khoa học nên có thể bỏ qua những quy luật khách quan",
+      "Tính khoa học của triết học Mác - Lênin chỉ thể hiện ở lĩnh vực tự nhiên, còn tính đảng chỉ thể hiện ở lĩnh vực xã hội",
+      "Lợi ích giai cấp công nhân thống nhất với quy luật phát triển khách quan của lịch sử nên tính đảng thống nhất với tính khoa học"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Ở triết học Mác, tính đảng và tính khoa học thống nhất hữu cơ; càng thể hiện tính đảng duy vật biện chứng triệt để thì càng mang bản chất khoa học và cách mạng sâu sắc (Giáo trình, tr. 76)."
+  },
+  {
+    "id": "V1.10",
+    "c": 1,
+    "n": 10,
+    "lvl": "kho",
+    "q": "Trước cuộc \"khủng hoảng trong vật lý học hiện đại\" cuối thế kỷ XIX đầu thế kỷ XX, V.I.Lênin đã chỉ ra thực chất của cuộc khủng hoảng và lối thoát khoa học duy nhất là gì?",
+    "opts": [
+      "Là khủng hoảng thế giới quan và phương pháp luận; lối thoát là thay duy vật siêu hình bằng duy vật biện chứng",
+      "Là sự sụp đổ tất yếu của bản thân chủ nghĩa duy vật nói chung; lối thoát là thừa nhận thuyết tương đối duy tâm",
+      "Là sự thiếu hụt công cụ đo đạc thực nghiệm vi mô; lối thoát là tách rời hoàn toàn vật lý học khỏi mọi triết học",
+      "Là sự thất bại của phép biện chứng duy vật; lối thoát là quay về củng cố các định luật cơ học cổ điển của Newton"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "V.I.Lênin chỉ rõ thực chất khủng hoảng vật lý học là khủng hoảng thế giới quan, phương pháp luận; con đường thoát là thay CNDV siêu hình bằng CNDV biện chứng (Giáo trình, tr. 85, 124)."
+  },
+  {
+    "id": "V1.11",
+    "c": 1,
+    "n": 11,
+    "lvl": "vua",
+    "q": "Tác phẩm nào được xem là \"di chúc triết học\" của V.I.Lênin, trong đó vạch ra cơ sở khoa học, phương hướng và biện pháp công tác của đảng cộng sản trên mặt trận triết học và giáo dục vô thần khoa học?",
+    "opts": [
+      "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán",
+      "Bút ký triết học và các ghi chép về phép biện chứng",
+      "Bệnh ấu trĩ \"tả khuynh\" trong phong trào cộng sản",
+      "Về tác dụng của chủ nghĩa duy vật chiến đấu"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Tác phẩm Về tác dụng của chủ nghĩa duy vật chiến đấu được coi là di chúc triết học của V.I.Lênin (Giáo trình, tr. 90)."
+  },
+  {
+    "id": "V1.12",
+    "c": 1,
+    "n": 12,
+    "lvl": "vua",
+    "q": "Một địa phương muốn nhanh chóng xóa bỏ ảnh hưởng tiêu cực của tôn giáo nên ban hành mệnh lệnh hành chính cấm đoán toàn bộ sinh hoạt tín ngưỡng. Xét theo phương pháp luận duy vật biện chứng, cách làm này mắc sai lầm gì?",
+    "opts": [
+      "Rơi vào lập trường duy tâm khi dùng ý chí, cấm đoán hành chính thay vì xóa bỏ nguồn gốc vật chất - xã hội",
+      "Rơi vào chủ nghĩa duy vật tầm thường khi quá đề cao điều kiện kinh tế mà coi nhẹ công tác quản lý hành chính",
+      "Vận dụng triệt để lập trường duy vật biện chứng nhưng còn thiếu những biện pháp chế tài cưỡng chế mạnh hơn nữa",
+      "Thực hiện đúng nguyên tắc kết hợp giữa tôn trọng tự do tín ngưỡng với xây dựng đời sống văn hóa tiến bộ"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Dùng ý chí, cấm đoán hành chính để loại trừ tôn giáo là lập trường duy tâm; lập trường duy vật đòi hỏi tôn trọng tự do tín ngưỡng đồng thời xóa bỏ nguồn gốc xã hội như áp bức, bất công (Giáo trình, tr. 104-105)."
+  },
+  {
+    "id": "V1.13",
+    "c": 1,
+    "n": 13,
+    "lvl": "kho",
+    "q": "Một doanh nghiệp gặp khủng hoảng chiến lược nhưng ban lãnh đạo cho rằng không cần giải quyết quan điểm định hướng chung, cứ gặp sự cố cụ thể nào thì xử lý tình thế ngay lúc đó. Vận dụng lời cảnh báo của V.I.Lênin về quan hệ giữa vấn đề chung và riêng, hệ quả tất yếu là gì?",
+    "opts": [
+      "Giúp tiết kiệm nguồn lực đáng kể vì tránh sa vào những vấn đề lý luận trừu tượng ít gắn với hoạt động sản xuất",
+      "Sẽ mù quáng \"vấp phải\" vấn đề chung một cách không tự giác, đưa chính sách đến dao động và mất nguyên tắc",
+      "Giúp tổ chức nhanh chóng phát hiện quy luật khách quan thông qua việc tích lũy các kinh nghiệm xử lý sự cố rời rạc",
+      "Chỉ gây ảnh hưởng nhẹ trong dài hạn chứ không tác động tiêu cực đến tính nhất quán của từng quyết sách cụ thể"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "V.I.Lênin chỉ rõ: người nào bắt tay vào vấn đề riêng trước khi giải quyết vấn đề chung sẽ không tránh khỏi \"vấp phải\" vấn đề chung một cách không tự giác, đưa chính sách đến dao động tồi tệ và mất nguyên tắc (Giáo trình, tr. 106)."
+  },
+  {
+    "id": "V1.14",
+    "c": 1,
+    "n": 14,
+    "lvl": "vua",
+    "q": "Một nhà quản lý tin rằng chỉ cần học thuộc lòng các nguyên lý của triết học Mác - Lênin thì tự khắc có ngay đáp án cho mọi bài toán kinh doanh cụ thể mà không cần khảo sát thị trường hay tri thức chuyên ngành. Sai lầm này thuộc thái cực nào?",
+    "opts": [
+      "Chủ nghĩa kinh nghiệm hẹp hòi do xem thường vai trò định hướng thế giới quan của lý luận triết học",
+      "Thuyết hoài nghi khoa học do không tin vào khả năng nhận thức các quy luật kinh tế của con người",
+      "Chủ nghĩa giáo điều do tuyệt đối hóa triết học thành \"chìa khóa vạn năng\" và áp dụng máy móc",
+      "Chủ nghĩa duy vật chất phác do đồng nhất tri thức triết học trừu tượng với cảm giác trực quan bề ngoài"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Triết học không phải \"đơn thuốc vạn năng\"; tuyệt đối hóa vai trò của triết học mà bỏ qua tình hình cụ thể và tri thức chuyên ngành sẽ sa vào chủ nghĩa giáo điều, máy móc (Giáo trình, tr. 101, 108-109)."
+  },
+  {
+    "id": "V1.15",
+    "c": 1,
+    "n": 15,
+    "lvl": "kho",
+    "q": "Theo tinh thần V.I.Lênin được trình bày trong Giáo trình, để vận dụng đúng đắn mỗi nguyên lý chung của triết học Mác - Lênin vào thực tiễn mà không rơi vào máy móc, cần xem xét nguyên lý đó theo bộ ba yêu cầu nào?",
+    "opts": [
+      "Theo ý chí chủ quan của chủ thể; theo mô hình chuẩn hóa quốc tế; và tách rời hẳn các nguyên lý khác",
+      "Theo lập trường duy tâm khách quan; gắn với các tín điều cố định; và loại trừ mọi biến đổi ngẫu nhiên",
+      "Theo quy luật cơ học cổ điển; gắn với phương pháp cô lập đối tượng; và giữ nguyên mọi hình thức áp dụng cũ",
+      "Theo quan điểm lịch sử; gắn liền với những nguyên lý khác; và gắn với kinh nghiệm cụ thể của lịch sử"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "V.I.Lênin nhấn mạnh mỗi nguyên lý chung phải được xem xét: (a) theo quan điểm lịch sử; (b) gắn liền với những nguyên lý khác; (c) gắn liền với kinh nghiệm cụ thể của lịch sử (Giáo trình, tr. 109)."
+  },
+  {
+    "id": "V1.16",
+    "c": 1,
+    "n": 16,
+    "lvl": "vua",
+    "q": "Tại sao sự kết hợp giữa triết học Mác - Lênin với phong trào công nhân đã tạo ra bước chuyển biến về chất đối với phong trào công nhân?",
+    "opts": [
+      "Đưa phong trào công nhân từ trình độ tự phát lên trình độ tự giác trong thực hiện sứ mệnh lịch sử",
+      "Giúp giai cấp công nhân từ bỏ hoàn toàn đấu tranh chính trị để tập trung thuần túy vào đấu tranh kinh tế",
+      "Giúp giai cấp công nhân hòa giải triệt để mọi mâu thuẫn lợi ích với giai cấp tư sản mà không cần cách mạng",
+      "Biến toàn bộ công nhân sản xuất trở thành các nhà nghiên cứu lý luận chuyên nghiệp thay vì lao động nhà máy"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Sự kết hợp nhuần nhuyễn giữa lý luận chủ nghĩa Mác với phong trào công nhân tạo bước chuyển biến về chất từ tự phát lên tự giác (Giáo trình, tr. 76)."
+  },
+  {
+    "id": "V1.17",
+    "c": 1,
+    "n": 17,
+    "lvl": "kho",
+    "q": "C.Mác và Ph.Ăngghen viết trong Hệ tư tưởng Đức: \"Chủ nghĩa cộng sản không phải là một trạng thái cần phải sáng tạo ra, không phải là một lý tưởng mà hiện thực phải khuôn theo. Chúng ta gọi chủ nghĩa cộng sản là một phong trào hiện thực...\". Luận điểm này gợi mở bài học gì cho xây dựng chủ nghĩa xã hội ở Việt Nam?",
+    "opts": [
+      "Có thể sao chép nguyên mẫu một mô hình đã định sẵn từ bên ngoài rồi ép thực tiễn trong nước khuôn theo",
+      "Phải xuất phát từ điểm xuất phát và thực tiễn sinh động của đất nước để tìm hình thức, bước đi thích hợp",
+      "Không cần định hướng lý tưởng lâu dài, chỉ cần để nền kinh tế thị trường vận động hoàn toàn tự phát không điều tiết",
+      "Phải xóa bỏ ngay lập tức mọi yếu tố cũ bằng mệnh lệnh hành chính để đạt tới trạng thái lý tưởng tức thì"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Thực hiện lý tưởng cộng sản với mục tiêu, con đường và bước đi nào phải tùy thuộc vào điểm xuất phát và chỉ qua phong trào thực tiễn mới tìm ra hình thức thích hợp (Giáo trình, tr. 68)."
+  },
+  {
+    "id": "V1.18",
+    "c": 1,
+    "n": 18,
+    "lvl": "vua",
+    "q": "Nhìn từ phương pháp luận của triết học Mác - Lênin trong bối cảnh thế kỷ XXI, thực chất của xu thế toàn cầu hóa hiện nay cần được nhận thức như thế nào cho đúng?",
+    "opts": [
+      "Là quá trình thuần túy tích cực, tự động xóa bỏ mọi chênh lệch và bất bình đẳng giữa các nhóm quốc gia",
+      "Là một âm mưu hoàn toàn tiêu cực nên các nước đang phát triển cần đóng cửa, tách biệt hoàn toàn để tự vệ",
+      "Là quá trình phức tạp, đầy mâu thuẫn, vừa chứa đựng thời cơ lẫn thách thức và cuộc đấu tranh giữa các lực lượng",
+      "Là hiện tượng nhất thời chỉ diễn ra trong lĩnh vực giao lưu văn hóa mà không ảnh hưởng đến nền sản xuất vật chất"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Toàn cầu hóa làm tăng mạnh mối liên hệ, phụ thuộc lẫn nhau; là quá trình phức tạp, đầy mâu thuẫn, chứa đựng cả tích cực và tiêu cực, cả thời cơ và thách thức (Giáo trình, tr. 111)."
+  },
+  {
+    "id": "V1.19",
+    "c": 1,
+    "n": 19,
+    "lvl": "kho",
+    "q": "Trong sự nghiệp đổi mới ở Việt Nam, trên cơ sở vận dụng phương pháp luận của triết học Mác - Lênin, mối quan hệ nào được Giáo trình xác định là \"mối quan hệ cốt lõi, mang tính nền tảng cho việc giải quyết các mối quan hệ khác\"?",
+    "opts": [
+      "Mối quan hệ giữa tăng trưởng kinh tế ngắn hạn và phát triển văn hóa nghệ thuật truyền thống",
+      "Mối quan hệ giữa xu thế khu vực hóa quốc tế và bảo tồn bản sắc riêng của từng cộng đồng",
+      "Mối quan hệ giữa nghiên cứu khoa học cơ bản thuần túy và triển khai khoa học ứng dụng",
+      "Mối quan hệ giữa đổi mới kinh tế và đổi mới chính trị"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Dựa trên phương pháp luận triết học Mác - Lênin, ta giải quyết tốt các mối quan hệ cơ bản của đổi mới, trong đó mối quan hệ giữa đổi mới kinh tế và đổi mới chính trị là cốt lõi, nền tảng (Giáo trình, tr. 115)."
+  },
+  {
+    "id": "V1.20",
+    "c": 1,
+    "n": 20,
+    "lvl": "vua",
+    "q": "Trong lịch sử tư tưởng triết học, vì sao sự ra đời của chủ nghĩa duy vật lịch sử được đánh giá là \"nội dung chủ yếu của bước ngoặt cách mạng trong triết học\" do C.Mác và Ph.Ăngghen thực hiện?",
+    "opts": [
+      "Mở rộng chủ nghĩa duy vật từ giới tự nhiên sang lịch sử xã hội, khắc phục quan niệm duy tâm về xã hội",
+      "Lần đầu tiên trong lịch sử các nhà triết học thừa nhận giới tự nhiên tồn tại khách quan độc lập với thần linh",
+      "Chứng minh lịch sử xã hội loài người vận động hoàn toàn giống với các quy luật cơ học và sinh học tự nhiên",
+      "Khẳng định ý thức xã hội hoàn toàn thụ động và không có vai trò tác động trở lại đời sống vật chất xã hội"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Các nhà duy vật trước Mác chỉ duy vật về tự nhiên, vẫn duy tâm về xã hội; C.Mác và Ph.Ăngghen mở rộng CNDVBC sang nhận thức xã hội, tạo nên chủ nghĩa duy vật lịch sử hoàn bị (Giáo trình, tr. 73-74)."
+  },
+  {
+    "id": "V2.1",
+    "c": 2,
+    "n": 1,
+    "lvl": "vua",
+    "q": "Khi vật lý học hiện đại phát hiện ra hạt và trường có thể chuyển hóa cho nhau, xuất hiện hiện tượng \"hụt khối lượng\" và điện tử thay đổi khối lượng theo vận tốc, một số nhà khoa học đã vội kết luận \"vật chất đã tiêu tan thành năng lượng phi vật chất\". Sai lầm nhận thức luận gốc rễ của họ là gì?",
+    "opts": [
+      "Đồng nhất phạm trù triết học về vật chất với thuộc tính khối lượng cơ học bất biến",
+      "Quá đề cao phép biện chứng duy vật nên phủ nhận mọi kết quả thực nghiệm của vật lý lượng tử",
+      "Chưa nhận thức được vai trò của khái niệm năng lượng trong cơ học cổ điển thế kỷ XVII - XVIII",
+      "Tách rời hoàn toàn vai trò của cảm giác con người khỏi quá trình tiến hành thí nghiệm vật lý"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Do đứng trên lập trường duy vật siêu hình đồng nhất vật chất với nguyên tử bất biến và khối lượng cơ học, khi giới hạn nhận thức cũ bị phá vỡ họ tưởng nhầm vật chất biến mất (Giáo trình, tr. 122-124)."
+  },
+  {
+    "id": "V2.2",
+    "c": 2,
+    "n": 2,
+    "lvl": "kho",
+    "q": "Vì sao khi xây dựng định nghĩa vật chất, V.I.Lênin không dùng phương pháp định nghĩa thông thường (quy khái niệm cần định nghĩa vào một khái niệm rộng hơn rồi chỉ ra đặc trưng riêng) mà lại đem đối lập trực tiếp vật chất với ý thức?",
+    "opts": [
+      "Vì vật chất chỉ là một vật thể cụ thể nhỏ bé nên không thể quy nạp vào nhóm khái niệm nào khác",
+      "Vì đầu thế kỷ XX khoa học tự nhiên chưa phát hiện được bất kỳ dạng tồn tại khách quan nào của vật chất",
+      "Vì V.I.Lênin muốn chứng minh vật chất và ý thức có bản chất hoàn toàn đồng nhất nhau trong mọi phạm vi",
+      "Vì vật chất là phạm trù rộng nhất, chỉ định nghĩa được bằng cách đối lập nhận thức luận với ý thức"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "V.I.Lênin dùng phương pháp định nghĩa đặc biệt bằng cách đối lập phạm trù vật chất với phạm trù ý thức trên phương diện nhận thức luận cơ bản, chỉ rõ cái nào có trước (Giáo trình, tr. 127-128)."
+  },
+  {
+    "id": "V2.3",
+    "c": 2,
+    "n": 3,
+    "lvl": "kho",
+    "q": "Có ý kiến chất vấn: \"Trong xã hội, mọi hoạt động kinh tế đều do con người có ý thức thực hiện, vậy làm sao có thể nói đời sống xã hội mang tính vật chất, khách quan?\" Vận dụng quan điểm của V.I.Lênin, cách giải đáp nào sau đây là chuẩn xác?",
+    "opts": [
+      "Trong xã hội, tính khách quan có nghĩa là xã hội vẫn tồn tại và vận động mà không cần đến con người có ý thức",
+      "Trong xã hội, mọi hoạt động kinh tế của con người chỉ là bản năng sinh học nên không chịu sự chi phối của ý thức",
+      "Trong đời sống xã hội, tính khách quan có nghĩa là tồn tại xã hội không phụ thuộc vào ý thức xã hội",
+      "Định nghĩa vật chất của V.I.Lênin chỉ áp dụng cho giới tự nhiên vô sinh và hữu sinh, không áp dụng cho xã hội"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "V.I.Lênin khẳng định: trong đời sống xã hội, khách quan không phải theo nghĩa xã hội tồn tại không cần sinh vật có ý thức, mà là tồn tại xã hội không phụ thuộc vào ý thức xã hội (Giáo trình, tr. 129-130)."
+  },
+  {
+    "id": "V2.4",
+    "c": 2,
+    "n": 4,
+    "lvl": "vua",
+    "q": "Các nhà thiên văn học hiện nay dự đoán sự tồn tại của \"vật chất tối\" và \"năng lượng tối\" chiếm phần lớn vũ trụ nhưng các thiết bị hiện đại vẫn chưa thể quan sát trực tiếp được chúng. Theo định nghĩa vật chất của V.I.Lênin, những thực thể đó có thuộc phạm trù vật chất không?",
+    "opts": [
+      "Không, vì bất cứ đối tượng nào chưa gây ra cảm giác trực tiếp cho giác quan con người đều thuộc lĩnh vực tinh thần",
+      "Không, vì chúng không có khối lượng cơ học thông thường nên chỉ là giả thuyết chủ quan của các nhà vật lý",
+      "Chưa thể kết luận, chỉ khi nào con người chạm tới trực tiếp bằng năm giác quan thông thường mới coi là vật chất",
+      "Có, vì miễn là chúng tồn tại khách quan, hiện thực bên ngoài và độc lập với ý thức thì vẫn là vật chất"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Có những đối tượng đến nay chưa có dụng cụ khoa học nhận biết được, song nếu nó tồn tại khách quan, hiện thực ở bên ngoài, độc lập với ý thức thì vẫn là vật chất (Giáo trình, tr. 130-131)."
+  },
+  {
+    "id": "V2.5",
+    "c": 2,
+    "n": 5,
+    "lvl": "vua",
+    "q": "Theo quan điểm của chủ nghĩa duy vật biện chứng về tính bảo toàn của vận động, phát biểu nào sau đây phản ánh đúng cả hai phương diện lượng và chất của vận động?",
+    "opts": [
+      "Mọi hình thức vận động cụ thể đều giữ nguyên trạng thái bất biến vĩnh viễn và không chuyển hóa sang nhau",
+      "Tổng lượng vận động của vũ trụ và khả năng chuyển hóa giữa các hình thức vận động được bảo toàn vĩnh viễn",
+      "Khi một vật thể dừng lại trên mặt đất, toàn bộ lượng vận động cơ học của nó bị tiêu hủy thành hư vô",
+      "Tính bảo toàn vận động chỉ đúng trong tự nhiên vô cơ, còn trong xã hội vận động hoàn toàn do ý thức tạo ra"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Vận động bảo toàn cả về lượng (tổng số vận động của vũ trụ không đổi) và về chất (bảo toàn khả năng chuyển hóa giữa các hình thức vận động) (Giáo trình, tr. 136)."
+  },
+  {
+    "id": "V2.6",
+    "c": 2,
+    "n": 6,
+    "lvl": "kho",
+    "q": "Một học giả lý giải rằng khủng hoảng kinh tế, chiến tranh xâm lược và sự phân hóa giàu nghèo trong xã hội loài người chỉ là biểu hiện tất yếu của quy luật \"chọn lọc tự nhiên — mạnh được yếu thua\" trong sinh học. Quan điểm này mắc phải sai lầm phương pháp luận nào?",
+    "opts": [
+      "Chủ nghĩa Đácuyn xã hội: quy hình thức vận động xã hội bậc cao về vận động sinh học bậc thấp",
+      "Chủ nghĩa duy tâm khách quan: quy mọi biến đổi của đời sống xã hội về sự tha hóa của ý niệm tuyệt đối",
+      "Chủ nghĩa tương đối siêu hình: phủ nhận hoàn toàn mọi mối liên hệ phát sinh giữa các hình thức vận động",
+      "Chủ nghĩa duy cảm cực đoan: chỉ thừa nhận tri thức sinh học thu được từ quan sát trực tiếp bằng giác quan"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Hình thức vận động cao bao hàm hình thức thấp nhưng khác về chất và không thể quy về hình thức thấp; quy vận động xã hội về sinh học là sai lầm của chủ nghĩa Đácuyn xã hội (Giáo trình, tr. 137-139)."
+  },
+  {
+    "id": "V2.7",
+    "c": 2,
+    "n": 7,
+    "lvl": "vua",
+    "q": "Giả sử trong vũ trụ chỉ có sự vận động hỗn loạn không ngừng mà không hề tồn tại bất kỳ trạng thái \"đứng im tương đối\" nào, điều gì sẽ xảy ra theo quan điểm duy vật biện chứng?",
+    "opts": [
+      "Các sự vật sẽ phát triển nhanh vượt bậc hơn nhờ không còn sức ì cản trở những bước nhảy về chất",
+      "Con người sẽ nhận thức thế giới dễ dàng hơn nhiều do mọi thuộc tính bên trong đều bộc lộ cùng một lúc",
+      "Sự vật không có sự ổn định về chất, không thể nhận thức được và không có điều kiện chuyển hóa tiếp",
+      "Thế giới vật chất sẽ mất đi tính thống nhất nội tại và tự phân tách thành những nguyên tử cô lập nhau"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Đứng im tương đối \"chứng thực\" cho hình thức tồn tại thực sự của vật chất; không có đứng im thì không có sự ổn định của sự vật, con người không thể nhận thức và không có điều kiện chuyển hóa tiếp theo (Giáo trình, tr. 140-141)."
+  },
+  {
+    "id": "V2.8",
+    "c": 2,
+    "n": 8,
+    "lvl": "kho",
+    "q": "Một người ngồi đọc sách trên chuyến tàu cao tốc đang chạy với vận tốc 300 km/h: so với toa tàu thì người đó đang đứng yên, nhưng so với mặt đất thì đang chuyển động cơ học và trong cơ thể người đó các quá trình sinh học, hóa học vẫn diễn ra không ngừng. Hiện tượng này minh họa trực tiếp tính chất nào của đứng im?",
+    "opts": [
+      "Đứng im là trạng thái tĩnh tại tuyệt đối trong mọi hệ quy chiếu khi chọn đúng một điểm mốc cố định",
+      "Đứng im chỉ có tính tạm thời, xét trong một quan hệ nhất định và với một hình thức vận động nhất định",
+      "Đứng im và vận động loại trừ tách rời nhau hoàn toàn: nơi nào có đứng im thì không tồn tại vận động",
+      "Đứng im chỉ là trạng thái tâm lý chủ quan do cảm giác quen thuộc của người ngồi trên toa tàu tạo ra"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Đứng im chỉ có tính tạm thời, chỉ xảy ra trong một mối quan hệ nhất định và đối với một hình thức vận động nào đó chứ không phải mọi hình thức vận động cùng lúc (Giáo trình, tr. 140)."
+  },
+  {
+    "id": "V2.9",
+    "c": 2,
+    "n": 9,
+    "lvl": "kho",
+    "q": "Thuyết tương đối của Albert Einstein chứng minh không gian và thời gian có tính khả biến, phụ thuộc vào vận tốc, khối lượng và trường hấp dẫn của vật thể. Thành tựu này đã bác bỏ trực tiếp quan niệm sai lầm nào trước đó?",
+    "opts": [
+      "Quan niệm duy vật biện chứng khẳng định không gian luôn có ba chiều và thời gian vận động theo một chiều",
+      "Quan niệm cho rằng không gian và thời gian tồn tại của từng sự vật cụ thể đều có giới hạn hữu hạn",
+      "Quan niệm biện chứng cho rằng mọi quá trình vật chất trong vũ trụ đều gắn bó mật thiết với sự vận động",
+      "Quan niệm siêu hình của Newton coi không gian, thời gian như \"thùng rỗng\", \"khung cứng\" tách rời vật chất"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Thuyết tương đối Einstein bác bỏ không gian, thời gian thuần túy đồng nhất như \"thùng rỗng\", \"khung cứng\" của Newton, khẳng định vật chất vận động quy định không gian, thời gian (Giáo trình, tr. 143)."
+  },
+  {
+    "id": "V2.10",
+    "c": 2,
+    "n": 10,
+    "lvl": "vua",
+    "q": "Sự khác biệt căn bản về nguyên tắc giữa chủ nghĩa duy vật và chủ nghĩa duy tâm khi bàn về tính thống nhất của thế giới nằm ở điểm nào?",
+    "opts": [
+      "Chủ nghĩa duy vật thừa nhận thế giới có tồn tại còn chủ nghĩa duy tâm phủ nhận hoàn toàn mọi sự tồn tại",
+      "Chủ nghĩa duy vật thừa nhận tính thống nhất của thế giới còn chủ nghĩa duy tâm luôn bác bỏ tính thống nhất ấy",
+      "Chủ nghĩa duy vật khẳng định cơ sở của sự thống nhất thế giới chính là tính vật chất của thế giới",
+      "Chủ nghĩa duy vật chỉ xét tính thống nhất trong tự nhiên còn chủ nghĩa duy tâm chỉ xét trong lĩnh vực xã hội"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Sự khác nhau nguyên tắc giữa duy vật và duy tâm không phải ở việc thừa nhận tính thống nhất của thế giới, mà ở chỗ duy vật khẳng định thế giới thống nhất ở tính vật chất (Giáo trình, tr. 145)."
+  },
+  {
+    "id": "V2.11",
+    "c": 2,
+    "n": 11,
+    "lvl": "vua",
+    "q": "Một số trường phái triết học trước Mác như phái \"Vật hoạt luận\" cho rằng hòn đá, cây cỏ hay mọi vật chất từ vô sinh đến hữu sinh đều có ý thức, chỉ khác nhau ở mức độ biểu hiện bằng ngôn ngữ hay không. Theo chủ nghĩa duy vật biện chứng, nhận định nào vạch đúng sai lầm của phái này?",
+    "opts": [
+      "Đồng nhất thuộc tính phản ánh phổ biến của mọi vật chất với hình thức phản ánh ý thức của bộ óc người",
+      "Phủ nhận hoàn toàn sự tồn tại của thuộc tính phản ánh cơ bản trong giới tự nhiên vô sinh và thực vật",
+      "Tách rời hoàn toàn sự hình thành của bộ óc con người khỏi lịch sử tiến hóa lâu dài của giới tự nhiên",
+      "Khẳng định ý thức là sản phẩm tha hóa của một thực thể tinh thần khách quan tồn tại có trước tự nhiên"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Phản ánh là thuộc tính phổ biến của mọi vật chất, nhưng ý thức chỉ là thuộc tính của dạng vật chất sống có tổ chức cao nhất là bộ óc người gắn với thực tiễn xã hội (Giáo trình, tr. 151-154)."
+  },
+  {
+    "id": "V2.12",
+    "c": 2,
+    "n": 12,
+    "lvl": "vua",
+    "q": "Trong thực tế đã ghi nhận nhiều trường hợp trẻ em sơ sinh (có bộ óc bình thường) bị thất lạc và sống tách biệt hoàn toàn với xã hội loài người từ nhỏ; khi được tìm thấy, các em không có ngôn ngữ và không hình thành được ý thức người bình thường. Thực tế đó chứng minh luận điểm nào của chủ nghĩa duy vật biện chứng?",
+    "opts": [
+      "Cấu trúc sinh học của bộ óc con người hầu như không đóng vai trò gì trong quá trình hình thành ý thức",
+      "Ý thức con người là một thực thể thuần túy tinh thần, tồn tại độc lập với mọi điều kiện vật chất xung quanh",
+      "Hoạt động tâm lý của động vật bậc cao hoàn toàn đồng nhất về bản chất xã hội với ý thức của con người",
+      "Nguồn gốc tự nhiên mới là điều kiện cần, còn nguồn gốc xã hội mới là điều kiện đủ quyết định ý thức"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Nguồn gốc tự nhiên (bộ óc người và thế giới khách quan) là điều kiện cần; nguồn gốc xã hội (thực tiễn, lao động, ngôn ngữ) là điều kiện đủ để ý thức hình thành và phát triển (Giáo trình, tr. 158)."
+  },
+  {
+    "id": "V2.13",
+    "c": 2,
+    "n": 13,
+    "lvl": "kho",
+    "q": "Cùng quan sát một khu rừng nguyên sinh: nhà sinh thái học chú ý hệ cân bằng đa dạng sinh học, họa sĩ cảm nhận vẻ đẹp màu sắc ánh sáng, còn nhà đầu tư du lịch nhìn thấy tiềm năng khai thác dịch vụ. Theo quan điểm duy vật biện chứng về bản chất ý thức, hiện tượng này chứng tỏ điều gì?",
+    "opts": [
+      "Khu rừng không hề tồn tại khách quan mà chỉ là những phức hợp cảm giác khác nhau của từng cá nhân",
+      "Ý thức chỉ là sự phản chiếu, sao chép thụ động và cơ học y nguyên hiện thực giống như chiếc gương soi",
+      "Ý thức có nội dung khách quan nhưng hình thức phản ánh mang tính chủ quan theo tri thức, mục đích chủ thể",
+      "Con người không bao giờ đạt được tri thức chân thực về thế giới vì mỗi chủ thể có cách nhìn nhận riêng"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Cùng một đối tượng khách quan nhưng các chủ thể có tâm lý, tri thức, kinh nghiệm, mục đích khác nhau sẽ tạo ra hình ảnh chủ quan khác nhau (Giáo trình, tr. 160-161)."
+  },
+  {
+    "id": "V2.14",
+    "c": 2,
+    "n": 14,
+    "lvl": "kho",
+    "q": "Một kiến trúc sư khảo sát địa hình, khí hậu thực tế của khu đất; sau đó phác thảo bản vẽ thiết kế tòa nhà xanh trên máy tính; cuối cùng chỉ đạo đội ngũ kỹ sư, công nhân thi công hoàn thiện công trình ngoài đời thực. Quá trình này minh họa trọn vẹn cấu trúc ba mặt thống nhất nào của sự phản ánh ý thức?",
+    "opts": [
+      "Cảm giác, tri giác và biểu tượng trong giai đoạn nhận thức cảm tính trực tiếp về đối tượng",
+      "Trao đổi thông tin chọn lọc, mô hình hóa đối tượng trong tư duy và chuyển hóa mô hình ra hiện thực",
+      "Tự ý thức, tiềm thức và vô thức trong các tầng bậc chiều sâu đời sống nội tâm con người",
+      "Phản ánh vật lý - hóa học, phản ánh sinh học và phản ánh tâm lý ở hệ thần kinh động vật"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Sự phản ánh ý thức thống nhất 3 mặt: (1) trao đổi thông tin hai chiều có chọn lọc; (2) mô hình hóa đối tượng trong tư duy; (3) chuyển hóa mô hình từ tư duy ra hiện thực qua thực tiễn (Giáo trình, tr. 162)."
+  },
+  {
+    "id": "V2.15",
+    "c": 2,
+    "n": 15,
+    "lvl": "vua",
+    "q": "Trong kết cấu theo chiều ngang của ý thức (tri thức, tình cảm, niềm tin, ý chí), yếu tố \"niềm tin\" được hình thành bền vững trên cơ sở nào để thôi thúc con người vượt qua khó khăn?",
+    "opts": [
+      "Sự hòa quyện giữa tri thức với tình cảm và trải nghiệm thực tiễn của con người",
+      "Những cảm xúc tự phát mang tính tức thời không cần đến hiểu biết khoa học",
+      "Sự tuân phục tuyệt đối vào những tín điều tách rời hẳn hoạt động thực tế",
+      "Các phản xạ không điều kiện thuộc tầng vô thức bẩm sinh của hệ thần kinh"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Sự hòa quyện giữa tri thức với tình cảm và trải nghiệm thực tiễn tạo nên tính bền vững của niềm tin thôi thúc con người vươn lên trong mọi hoàn cảnh (Giáo trình, tr. 165)."
+  },
+  {
+    "id": "V2.16",
+    "c": 2,
+    "n": 16,
+    "lvl": "vua",
+    "q": "Một nghệ sĩ dương cầm lão luyện có thể lướt tay chính xác trên phím đàn theo bản nhạc phức tạp mà không cần suy nghĩ kiểm soát từng ngón tay một cách trực tiếp, giúp đầu óc bớt quá tải để tập trung vào cảm xúc biểu diễn. Hiện tượng này thể hiện vai trò của cấp độ ý thức nào?",
+    "opts": [
+      "Tự ý thức: sự tự đánh giá phẩm chất, địa vị xã hội và hành vi đạo đức của bản thân",
+      "Vô thức bản năng: phản xạ bẩm sinh hoàn toàn không liên quan tới quá trình rèn luyện trước đó",
+      "Ảo giác cảm tính: sự sai lệch chủ quan của giác quan trong quá trình phản ánh hiện thực",
+      "Tiềm thức: tri thức, kỹ năng thành thạo ở tầng sâu giúp giảm quá tải khi công việc lặp lại"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Tiềm thức là những tri thức, kỹ năng có từ trước gần thành bản năng nằm ở tầng sâu, giúp giảm quá tải đầu óc khi công việc lặp lại nhiều lần mà vẫn bảo đảm độ chính xác cao (Giáo trình, tr. 167)."
+  },
+  {
+    "id": "V2.17",
+    "c": 2,
+    "n": 17,
+    "lvl": "kho",
+    "q": "Trước sự xuất hiện của các hệ thống \"Trí tuệ nhân tạo\" (AI) có khả năng giải toán, viết mã, sáng tác hình ảnh và hội thoại mượt mà, có ý kiến cho rằng máy tính hiện đại đã có ý thức ngang bằng hoặc vượt con người. Căn cứ vào triết học Mác - Lênin, lập luận bác bỏ nào là đúng bản chất nhất?",
+    "opts": [
+      "AI không thể có ý thức vì tốc độ tính toán cơ học của máy tính chậm hơn nhiều so với tế bào thần kinh",
+      "AI vẫn là quá trình vật lý do con người lập trình, không có bản chất xã hội và năng lực phản ánh sáng tạo",
+      "AI chỉ là phương tiện vật chất nên hoàn toàn không thể hỗ trợ hay thay thế bất kỳ thao tác trí óc nào",
+      "AI chỉ có thể sở hữu ý thức đích thực khi được chế tạo từ linh kiện sinh học thay cho vi mạch bán dẫn"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "\"Người máy thông minh\" thực ra chỉ là quá trình vật lý do con người lập trình phỏng theo một số thao tác tư duy; ý thức mang bản chất xã hội và gắn với thực tiễn cải tạo thế giới của con người (Giáo trình, tr. 169-170)."
+  },
+  {
+    "id": "V2.18",
+    "c": 2,
+    "n": 18,
+    "lvl": "kho",
+    "q": "Theo quan điểm của V.I.Lênin về mối quan hệ giữa vật chất và ý thức, sự đối lập giữa vật chất và ý thức chỉ mang ý nghĩa tuyệt đối trong phạm vi nào?",
+    "opts": [
+      "Chỉ trong giới hạn vấn đề nhận thức luận cơ bản về cái nào có trước, cái nào có sau",
+      "Trong mọi lĩnh vực của đời sống xã hội, hoạt động thực tiễn và tư duy khoa học hiện đại",
+      "Chỉ khi xem xét mối liên hệ sinh lý giữa bộ óc người với các vật thể vô cơ ngoài tự nhiên",
+      "Không bao giờ có tính tuyệt đối ở bất cứ phạm vi nào vì vật chất và ý thức luôn đồng nhất"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "V.I.Lênin nhấn mạnh: sự đối lập giữa vật chất và ý thức chỉ có ý nghĩa tuyệt đối trong phạm vi hết sức hạn chế của vấn đề nhận thức luận cơ bản (cái nào có trước, cái nào có sau); ngoài giới hạn đó là tương đối (Giáo trình, tr. 178)."
+  },
+  {
+    "id": "V2.19",
+    "c": 2,
+    "n": 19,
+    "lvl": "vua",
+    "q": "C.Mác viết: \"Vũ khí của sự phê phán cố nhiên không thể thay thế được sự phê phán của vũ khí, lực lượng vật chất chỉ có thể bị đánh đổ bằng lực lượng vật chất; nhưng lý luận cũng sẽ trở thành lực lượng vật chất, một khi nó thâm nhập vào quần chúng\". Luận điểm này khẳng định điều gì về vai trò của ý thức?",
+    "opts": [
+      "Bản thân lý luận, tư tưởng tự nó có thể trực tiếp phá hủy kết cấu vật chất mà không cần hành động",
+      "Ý thức không hề giữ vai trò hay tác động thực tế nào trước sức mạnh của lực lượng vật chất hiện tồn",
+      "Lý luận tiến bộ khi thâm nhập vào quần chúng và qua thực tiễn sẽ trở thành sức mạnh vật chất to lớn",
+      "Sự phê phán bằng ngôn từ, lý luận luôn mang lại hiệu quả trực tiếp cao hơn tổ chức lực lượng thực tiễn"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Tự bản thân ý thức không biến đổi được hiện thực, nhưng lý luận tiến bộ khi thâm nhập vào quần chúng — lực lượng vật chất xã hội — qua thực tiễn sẽ trở thành sức mạnh vật chất to lớn (Giáo trình, tr. 179)."
+  },
+  {
+    "id": "V2.20",
+    "c": 2,
+    "n": 20,
+    "lvl": "vua",
+    "q": "Một công ty khởi nghiệp đặt mục tiêu doanh thu tăng 500% trong 3 tháng chỉ dựa trên khẩu hiệu quyết tâm của ban giám đốc mà bỏ qua khảo sát năng lực sản xuất, nguồn vốn và sức mua thị trường, dẫn đến phá sản. Sai lầm này vi phạm trực tiếp yêu cầu nào của nguyên tắc tôn trọng tính khách quan kết hợp phát huy tính năng động chủ quan?",
+    "opts": [
+      "Sa vào chủ nghĩa khách quan siêu hình, thụ động ỷ lại vào diễn biến tự phát của thị trường",
+      "Sa vào chủ nghĩa duy vật tầm thường, tuyệt đối hóa năng lực tài chính sẵn có của doanh nghiệp",
+      "Sa vào thuyết bất khả tri, phủ nhận hoàn toàn khả năng dự báo khoa học của tư duy con người",
+      "Sa vào bệnh chủ quan duy ý chí, bất chấp điều kiện vật chất và quy luật khách quan"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Tính năng động sáng tạo của ý thức không thể vượt quá tính quy định của các tiền đề vật chất xác định; bất chấp điều kiện khách quan sẽ rơi vào bệnh chủ quan, duy ý chí, phiêu lưu (Giáo trình, tr. 180-181)."
+  },
+  {
+    "id": "V2.21",
+    "c": 2,
+    "n": 21,
+    "lvl": "vua",
+    "q": "Ngược lại với bệnh chủ quan duy ý chí, một đơn vị hành chính luôn viện cớ \"cơ sở vật chất còn thiếu thốn\" để ngồi chờ cấp trên đầu tư, không chịu cải tiến quy trình làm việc hay ứng dụng công nghệ sẵn có. Biểu hiện này thuộc sai lầm nào cần khắc phục theo mối quan hệ vật chất - ý thức?",
+    "opts": [
+      "Bệnh chủ quan duy tâm, đề cao thái quá sức mạnh của ý chí tinh thần bất chấp thực tế",
+      "Thái độ thụ động, ỷ lại, bảo thủ, trì trệ, không phát huy tính năng động chủ quan",
+      "Bệnh giáo điều sách vở do vận dụng quá nhiều lý thuyết khoa học hiện đại vào quản lý",
+      "Xu hướng thực dụng cực đoan chỉ chạy theo lợi ích vật chất trước mắt mà bỏ qua nguyên tắc"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Cần phát huy tính năng động sáng tạo của ý thức và nhân tố con người, chống thái độ thụ động, ỷ lại, ngồi chờ, bảo thủ, trì trệ (Giáo trình, tr. 181)."
+  },
+  {
+    "id": "V2.22",
+    "c": 2,
+    "n": 22,
+    "lvl": "kho",
+    "q": "Trong báo cáo tổng kết cuối năm, một bộ phận cố tình che giấu khuyết điểm, thổi phồng thành tích để đẹp hồ sơ (\"tô hồng\"), trong khi một số bình luận bên ngoài lại chỉ trích phủ sạch mọi nỗ lực đạt được (\"bôi đen\"). Cả hai cách làm này đều vi phạm yêu cầu cốt lõi nào của nguyên tắc khách quan?",
+    "opts": [
+      "Nhận thức sự vật chân thực, đúng như nó tồn tại, không gán cho nó cái không có",
+      "Áp dụng triệt để phương pháp định lượng toán học trong mọi khâu đánh giá quản lý xã hội",
+      "Tuyệt đối hóa vai trò của lợi ích kinh tế cá nhân nhằm tạo động lực thi đua trong tổ chức",
+      "Chỉ cần coi trọng ý chí và nhiệt tình cách mạng mà không cần khảo sát kiểm chứng thực tế"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Nhận thức sự vật phải chân thực, đúng đắn, tránh tô hồng hoặc bôi đen đối tượng, không được gán cho đối tượng cái mà nó không có (Giáo trình, tr. 181)."
+  },
+  {
+    "id": "V2.23",
+    "c": 2,
+    "n": 23,
+    "lvl": "kho",
+    "q": "Tại sao trong mối quan hệ thống nhất giữa biện chứng khách quan và biện chứng chủ quan, nhận thức của con người về sự vật không bao giờ hoàn toàn trùng khít một cách máy móc với bản thân sự vật được phản ánh?",
+    "opts": [
+      "Vì biện chứng chủ quan luôn là yếu tố có trước và quyết định quy luật của biện chứng khách quan",
+      "Vì giữa biện chứng khách quan và biện chứng chủ quan hoàn toàn tách biệt, không có mối liên hệ nào",
+      "Vì biện chứng chủ quan có tính độc lập tương đối, chịu chi phối bởi tính mục đích và sáng tạo",
+      "Vì thế giới khách quan vốn đứng im bất biến còn tư duy con người luôn biến đổi tùy tiện vô định"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Tính độc lập tương đối của biện chứng chủ quan thể hiện ở chỗ sự vật và nhận thức về nó không hoàn toàn trùng khít vì quá trình tư duy còn tuân theo quy luật mục đích và sáng tạo (Giáo trình, tr. 184)."
+  },
+  {
+    "id": "V2.24",
+    "c": 2,
+    "n": 24,
+    "lvl": "kho",
+    "q": "Một cơ thể sống luôn trao đổi chất chặt chẽ với môi trường xung quanh, nhưng sự biến đổi của một hành tinh ở thiên hà xa xôi lại hầu như không gây ảnh hưởng trực tiếp tới nhịp tim của cơ thể đó. Phân tích hiện tượng này theo phép biện chứng duy vật cho thấy mối quan hệ nào giữa \"liên hệ\" và \"cô lập\"?",
+    "opts": [
+      "Thế giới phân chia rạch ròi làm hai mảng: một số đối tượng chỉ liên hệ, số khác chỉ hoàn toàn cô lập",
+      "Sự cô lập mang tính tuyệt đối trong thế giới vật chất còn mối liên hệ chỉ là giả định của tư duy",
+      "Nguyên lý về mối liên hệ phổ biến bị bác bỏ bởi những hiện tượng không tác động trực tiếp đến nhau",
+      "Liên hệ và cô lập thống nhất với nhau: mọi đối tượng vừa liên hệ vừa cô lập ở các khía cạnh khác nhau"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Liên hệ và cô lập luôn tồn tại cùng nhau và thống nhất với nhau; mọi đối tượng đều vừa cô lập vừa liên hệ ở những khía cạnh khác nhau (Giáo trình, tr. 190-191)."
+  },
+  {
+    "id": "V2.25",
+    "c": 2,
+    "n": 25,
+    "lvl": "vua",
+    "q": "Trong một cuộc tranh luận về nguyên nhân ùn tắc giao thông đô thị, người A cố tình lấy một sự việc nhỏ lẻ như \"một vài người bán hàng rong\" để đánh tráo, che lấp nguyên nhân cơ bản là \"quy hoạch hạ tầng chưa đồng bộ và mật độ phương tiện cá nhân tăng quá nhanh\". Người A đã mắc lỗi ngụy biện nào dưới góc độ nguyên tắc toàn diện?",
+    "opts": [
+      "Chủ nghĩa chiết trung: lắp ghép vô nguyên tắc các mối liên hệ trái ngược vào cùng một chỉnh thể",
+      "Thuật ngụy biện: cố tình đánh tráo mối liên hệ không cơ bản thành cơ bản hoặc ngược lại",
+      "Quan điểm lịch sử - cụ thể: thu hẹp phạm vi xem xét sự vật trong một không gian cố định",
+      "Chủ nghĩa duy vật chất phác: chỉ dựa vào quan sát trực quan bề ngoài mà bỏ qua phân tích lý luận"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Thuật ngụy biện là sự đánh tráo các mối liên hệ cơ bản thành không cơ bản hoặc ngược lại nhằm phục vụ mục đích sai lệch (Giáo trình, tr. 196)."
+  },
+  {
+    "id": "V2.26",
+    "c": 2,
+    "n": 26,
+    "lvl": "kho",
+    "q": "Khi giải quyết mâu thuẫn về phương án kinh doanh, một trưởng phòng không phân tích đâu là giải pháp cốt lõi mà gộp cơ học mỗi ý kiến trái ngược nhau một ít vào cùng một bản kế hoạch chắp vá, thiếu nhất quán để \"làm hài lòng tất cả\". Cách làm này vi phạm nguyên tắc toàn diện vì đã rơi vào sai lầm nào?",
+    "opts": [
+      "Quan điểm phiến diện một chiều chỉ nhìn thấy duy nhất một khía cạnh biệt lập của vấn đề",
+      "Thuật ngụy biện cố ý đánh tráo bản chất của các khái niệm và lập luận khoa học cơ bản",
+      "Chủ nghĩa chiết trung lắp ghép vô nguyên tắc các mối liên hệ trái ngược mà không rút ra bản chất",
+      "Chủ nghĩa duy tâm chủ quan phủ nhận hoàn toàn sự tồn tại khách quan của đối tượng quản lý"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Chủ nghĩa chiết trung là xem xét dàn trải, lắp ghép vô nguyên tắc các mối liên hệ trái ngược nhau vào một mối liên hệ phổ biến mà không thấy mặt bản chất (Giáo trình, tr. 196)."
+  },
+  {
+    "id": "V2.27",
+    "c": 2,
+    "n": 27,
+    "lvl": "vua",
+    "q": "Một công ty áp dụng nguyên xi mô hình quản trị rất thành công ở Mỹ vào một nhà máy có văn hóa sản xuất thủ công ở vùng nông thôn Việt Nam mà không điều chỉnh theo trình độ lao động và bối cảnh địa phương, khiến dự án thất bại. Công ty này đã vi phạm trực tiếp quan điểm phương pháp luận nào?",
+    "opts": [
+      "Quan điểm lịch sử - cụ thể và yêu cầu cá biệt hóa cái chung trong từng hoàn cảnh",
+      "Quan điểm đứng im tuyệt đối vốn đặc trưng cho chủ nghĩa duy vật siêu hình thế kỷ XVII",
+      "Quan điểm phủ định sạch trơn mọi thành tựu khoa học quản trị của các nước phát triển",
+      "Quan điểm chỉ chú trọng phát huy ý chí chủ quan mà xem nhẹ việc xây dựng kế hoạch"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Quan điểm lịch sử - cụ thể yêu cầu đặt đối tượng trong điều kiện không gian, thời gian, hoàn cảnh cụ thể; không áp dụng rập khuôn máy móc công thức chung (Giáo trình, tr. 196, 212)."
+  },
+  {
+    "id": "V2.28",
+    "c": 2,
+    "n": 28,
+    "lvl": "kho",
+    "q": "Trong Giáo trình, khi phân biệt khái niệm \"phát triển\" với hai khái niệm gần gũi là \"tiến hóa\" và \"tiến bộ\", đặc điểm phân biệt cốt lõi của \"tiến bộ\" so với \"tiến hóa\" là gì?",
+    "opts": [
+      "Tiến bộ chỉ diễn ra trong giới sinh vật tự nhiên, còn tiến hóa chỉ diễn ra trong xã hội loài người",
+      "Tiến hóa là sự biến đổi đột biến phá vỡ sạch trơn cái cũ, còn tiến bộ là sự vận động theo vòng tròn",
+      "Tiến hóa và tiến bộ hoàn toàn đồng nghĩa nhau về nội hàm và cùng đối lập với khái niệm phát triển",
+      "Tiến hóa diễn ra từ từ để thích nghi, còn tiến bộ mang giá trị tích cực và lượng hóa thành tiêu chí cụ thể"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Tiến hóa là một dạng phát triển từ từ về hình thức từ đơn giản đến phức tạp, giải thích thích nghi sinh tồn; tiến bộ là biến đổi mang giá trị tích cực, lượng hóa thành tiêu chí cụ thể đánh giá mức độ trưởng thành (Giáo trình, tr. 197)."
+  },
+  {
+    "id": "V2.29",
+    "c": 2,
+    "n": 29,
+    "lvl": "kho",
+    "q": "Tại sao theo phép biện chứng duy vật, trong lịch sử xã hội, cái mới khi mới ra đời thường còn non yếu hơn cái cũ nhưng xét về xu thế tất yếu nó vẫn sẽ chiến thắng cái cũ?",
+    "opts": [
+      "Vì ngay từ lúc mới xuất hiện, cái mới luôn nhận được sự ủng hộ tuyệt đối từ giai cấp thống trị cũ",
+      "Vì cái mới thích ứng với hoàn cảnh mới, kế thừa yếu tố hợp lý từ cái cũ và bổ sung nội dung tiến bộ",
+      "Vì cái mới đoạn tuyệt hoàn toàn với cái cũ nên thoát khỏi sự chi phối của mọi quy luật khách quan",
+      "Vì mọi quá trình vận động trong tự nhiên và xã hội đều đi theo đường thẳng tắp không bao giờ thụt lùi"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Hai phương diện làm cái mới tất yếu thắng cái cũ: (1) thích ứng với hoàn cảnh mới đã biến đổi; (2) manh nha từ cái cũ, phủ định tiêu cực, bảo lưu cái hợp lý và bổ sung nội dung mới phù hợp lợi ích tiến bộ (Giáo trình, tr. 198)."
+  },
+  {
+    "id": "V2.30",
+    "c": 2,
+    "n": 30,
+    "lvl": "vua",
+    "q": "Một lãnh đạo cơ quan bác bỏ ngay sáng kiến chuyển đổi số của nhân viên trẻ vì cho rằng \"cách làm giấy tờ thủ công mấy chục năm nay vẫn ổn, thay đổi chỉ thêm rắc rối\". Thái độ này trái ngược với yêu cầu nào của nguyên tắc phát triển?",
+    "opts": [
+      "Sớm phát hiện, ủng hộ cái mới hợp quy luật; chống tư tưởng bảo thủ, trì trệ, định kiến",
+      "Phủ định sạch trơn toàn bộ kinh nghiệm quản lý hành chính của các thế hệ đi trước",
+      "Thực hiện bước nhảy đột biến ngay lập tức bất chấp các điều kiện chuẩn bị về lượng",
+      "Coi mọi sự gia tăng về số lượng nhân sự đều tự động tạo ra sự biến đổi mới về chất"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Nguyên tắc phát triển yêu cầu sớm phát hiện và ủng hộ đối tượng mới hợp quy luật, tạo điều kiện cho nó phát triển; chống quan điểm bảo thủ, trì trệ, định kiến (Giáo trình, tr. 203)."
+  },
+  {
+    "id": "V2.31",
+    "c": 2,
+    "n": 31,
+    "lvl": "kho",
+    "q": "Trong lịch sử triết học, khi tranh luận về quan hệ giữa cái riêng và cái chung, một học giả khẳng định: \"Chỉ có từng cái cây cụ thể mới có thực, còn khái niệm 'thực vật' không tồn tại thực trong hiện thực mà chỉ là cái tên do con người đặt ra trong đầu\". Học giả này đứng trên lập trường nào?",
+    "opts": [
+      "Phái Duy thực cho rằng cái chung tồn tại độc lập bên ngoài ý thức và sản sinh ra cái riêng",
+      "Phái Duy danh phủ nhận tính khách quan của cái chung và coi cái chung chỉ là tên gọi chủ quan",
+      "Chủ nghĩa duy vật biện chứng khẳng định cái chung chỉ tồn tại trong cái riêng và qua cái riêng",
+      "Phép biện chứng tự phát cổ đại đồng nhất mọi cái riêng cụ thể với bản nguyên vật chất chung"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Phái Duy danh cho rằng cái chung không tồn tại thực trong hiện thực khách quan mà chỉ là tên gọi trong tư duy, chỉ có cái riêng tồn tại thực (Giáo trình, tr. 209)."
+  },
+  {
+    "id": "V2.32",
+    "c": 2,
+    "n": 32,
+    "lvl": "kho",
+    "q": "Theo phân tích sâu của Giáo trình về cặp phạm trù \"cái phổ biến\" và \"cái đặc thù\" (phát triển lên từ cặp cái riêng - cái chung), khẳng định nào sau đây là CHÍNH XÁC nhất?",
+    "opts": [
+      "Mọi cái chung hình thức bề ngoài đều hoàn toàn đồng nhất với cái phổ biến và quy luật bản chất",
+      "Cái phổ biến tồn tại tách rời và không bao giờ biểu hiện qua cái đặc thù ở từng giai đoạn lịch sử",
+      "Mọi cái phổ biến đều là cái chung hình thức, nhưng chỉ cái chung trong bản chất, quy luật mới là phổ biến",
+      "Trong nghiên cứu xã hội, việc phát hiện cái đặc thù từng giai đoạn luôn dễ hơn việc chỉ ra cái phổ biến"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Mọi cái phổ biến đều là cái chung theo nghĩa hình thức, nhưng không phải mọi cái chung đều là cái phổ biến; cái phổ biến là cái chung trong bản chất, quy luật (cùng cấp độ với bản chất, quy luật) (Giáo trình, tr. 214-215)."
+  },
+  {
+    "id": "V2.33",
+    "c": 2,
+    "n": 33,
+    "lvl": "vua",
+    "q": "Khi phân tích một vụ cháy nhà xưởng: sự chập mạch điện gây phát sinh tia lửa trong môi trường chứa nhiều vật liệu dễ cháy, trong khi việc nhân viên quên tắt cầu dao là tình huống mở đầu sự kiện. Theo phép biện chứng duy vật về nguyên nhân, điều kiện và nguyên cớ, nhận định nào sau đây phản ánh đúng nhất?",
+    "opts": [
+      "Bất kỳ sự kiện nào xảy ra trước về mặt thời gian đều mặc nhiên là nguyên nhân duy nhất gây ra vụ cháy",
+      "Nguyên nhân luôn đồng nhất với điều kiện nên chỉ cần bỏ một yếu tố bên ngoài là triệt tiêu mọi nguy cơ",
+      "Sự tương tác giữa chập mạch và vật liệu dễ cháy sinh ra vụ cháy; cần phân biệt nguyên nhân, điều kiện, nguyên cớ",
+      "Sự kiện diễn ra trước về thời gian luôn là kết quả ngược chiều của sự kiện xuất hiện sau trong chuỗi nhân quả"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Nguyên nhân là sự tương tác gây biến đổi; nguyên nhân, điều kiện và nguyên cớ khác nhau nhưng liên hệ chặt chẽ, một kết quả có thể do nhiều nguyên nhân trong hoàn cảnh nhất định (Giáo trình, tr. 216-219)."
+  },
+  {
+    "id": "V2.34",
+    "c": 2,
+    "n": 34,
+    "lvl": "kho",
+    "q": "Trong mối quan hệ biện chứng giữa nguyên nhân và kết quả, có thể xảy ra chuyển hóa qua lại trong chuỗi phát triển vô tận. Tuy nhiên, trường hợp nào sau đây KHÔNG BAO GIỜ có thể xảy ra theo phép biện chứng duy vật?",
+    "opts": [
+      "Kết quả trở thành nguyên nhân của chính nguyên nhân đã trực tiếp sinh ra nó",
+      "Một nguyên nhân trong những điều kiện khác nhau vẫn sinh ra những kết quả khác nhau",
+      "Kết quả sau khi xuất hiện có thể tác động ngược trở lại thúc đẩy hoặc kìm hãm nguyên nhân",
+      "Cái là kết quả trong mối quan hệ này trở thành nguyên nhân của hiện tượng khác tiếp theo"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Giáo trình nêu rõ: kết quả có thể tác động trở lại nguyên nhân và trở thành nguyên nhân loại khác, nhưng \"kết quả không thể là nguyên nhân của chính nguyên nhân gây ra nó\" (Giáo trình, tr. 218)."
+  },
+  {
+    "id": "V2.35",
+    "c": 2,
+    "n": 35,
+    "lvl": "vua",
+    "q": "Việc các nhà khoa học lặp đi lặp lại thành công một phản ứng hóa học trong phòng thí nghiệm bằng cách tự tạo lập các yếu tố tác động ban đầu để thu được đúng chất mong muốn đã minh chứng cho luận điểm nào của Ph.Ăngghen?",
+    "opts": [
+      "Mối liên hệ nhân quả chỉ là thói quen liên tưởng tâm lý chủ quan khi quan sát các sự kiện kế tiếp nhau",
+      "Nguyên nhân sâu xa cuối cùng của mọi biến đổi vật chất đều xuất phát từ ý muốn sáng tạo của nhà thí nghiệm",
+      "Trong giới tự nhiên khách quan hoàn toàn không tồn tại tính nhân quả nếu thiếu sự can thiệp của con người",
+      "Hoạt động thực tiễn và thực nghiệm là \"hòn đá thử vàng\" chứng minh tính khách quan của mối liên hệ nhân quả"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Ph.Ăngghen nhấn mạnh \"hoạt động của con người là hòn đá thử vàng của tính nhân quả\" vì con người có thể tự gây ra hiện tượng trong thực nghiệm giống như trong tự nhiên (Giáo trình, tr. 217)."
+  },
+  {
+    "id": "V2.36",
+    "c": 2,
+    "n": 36,
+    "lvl": "kho",
+    "q": "Trong sản xuất nông nghiệp, ban đầu việc xuất hiện một cá thể giống lúa đột biến cho năng suất vượt trội chỉ là hiện tượng ngẫu nhiên hiếm gặp. Sau đó, các nhà chọn giống chủ động lai tạo, nhân rộng đặc tính ấy để hình thành giống lúa ổn định trên diện rộng. Quá trình này vận dụng trực tiếp ý nghĩa phương pháp luận nào của cặp phạm trù tất nhiên và ngẫu nhiên?",
+    "opts": [
+      "Gạt bỏ hoàn toàn yếu tố ngẫu nhiên khỏi nghiên cứu khoa học để chỉ giữ lại cái tất nhiên thuần túy",
+      "Tạo lập điều kiện chuyển hóa để chủ động \"biến\" ngẫu nhiên phù hợp với thực tiễn thành tất nhiên",
+      "Khẳng định ranh giới phân định giữa tất nhiên và ngẫu nhiên là bất biến, tuyệt đối không thể chuyển hóa",
+      "Đồng nhất mọi hiện tượng lặp lại phổ biến bên ngoài với cái tất nhiên mang tính quy luật bản chất"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Vì ranh giới giữa tất nhiên và ngẫu nhiên chỉ là tương đối nên có thể tạo điều kiện thuận lợi để \"biến\" ngẫu nhiên phù hợp thực tiễn thành tất nhiên (Giáo trình, tr. 221-222)."
+  },
+  {
+    "id": "V2.37",
+    "c": 2,
+    "n": 37,
+    "lvl": "vua",
+    "q": "Một doanh nghiệp xuất khẩu xây dựng chiến lược tăng trưởng dựa trên xu thế nhu cầu dài hạn của thị trường thế giới, đồng thời vẫn trích lập quỹ dự phòng rủi ro trước biến động bất ngờ của tỷ giá và thiên tai. Cách làm này phản ánh sự vận dụng hài hòa cặp phạm trù nào?",
+    "opts": [
+      "Bản chất và hiện tượng",
+      "Nội dung và hình thức",
+      "Tất nhiên và ngẫu nhiên",
+      "Cái riêng và cái đơn nhất"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Trong thực tiễn phải căn cứ vào cái tất nhiên (xu thế khách quan), đồng thời không bỏ qua cái ngẫu nhiên mà phải có phương án dự phòng sự cố bất ngờ (Giáo trình, tr. 221-222)."
+  },
+  {
+    "id": "V2.38",
+    "c": 2,
+    "n": 38,
+    "lvl": "kho",
+    "q": "So sánh mối quan hệ giữa \"cái chung\" và \"cái tất nhiên\", nhận định nào sau đây là ĐÚNG theo phép biện chứng duy vật?",
+    "opts": [
+      "Cái chung và cái tất nhiên luôn đồng nhất tuyệt đối với nhau trong mọi lĩnh vực tự nhiên và xã hội",
+      "Cái tất nhiên hoàn toàn tách rời với cái chung và chỉ biểu hiện dưới hình thức của cái đơn nhất biệt lập",
+      "Chỉ có cái ngẫu nhiên mới mang tính phổ biến rộng rãi, còn cái tất nhiên luôn chỉ mang tính cá biệt",
+      "Cái chung liên hệ với tất nhiên nhưng không đồng nhất, vì cái chung có thể tồn tại dưới dạng ngẫu nhiên"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Tất nhiên có liên hệ với cái chung, nhưng cái chung không phải lúc nào cũng là tất nhiên, bởi cái chung có thể thể hiện vừa trong hình thức của tất nhiên vừa trong hình thức của ngẫu nhiên (Giáo trình, tr. 221)."
+  },
+  {
+    "id": "V2.39",
+    "c": 2,
+    "n": 39,
+    "lvl": "vua",
+    "q": "Khi cải cách một tổ chức, một nhóm đề xuất giữ nguyên hoàn toàn bộ máy quản trị cũ đã chật hẹp bất chấp quy mô hoạt động tăng gấp nhiều lần; nhóm khác lại đòi xóa sạch mọi quy chế cũ dù một số vẫn còn phát huy tác dụng tốt. Theo V.I.Lênin về ý nghĩa phương pháp luận của cặp phạm trù nội dung và hình thức, cả hai nhóm đều sai lầm vì sao?",
+    "opts": [
+      "Cần linh hoạt dùng cả hình thức mới và cải biến hình thức cũ, chống cả bảo thủ lẫn nóng vội xóa bỏ",
+      "Vì hình thức bao giờ cũng giữ vai trò quyết định nội dung nên mọi cải cách không được thay đổi hình thức",
+      "Vì mỗi nội dung luôn chỉ tương ứng duy nhất với một hình thức cố định trong suốt quá trình tồn tại",
+      "Vì nội dung và hình thức tồn tại độc lập nên việc đổi mới hình thức không ảnh hưởng gì tới nội dung"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "V.I.Lênin kịch liệt phê phán cả thái độ bảo thủ chỉ thừa nhận hình thức cũ lẫn thái độ nóng vội phủ nhận tùy tiện vai trò hình thức cũ trong hoàn cảnh mới (Giáo trình, tr. 225)."
+  },
+  {
+    "id": "V2.40",
+    "c": 2,
+    "n": 40,
+    "lvl": "kho",
+    "q": "Theo Giáo trình, trong quá trình nhận thức sự vật, phạm trù \"nội dung\" và phạm trù \"hình thức\" lần lượt trả lời cho hai câu hỏi nhận thức nào, và hình thức không chỉ là vỏ ngoài mà còn bao hàm yếu tố gì?",
+    "opts": [
+      "Nội dung trả lời \"đối tượng ở đâu?\", hình thức trả lời \"khi nào?\"; hình thức chỉ là dáng vẻ bề ngoài",
+      "Nội dung trả lời \"đối tượng là gì?\", hình thức trả lời \"như thế nào?\"; gồm cả cấu trúc liên hệ bên trong",
+      "Nội dung trả lời \"vì sao có nó?\", hình thức trả lời \"đi về đâu?\"; hình thức tách rời hoàn toàn nội dung",
+      "Nội dung và hình thức cùng trả lời một câu hỏi duy nhất về kích thước và khối lượng của đối tượng"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Hình thức không chỉ là cái biểu hiện bên ngoài mà còn là cấu trúc bên trong bền vững giữa các yếu tố nội dung; nội dung trả lời \"đối tượng là gì?\", hình thức trả lời \"đối tượng là như thế nào?\" (Giáo trình, tr. 222-223)."
+  },
+  {
+    "id": "V2.41",
+    "c": 2,
+    "n": 41,
+    "lvl": "vua",
+    "q": "C.Mác nhận định: \"Nếu hình thái biểu hiện và bản chất của sự vật trực tiếp đồng nhất với nhau, thì mọi khoa học sẽ trở nên thừa\". Luận điểm này cảnh báo điều gì trong hoạt động nhận thức và đánh giá con người, hiện tượng xã hội?",
+    "opts": [
+      "Hiện tượng bề ngoài hoàn toàn tách biệt bản chất nên người nghiên cứu không cần quan sát hiện tượng",
+      "Khoa học chỉ nên khảo sát các hiện tượng bề ngoài dễ thấy vì bản chất ẩn sâu là cái bất khả tri",
+      "Không được dừng ở vẻ bề ngoài vốn có thể xuyên tạc bản chất, mà phải phân tích sâu tìm ra bản chất",
+      "Bản chất của sự vật luôn bất biến tuyệt đối nên một khi nhận thức được thì không cần kiểm chứng lại"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Hiện tượng thường biểu hiện bản chất dưới hình thức bị cải biến, thậm chí xuyên tạc bởi hoàn cảnh cụ thể; vì vậy không thể chỉ nhìn bề ngoài mà phải đi sâu làm sáng tỏ bản chất bên trong (Giáo trình, tr. 226-227)."
+  },
+  {
+    "id": "V2.42",
+    "c": 2,
+    "n": 42,
+    "lvl": "kho",
+    "q": "Trong giai đoạn trước, một loại vi khuẩn gây bệnh rất nhạy cảm với kháng sinh X nên phác đồ cũ đạt hiệu quả cao. Nay do đột biến gen, bản chất sinh học của chủng vi khuẩn đã thay đổi thành kháng thuốc, nhưng bác sĩ vẫn giữ nguyên phác đồ cũ. Sai lầm này vi phạm yêu cầu phương pháp luận nào của cặp phạm trù bản chất và hiện tượng?",
+    "opts": [
+      "Khi bản chất đối tượng đã biến đổi sang dạng khác thì phải thay đổi phương pháp tác động cho phù hợp",
+      "Vì bản chất tương đối ổn định hơn hiện tượng nên khi xuất hiện kháng thuốc vẫn không cần đổi phác đồ",
+      "Cần tách rời bản chất sinh học của chủng vi khuẩn khỏi mọi triệu chứng lâm sàng bên ngoài của bệnh nhân",
+      "Cần coi mọi sự thay đổi bản chất ở cấp độ vi sinh chỉ là hiện tượng nhất thời không cần can thiệp"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Khi mâu thuẫn bên trong được giải quyết làm biến đổi bản chất đối tượng sang dạng khác thì các phương pháp áp dụng trước đây cũng phải thay đổi cho phù hợp bản chất mới (Giáo trình, tr. 228)."
+  },
+  {
+    "id": "V2.43",
+    "c": 2,
+    "n": 43,
+    "lvl": "kho",
+    "q": "Một tỉnh miền núi dự định lập kế hoạch phát triển kinh tế 5 năm tới. Có hai phương án: (1) phát triển nông nghiệp dược liệu dựa trên thổ nhưỡng, khí hậu và kỹ thuật sẵn có; (2) kỳ vọng trúng thưởng nguồn tài trợ ngẫu nhiên từ bên ngoài để xây trung tâm tài chính quốc tế. Dưới góc độ phân loại \"khả năng thực\" và \"khả năng hình thức\", nhận xét nào đúng?",
+    "opts": [
+      "Cả hai phương án đều là khả năng thực nên có giá trị như nhau khi xây dựng kế hoạch phát triển",
+      "Phương án (2) là khả năng cụ thể vì đã sẵn sàng mọi điều kiện, còn phương án (1) là khả năng trừu tượng",
+      "Trong quản lý kinh tế nên ưu tiên khả năng hình thức vì nó tạo ra bước nhảy nhanh hơn khả năng thực",
+      "Phương án (1) là khả năng thực để lập kế hoạch, còn phương án (2) là khả năng hình thức do ngẫu nhiên"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Khả năng thực do các thuộc tính, mối liên hệ tất nhiên quy định nên làm cơ sở lập kế hoạch; khả năng hình thức do ngẫu nhiên quy định, không thể làm cơ sở cho hoạt động có kế hoạch (Giáo trình, tr. 231)."
+  },
+  {
+    "id": "V2.44",
+    "c": 2,
+    "n": 44,
+    "lvl": "kho",
+    "q": "Vận dụng sự phân biệt giữa \"khả năng cụ thể\" và \"khả năng trừu tượng\" trong cặp phạm trù khả năng và hiện thực, khi lập kế hoạch giải quyết các nhiệm vụ thực tiễn trước mắt đã chín muồi, chủ thể phải xuất phát từ loại khả năng nào?",
+    "opts": [
+      "Xuất phát từ khả năng trừu tượng vì nó thể hiện tầm nhìn dài hạn ở tương lai xa",
+      "Xuất phát từ khả năng cụ thể vì ở hiện tại đã có đủ điều kiện để thực hiện",
+      "Xuất phát từ khả năng hình thức để tăng tính linh hoạt cho các kế hoạch ngắn hạn",
+      "Xuất phát từ mong muốn chủ quan rồi mới đi tìm kiếm điều kiện khách quan tương ứng"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Khả năng cụ thể là khả năng hiện đã đủ điều kiện thực hiện; để lập kế hoạch trước mắt giải quyết nhiệm vụ đã chín muồi phải xuất phát từ khả năng cụ thể, không thể căn cứ vào khả năng trừu tượng (Giáo trình, tr. 231)."
+  },
+  {
+    "id": "V2.45",
+    "c": 2,
+    "n": 45,
+    "lvl": "vua",
+    "q": "Một sinh viên có đầy đủ năng lực tư duy và điều kiện học tập để đạt học bổng xuất sắc (khả năng khách quan), nhưng suốt học kỳ không chịu ôn bài mà chỉ ngồi chờ kết quả tự đến. Kết cục không đạt học bổng của sinh viên này minh họa trực tiếp nguyên tắc nào trong mối quan hệ giữa khả năng và hiện thực?",
+    "opts": [
+      "Trong xã hội, khả năng chỉ thành hiện thực qua hoạt động thực tiễn và nỗ lực chủ quan",
+      "Trong đời sống xã hội, mọi khả năng khách quan đều tự động chuyển hóa thành hiện thực",
+      "Trong nhận thức và hành động chỉ cần dựa vào khả năng mà không cần căn cứ vào hiện thực",
+      "Khả năng và hiện thực tồn tại đối lập tuyệt đối nên không thể chuyển hóa sang nhau"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Trong phát triển xã hội, khả năng khách quan không tự động thành hiện thực; hiện thực tốt đẹp chỉ sinh thành nhờ hoạt động thực tiễn kết hợp điều kiện khách quan với nỗ lực chủ quan (Giáo trình, tr. 232, 234)."
+  },
+  {
+    "id": "V2.46",
+    "c": 2,
+    "n": 46,
+    "lvl": "kho",
+    "q": "Một miếng đất quy hoạch ven đô có hai khả năng: xây khu công nghiệp nặng hoặc xây khu bảo tồn sinh thái tự nhiên; nếu thực hiện phương án này thì phương án kia sẽ bị triệt tiêu hoàn toàn. Theo Giáo trình, đây là mối quan hệ giữa hai loại khả năng nào?",
+    "opts": [
+      "Khả năng tương hợp",
+      "Khả năng chức năng",
+      "Khả năng loại trừ",
+      "Khả năng hình thức"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Khảo sát khả năng qua quan hệ mâu thuẫn chia thành khả năng loại trừ (thực hiện nó khiến khả năng khác bị triệt tiêu) và khả năng tương hợp (không thủ tiêu khả năng khác) (Giáo trình, tr. 232)."
+  },
+  {
+    "id": "V2.47",
+    "c": 2,
+    "n": 47,
+    "lvl": "kho",
+    "q": "Con người không thể hủy bỏ quy luật vạn vật hấp dẫn của tự nhiên, nhưng bằng cách nhận thức đúng nó và vận dụng quy luật phản lực khí động học, con người đã chế tạo được máy bay và tàu vũ trụ bay khỏi Trái Đất. Thực tế này minh chứng sâu sắc điều gì về nhận thức và vận dụng quy luật khách quan?",
+    "opts": [
+      "Con người hoàn toàn có thể dùng ý chí sáng tạo ra quy luật tự nhiên mới và xóa bỏ quy luật cũ",
+      "Các quy luật khoa học trong sách vở luôn giữ vai trò quyết định sự tồn tại của quy luật khách quan",
+      "Con người mãi mãi là nô lệ của \"tính tất yếu mù quáng\" dù trình độ khoa học kỹ thuật phát triển",
+      "Hiểu quy luật khách quan giúp con người dựa vào nó hoặc dùng quy luật này kiềm chế tác động quy luật khác"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "V.I.Lênin chỉ rõ: khi hiểu quy luật khách quan, con người thoát khỏi \"tính tất yếu mù quáng\", tổ chức hoạt động phù hợp và có thể nhờ một số quy luật kiềm chế, vô hiệu hóa tác động của quy luật khác (Giáo trình, tr. 235)."
+  },
+  {
+    "id": "V2.48",
+    "c": 2,
+    "n": 48,
+    "lvl": "vua",
+    "q": "Kim cương rất cứng còn than chì lại rất mềm dù cả hai đều được cấu tạo từ cùng một nguyên tố hóa học là cácbon; tương tự, cùng một nhóm nhân sự nhưng khi sắp xếp lại cơ cấu tổ chức hợp lý thì năng suất và sức mạnh của tập thể thay đổi hẳn về chất. Từ quy luật lượng - chất, điều này chứng minh bài học phương pháp luận nào?",
+    "opts": [
+      "Sự biến đổi về chất của sự vật chỉ phụ thuộc duy nhất vào việc gia tăng số lượng yếu tố cấu thành",
+      "Chất còn do phương thức liên kết quy định, nên cần biết tác động vào kết cấu để tạo ra chất mới",
+      "Phương thức liên kết giữa các bộ phận chỉ làm đổi hình dáng bên ngoài chứ không tác động đến chất",
+      "Mọi sự vật được tạo nên từ cùng một thành phần vật chất thì tất yếu có cùng một chất giống nhau"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Chất còn do phương thức liên kết (kết cấu) giữa các yếu tố tạo thành quy định (ví dụ kim cương - than chì, tập thể); từ đó phải biết lựa chọn phương pháp tác động vào phương thức liên kết (Giáo trình, tr. 239-240, 245)."
+  },
+  {
+    "id": "V2.49",
+    "c": 2,
+    "n": 49,
+    "lvl": "vua",
+    "q": "Xét hai mối quan hệ khác nhau đối với cùng một đối tượng là con người: khi so sánh với loài vật, khả năng chế tạo công cụ và tư duy là thuộc tính cơ bản làm nên chất \"người\"; nhưng khi phân biệt giữa các công dân cụ thể với nhau trong điều tra hình sự, dấu vân tay và nhân dạng lại trở thành thuộc tính cơ bản. Ví dụ này trong Giáo trình khẳng định điều gì?",
+    "opts": [
+      "Sự phân chia thuộc tính cơ bản hay không cơ bản và xác định chất mang tính tương đối theo quan hệ cụ thể",
+      "Mỗi sự vật hiện tượng chỉ sở hữu duy nhất một chất bất biến trong mọi hệ quy chiếu và mối quan hệ",
+      "Thuộc tính cơ bản của sự vật hoàn toàn do cảm xúc và ý muốn chủ quan của người quan sát tự gán ghép",
+      "Giữa con người và giới động vật bậc cao hoàn toàn không tồn tại bất kỳ thuộc tính chung nào về sinh học"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Thuộc tính chỉ bộc lộ qua các mối liên hệ cụ thể nên sự phân chia thuộc tính cơ bản và không cơ bản mang tính tương đối; mỗi sự vật có thể có nhiều chất (Giáo trình, tr. 238-239)."
+  },
+  {
+    "id": "V2.50",
+    "c": 2,
+    "n": 50,
+    "lvl": "kho",
+    "q": "So sánh sự chuyển biến từ loài vượn cổ thành con người (kéo dài hàng triệu năm qua tích lũy dần yếu tố mới, loại bỏ dần yếu tố cũ) với sự phát nổ của một khối lượng chất phóng xạ khi đạt tới khối lượng tới hạn. Theo cách phân loại bước nhảy căn cứ vào thời gian và cơ chế thay đổi chất, hai hiện tượng này lần lượt thuộc loại nào?",
+    "opts": [
+      "Bước nhảy tức thời và bước nhảy cục bộ",
+      "Bước nhảy cục bộ và bước nhảy toàn bộ",
+      "Bước nhảy đột biến và bước nhảy tuần hoàn",
+      "Bước nhảy dần dần và bước nhảy tức thời"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Căn cứ vào thời gian và cơ chế thay đổi chất, có bước nhảy tức thời (biến đổi mau chóng ở mọi bộ phận) và bước nhảy dần dần (tích lũy dần yếu tố chất mới, loại bỏ dần yếu tố chất cũ) (Giáo trình, tr. 243)."
+  },
+  {
+    "id": "V2.51",
+    "c": 2,
+    "n": 51,
+    "lvl": "vua",
+    "q": "Một doanh nghiệp sau khi tích lũy đủ vốn, nhân lực và công nghệ (đạt điểm nút) đã chuyển đổi mô hình từ xưởng sản xuất thủ công lên nhà máy tự động hóa hiện đại (chất mới). Ngay sau đó, quy mô sản lượng và tốc độ tăng trưởng của doanh nghiệp tăng vọt gấp chục lần so với trước. Diễn biến sau bước nhảy này minh họa chiều tác động nào của quy luật lượng - chất?",
+    "opts": [
+      "Chất mới sau khi hình thành sẽ ổn định tĩnh tại tuyệt đối và chấm dứt mọi sự biến đổi về lượng",
+      "Mọi sự thay đổi nhỏ nhất về lượng đều lập tức phá vỡ độ cũ ngay từ giai đoạn khởi đầu",
+      "Chất mới ra đời tác động trở lại, tạo ra lượng mới và quy định quy mô, tốc độ biến đổi mới của lượng",
+      "Bước nhảy về chất là sự gián đoạn tuyệt đối làm kết thúc vĩnh viễn chuỗi vận động của sự vật"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Quy luật còn nói lên chiều ngược lại: khi chất mới khẳng định mình, nó tạo ra lượng mới phù hợp và tiếp tục tác động trở lại duy trì sự thay đổi mới của lượng (Giáo trình, tr. 242-243)."
+  },
+  {
+    "id": "V2.52",
+    "c": 2,
+    "n": 52,
+    "lvl": "kho",
+    "q": "Trong quy luật thống nhất và đấu tranh của các mặt đối lập, khái niệm \"thống nhất giữa các mặt đối lập\" KHÔNG bao gồm khía cạnh nào sau đây?",
+    "opts": [
+      "Các mặt đối lập cần đến nhau, nương tựa vào nhau làm tiền đề tồn tại cho nhau",
+      "Các mặt đối lập tác động ngang nhau, cân bằng biểu hiện cuộc đấu tranh giữa mới và cũ",
+      "Giữa các mặt đối lập có yếu tố tương đồng, đồng nhất để có thể chuyển hóa vào nhau",
+      "Các mặt đối lập triệt tiêu mọi khác biệt và chấm dứt vĩnh viễn sự đấu tranh lẫn nhau"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Thống nhất giữa các mặt đối lập gồm 3 khía cạnh (nương tựa nhau, tác động ngang bằng, có yếu tố tương đồng để chuyển hóa) và không tách rời sự khác nhau, đấu tranh (Giáo trình, tr. 246-247)."
+  },
+  {
+    "id": "V2.53",
+    "c": 2,
+    "n": 53,
+    "lvl": "vua",
+    "q": "Trong chiến lược phát triển đất nước, Đảng ta luôn xác định \"nội lực là quyết định, ngoại lực là quan trọng\" và phải phát huy nội lực để tranh thủ, chuyển hóa hiệu quả các nguồn lực từ hội nhập quốc tế. Quan điểm này vận dụng trực tiếp mối quan hệ giữa loại mâu thuẫn nào?",
+    "opts": [
+      "Mâu thuẫn bên trong giữ vai trò quyết định và mâu thuẫn bên ngoài phát huy tác dụng qua bên trong",
+      "Mâu thuẫn đối kháng lợi ích cơ bản và mâu thuẫn không đối kháng trong xã hội có giai cấp",
+      "Mâu thuẫn thứ yếu tạm thời và mâu thuẫn không cơ bản trong lĩnh vực đời sống tinh thần",
+      "Mâu thuẫn chủ quan trong tư tưởng và mâu thuẫn giả tạo nảy sinh do nhận thức phiến diện"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Mâu thuẫn bên trong quy định trực tiếp sự vận động, phát triển của sự vật; mâu thuẫn bên ngoài tuy có ảnh hưởng nhưng phải thông qua mâu thuẫn bên trong mới phát huy tác dụng (Giáo trình, tr. 248-249)."
+  },
+  {
+    "id": "V2.54",
+    "c": 2,
+    "n": 54,
+    "lvl": "kho",
+    "q": "Trong một công ty đang cạnh tranh gay gắt, có mâu thuẫn giữa bộ phận thiết kế và bộ phận sản xuất về quy trình chuẩn hóa sản phẩm (cùng chung mục tiêu phát triển công ty). Nếu ban lãnh đạo giải quyết mâu thuẫn này bằng cách \"dĩ hòa vi quý\", che giấu không dám đối mặt tranh luận để tìm giải pháp chung, cách làm đó mắc sai lầm nào theo quy luật mâu thuẫn?",
+    "opts": [
+      "Đẩy mạnh đấu tranh quá gay gắt làm phá vỡ hoàn toàn sự thống nhất nội bộ doanh nghiệp",
+      "Điều hòa mâu thuẫn, đi ngược nguyên tắc giải quyết mâu thuẫn bằng đấu tranh thích hợp",
+      "Nhầm lẫn mâu thuẫn nội bộ không đối kháng thành mâu thuẫn đối kháng giai cấp gay gắt",
+      "Chủ quan nóng vội giải quyết mâu thuẫn khi các điều kiện khách quan đã quá chín muồi"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Nguyên tắc phương pháp luận của quy luật mâu thuẫn đòi hỏi giải quyết mâu thuẫn bằng đấu tranh giữa các mặt đối lập (với hình thức phù hợp từng loại mâu thuẫn), không điều hòa mâu thuẫn (Giáo trình, tr. 251)."
+  },
+  {
+    "id": "V2.55",
+    "c": 2,
+    "n": 55,
+    "lvl": "vua",
+    "q": "Khi chuyển đổi một doanh nghiệp truyền thống sang mô hình doanh nghiệp số, ban giám đốc giữ nguyên si toàn bộ quy trình duyệt giấy tờ cũ rườm rà song song với phần mềm mới, khiến công việc càng chồng chéo, trì trệ. Theo quy luật phủ định của phủ định, thái độ \"giữ nguyên si cái cũ đã lỗi thời\" này thuộc kiểu kế thừa nào?",
+    "opts": [
+      "Kế thừa biện chứng nhằm cải tạo các yếu tố hợp lý của cái cũ để phục vụ cái mới",
+      "Phủ định sạch trơn nhằm xóa bỏ toàn bộ nền tảng tổ chức của doanh nghiệp cũ",
+      "Kế thừa siêu hình khi giữ lại nguyên si cả yếu tố lạc hậu đang cản trở phát triển",
+      "Phủ định của phủ định nhằm hoàn thành một chu kỳ phát triển trên cơ sở cao hơn"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Kế thừa siêu hình là giữ lại nguyên si những gì đã có, không rũ bỏ yếu tố lạc hậu lỗi thời vốn đang ngáng đường, ngăn cản sự phát triển tiếp theo của đối tượng mới (Giáo trình, tr. 253)."
+  },
+  {
+    "id": "V2.56",
+    "c": 2,
+    "n": 56,
+    "lvl": "kho",
+    "q": "Trong tiến trình phát triển từ xã hội cũ sang xã hội mới, Giáo trình đề cập đến vai trò của \"khâu trung gian\" (cái trung giới theo Hegel) trong kế thừa biện chứng. Bản chất của khâu trung gian này là gì?",
+    "opts": [
+      "Giai đoạn đứng im tuyệt đối, hoàn toàn không còn tồn tại cuộc đấu tranh giữa cái cũ và cái mới",
+      "Sự quay trở lại y nguyên trạng thái ban đầu của sự vật cũ trên cùng một mặt phẳng phát triển",
+      "Giai đoạn đã hoàn tất mọi bước nhảy nên không còn giữ lại bất kỳ yếu tố hay tàn dư nào của cái cũ",
+      "Bước chuyển quá độ vừa có yếu tố cũ đang mất đi, vừa có yếu tố mới trưởng thành và cải tạo cái hợp lý"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Trong cái trung giới (khâu trung gian, bước chuyển quá độ) chứa đựng cả yếu tố cũ lỗi thời đang dần mất đi và yếu tố mới đang trưởng thành, đồng thời cải tạo mạnh mẽ yếu tố còn phù hợp từ cái cũ (Giáo trình, tr. 253)."
+  },
+  {
+    "id": "V2.57",
+    "c": 2,
+    "n": 57,
+    "lvl": "vua",
+    "q": "Khi sự nghiệp cải cách ở một quốc gia gặp bước ngoặt quanh co, có lúc tạm thời chững lại hoặc vấp váp trước khó khăn mới, một số người tỏ ra bi quan và cho rằng toàn bộ con đường tiến bộ là sai lầm. Vận dụng ý nghĩa phương pháp luận của quy luật phủ định của phủ định, thái độ nhận thức nào là khoa học?",
+    "opts": [
+      "Phát triển luôn đi theo đường thẳng tắp, nên mọi sự vấp váp đều chứng tỏ mục tiêu ban đầu sai lầm",
+      "Phát triển đi theo đường xoáy ốc quanh co, có thể thụt lùi tạm thời nhưng xu hướng chung vẫn tiến lên",
+      "Phát triển là vòng tròn khép kín nên trước sau gì lịch sử xã hội cũng quay về đúng điểm xuất phát cũ",
+      "Trong đời sống xã hội, cái mới tự phát chiến thắng cái cũ nên con người không cần hành động có ý thức"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Quy luật phủ định của phủ định giúp nhận thức phát triển là quá trình quanh co, phức tạp, không thẳng tắp và có thể có thụt lùi tạm thời nhưng khuynh hướng chung vẫn tiến lên theo đường xoáy ốc (Giáo trình, tr. 254, 256)."
+  },
+  {
+    "id": "V2.58",
+    "c": 2,
+    "n": 58,
+    "lvl": "kho",
+    "q": "Khi phân tích khái niệm \"khách thể nhận thức\" và \"đối tượng nhận thức\" trong lý luận nhận thức duy vật biện chứng, nhận định nào sau đây là CHÍNH XÁC?",
+    "opts": [
+      "Khách thể nhận thức là bộ phận hiện thực nằm trong miền nhận thức (vật chất hay tinh thần) và rộng hơn đối tượng",
+      "Khách thể nhận thức hoàn toàn đồng nhất với toàn bộ thế giới hiện thực khách quan rộng lớn trong vũ trụ",
+      "Khách thể nhận thức chỉ bao gồm các vật thể vật chất hữu hình, tuyệt đối không thể là tư duy hay tinh thần",
+      "Khách thể nhận thức mang tính bất biến trong suốt lịch sử, không thay đổi theo trình độ phát triển thực tiễn"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Khách thể nhận thức không đồng nhất với toàn bộ hiện thực khách quan, có thể là vật chất hoặc tư duy/tinh thần, mang tính lịch sử - xã hội và rộng hơn đối tượng nhận thức (Giáo trình, tr. 265)."
+  },
+  {
+    "id": "V2.59",
+    "c": 2,
+    "n": 59,
+    "lvl": "vua",
+    "q": "Các nhà vật lý xây dựng máy gia tốc hạt lớn LHC để tạo ra những vụ va chạm hạt ở mức năng lượng cực cao không sẵn có trên mặt đất nhằm kiểm chứng sự tồn tại của hạt Higgs. Hoạt động này thuộc hình thức cơ bản nào của thực tiễn và có đặc điểm nổi bật gì?",
+    "opts": [
+      "Hoạt động sản xuất vật chất nhằm trực tiếp tạo ra của cải và tư liệu tiêu dùng hàng ngày",
+      "Hoạt động chính trị - xã hội nhằm cải biến các quan hệ quyền lực và thiết chế nhà nước",
+      "Hoạt động tư duy trừu tượng thuần túy không thuộc phạm vi hoạt động thực tiễn vật chất",
+      "Thực nghiệm khoa học: con người chủ động tạo điều kiện không sẵn có để nghiên cứu theo mục đích"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Thực nghiệm khoa học là hình thức đặc biệt của thực tiễn, trong đó con người chủ động tạo ra các điều kiện không có sẵn trong tự nhiên để nghiên cứu theo mục đích đề ra (Giáo trình, tr. 270)."
+  },
+  {
+    "id": "V2.60",
+    "c": 2,
+    "n": 60,
+    "lvl": "kho",
+    "q": "Trong lịch sử khoa học, cơ học Newton từng được thực tiễn kiểm chứng là đúng đắn suốt hàng trăm năm, nhưng đến đầu thế kỷ XX thực tiễn thí nghiệm tốc độ gần ánh sáng lại cho thấy giới hạn của nó và mở đường cho thuyết tương đối Einstein. Sự kiện này giải thích điều gì về \"tính tuyệt đối\" và \"tính tương đối\" của thực tiễn với tư cách tiêu chuẩn chân lý?",
+    "opts": [
+      "Thực tiễn không còn là tiêu chuẩn duy nhất của chân lý mà cần thay bằng sự đồng thuận của số đông",
+      "Do thực tiễn mang tính tương đối nên toàn bộ thành tựu khoa học trước đây đều là sai lầm hoàn toàn",
+      "Thực tiễn là tiêu chuẩn khách quan duy nhất nhưng luôn phát triển nên không xác nhận vĩnh viễn một lần",
+      "Chỉ có suy luận lôgích hình thức mới có tính tuyệt đối, còn thực tiễn hoàn toàn mang tính chủ quan"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Thực tiễn là tiêu chuẩn chân lý vừa có tính tuyệt đối (tiêu chuẩn khách quan duy nhất) vừa có tính tương đối (bản thân thực tiễn luôn phát triển nên không xác nhận hay bác bỏ hoàn toàn một lần là xong) (Giáo trình, tr. 273)."
+  },
+  {
+    "id": "V2.61",
+    "c": 2,
+    "n": 61,
+    "lvl": "vua",
+    "q": "Sau khi rời khỏi phòng trưng bày ô tô điện, khách hàng vẫn có thể hình dung lại khá rõ nét dáng vẻ, màu sắc và nội thất của chiếc xe đó trong đầu dù chiếc xe không còn trực tiếp tác động vào giác quan nữa. Hình ảnh này thuộc hình thức nào của quá trình nhận thức?",
+    "opts": [
+      "Cảm giác: phản ánh từng thuộc tính riêng lẻ khi vật tác động trực tiếp vào giác quan",
+      "Biểu tượng: tái hiện hình ảnh sự vật trong óc và là khâu trung gian lên nhận thức lý tính",
+      "Tri giác: tổng hợp trực tiếp nhiều cảm giác tại thời điểm đang quan sát trực tiếp sự vật",
+      "Khái niệm: hình thức tư duy trừu tượng phản ánh những thuộc tính bản chất chung của sự vật"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Biểu tượng là hình ảnh sự vật được tái hiện trong óc khi sự vật không trực tiếp tác động vào giác quan; là hình thức cao nhất của nhận thức cảm tính và khâu trung gian lên lý tính (Giáo trình, tr. 275-276)."
+  },
+  {
+    "id": "V2.62",
+    "c": 2,
+    "n": 62,
+    "lvl": "kho",
+    "q": "Trong một doanh nghiệp, người thứ nhất chỉ tin vào những gì mắt thấy tai nghe tại xưởng, coi thường phân tích dữ liệu và lý thuyết quản trị; người thứ hai lại chỉ ngồi phòng lạnh xây dựng mô hình toán học trừu tượng mà không bao giờ khảo sát thực tế sản xuất. Dưới góc độ quan hệ giữa nhận thức cảm tính và nhận thức lý tính, hai người này lần lượt sa vào khuynh hướng sai lầm nào?",
+    "opts": [
+      "Chủ nghĩa duy cảm và chủ nghĩa duy lý",
+      "Chủ nghĩa duy lý và chủ nghĩa duy cảm",
+      "Thuyết khả tri và thuyết bất khả tri",
+      "Phép biện chứng và chủ nghĩa siêu hình"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Cường điệu nhận thức cảm tính, hạ thấp lý tính rơi vào chủ nghĩa duy cảm; ngược lại, cường điệu thái quá nhận thức lý tính, hạ thấp cảm tính rơi vào chủ nghĩa duy lý (Giáo trình, tr. 279)."
+  },
+  {
+    "id": "V2.63",
+    "c": 2,
+    "n": 63,
+    "lvl": "vua",
+    "q": "Một nhà nghiên cứu quan sát 500 doanh nghiệp áp dụng chuyển đổi số thành công và rút ra nhận định khái quát cho cả ngành; sau đó, một chuyên gia khác lấy quy luật chung của ngành để phân tích dự báo cho một doanh nghiệp cụ thể. Hai thao tác tư duy lý tính này lần lượt là loại hình suy lý nào?",
+    "opts": [
+      "Suy lý diễn dịch (từ chung đến riêng) và suy lý quy nạp (từ riêng đến chung)",
+      "Phán đoán đơn nhất về từng đối tượng và phán đoán đặc thù về một nhóm",
+      "Suy lý quy nạp (từ cái riêng đến cái chung) và suy lý diễn dịch (từ cái chung đến cái riêng)",
+      "Tri giác tổng hợp trực tiếp và biểu tượng tái hiện cảm tính trong trí nhớ"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Quy nạp đi từ tri thức về riêng từng đối tượng khái quát thành tri thức chung; diễn dịch đi từ tri thức chung rút ra kết luận về riêng từng đối tượng (Giáo trình, tr. 278)."
+  },
+  {
+    "id": "V2.64",
+    "c": 2,
+    "n": 64,
+    "lvl": "kho",
+    "q": "Trên mạng xã hội, một thông tin sai lệch nhận được hàng triệu lượt thích và sự tán thành của số đông, đồng thời mang lại lợi nhuận lớn cho người đăng tải. Nếu có người cho rằng \"cái gì được số đông tán thành và có ích cho mình thì đó là chân lý\", quan điểm này vi phạm trực tiếp tính chất nào của chân lý theo triết học Mác - Lênin?",
+    "opts": [
+      "Tính tương đối của chân lý khi cho rằng tri thức luôn biến đổi theo cảm xúc cộng đồng",
+      "Tính trừu tượng của chân lý khi tách rời tri thức khỏi các điều kiện lịch sử cụ thể",
+      "Tính cảm tính của chân lý khi khẳng định tri thức chỉ được xác nhận qua giác quan",
+      "Tính khách quan của chân lý vì chân lý phù hợp thực tại, không lệ thuộc số đông hay lợi ích"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Chân lý bao giờ cũng khách quan: chỉ phụ thuộc vào thực tại khách quan và được thực tiễn kiểm nghiệm, không phụ thuộc số đông, lợi ích hay sự quy ước (Giáo trình, tr. 272, 281)."
+  },
+  {
+    "id": "V2.65",
+    "c": 2,
+    "n": 65,
+    "lvl": "kho",
+    "q": "Khẳng định \"nước sôi ở 100°C\" chỉ đúng trong điều kiện áp suất tiêu chuẩn 1 atm với nước nguyên chất; lên đỉnh núi cao áp suất thấp hơn thì nước sôi ở nhiệt độ thấp hơn. Ví dụ này minh họa rõ nhất tính chất nào của chân lý và đòi hỏi nguyên tắc phương pháp luận gì?",
+    "opts": [
+      "Tính tương đối cực đoan, dẫn tới phủ nhận hoàn toàn tính khách quan của tri thức khoa học",
+      "Tính cụ thể của chân lý, đòi hỏi quán triệt quan điểm lịch sử - cụ thể và sáng tạo",
+      "Tính chủ quan của chân lý, khẳng định định luật vật lý tùy thuộc vị trí người quan sát",
+      "Tính giáo điều của chân lý, đòi hỏi áp dụng cứng nhắc thông số 100°C cho mọi độ cao"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Không có chân lý trừu tượng, chung chung; chân lý luôn cụ thể gắn với điều kiện, không gian, thời gian xác định, do đó đòi hỏi quan điểm lịch sử - cụ thể và sáng tạo (Giáo trình, tr. 282-283)."
+  },
+  {
+    "id": "V3.1",
+    "c": 3,
+    "n": 1,
+    "lvl": "kho",
+    "q": "Một sinh viên giải thích quan điểm duy vật lịch sử rằng: \"Theo C.Mác và Ph.Ăngghen, nhân tố kinh tế là nhân tố quyết định duy nhất mọi sự kiện lịch sử, còn chính trị, văn hóa hay tư tưởng không hề có vai trò gì\". Vận dụng bức thư nổi tiếng của Ph.Ăngghen được trích trong Giáo trình, nhận xét nào đúng về cách hiểu này?",
+    "opts": [
+      "Hoàn toàn chính xác vì chủ nghĩa duy vật lịch sử chỉ công nhận tác động một chiều từ sản xuất vật chất",
+      "Chưa chính xác vì theo Ph.Ăngghen, nhân tố quyết định xét đến cùng của lịch sử chính là tư tưởng đạo đức",
+      "Chỉ đúng với thời kỳ công xã nguyên thủy, còn xã hội hiện đại kinh tế không còn vai trò quyết định nào",
+      "Xuyên tạc chủ nghĩa duy vật lịch sử, vì sản xuất đời sống hiện thực quyết định xét đến cùng chứ không duy nhất"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Ph.Ăngghen khẳng định: nhân tố quyết định xét đến cùng là sản xuất và tái sản xuất đời sống hiện thực; xuyên tạc thành nhân tố kinh tế là nhân tố quyết định duy nhất là biến nó thành câu trống rỗng, trừu tượng, vô nghĩa (Giáo trình, tr. 288-289)."
+  },
+  {
+    "id": "V3.2",
+    "c": 3,
+    "n": 2,
+    "lvl": "vua",
+    "q": "Sự sản xuất xã hội (sản xuất và tái sản xuất ra đời sống hiện thực) bao gồm ba phương diện không tách rời nhau nào, và phương diện nào giữ vai trò là cơ sở của sự tồn tại, phát triển xã hội?",
+    "opts": [
+      "Sản xuất vật chất, sản xuất tinh thần và sản xuất ra con người; trong đó sản xuất vật chất là cơ sở",
+      "Sản xuất nông nghiệp, sản xuất công nghiệp và sản xuất dịch vụ; trong đó công nghiệp là cơ sở",
+      "Sản xuất công cụ, sản xuất hàng hóa và sản xuất tri thức; trong đó sản xuất tri thức là cơ sở đầu tiên",
+      "Sản xuất cá nhân, sản xuất gia đình và sản xuất nhà nước; cả ba phương diện có vai trò hoàn toàn như nhau"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Sự sản xuất xã hội gồm 3 phương diện: sản xuất vật chất, sản xuất tinh thần và sản xuất ra bản thân con người; sản xuất vật chất là cơ sở quyết định xét đến cùng (Giáo trình, tr. 289)."
+  },
+  {
+    "id": "V3.3",
+    "c": 3,
+    "n": 3,
+    "lvl": "vua",
+    "q": "Trong một dây chuyền sản xuất hiện đại, công cụ lao động ngày càng tự động hóa cao bằng rôbốt và phần mềm điều khiển. Dù vậy, vì sao theo chủ nghĩa duy vật lịch sử, người lao động vẫn là nhân tố hàng đầu giữ vai trò quyết định trong lực lượng sản xuất?",
+    "opts": [
+      "Vì tổng số lượng công nhân trong mọi nhà máy hiện đại bao giờ cũng nhiều hơn số lượng máy móc",
+      "Vì công cụ lao động tự động thực chất chỉ thuộc về đối tượng lao động chứ không phải tư liệu lao động",
+      "Vì người lao động sáng tạo, sử dụng công cụ và trực tiếp tạo ra giá trị mới lớn hơn giá trị ban đầu",
+      "Vì năng suất của mọi hệ thống máy móc hiện đại hoàn toàn độc lập với trình độ làm chủ của con người"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Người lao động là chủ thể sáng tạo và sử dụng công cụ; tư liệu sản xuất suy đến cùng là sản phẩm lao động của con người và người lao động sáng tạo ra giá trị mới lớn hơn giá trị ban đầu (Giáo trình, tr. 295)."
+  },
+  {
+    "id": "V3.4",
+    "c": 3,
+    "n": 4,
+    "lvl": "kho",
+    "q": "Trong cuộc Cách mạng công nghiệp lần thứ tư hiện nay, luận điểm dự báo của C.Mác về \"tri thức xã hội phổ biến trở thành lực lượng sản xuất trực tiếp\" thể hiện qua đặc điểm thực tiễn nào sau đây?",
+    "opts": [
+      "Khoa học tách rời công cụ lao động hiện đại và chỉ tồn tại trong phạm vi nghiên cứu lý thuyết thuần túy",
+      "Khoa học phát triển \"vượt trước\", tạo phát minh công nghệ và kết tinh trực tiếp vào mọi yếu tố sản xuất",
+      "Khoa học thay thế vai trò quan hệ sở hữu nên xã hội không còn cần điều chỉnh quan hệ sản xuất nữa",
+      "Khoa học làm tỷ trọng lao động cơ bắp tăng nhanh hơn nhiều so với tỷ trọng lao động trí tuệ chuyên sâu"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Khoa học trở thành LLSX trực tiếp: tạo ra phát minh, sáng chế, bí mật công nghệ; rút ngắn khoảng cách ứng dụng; phát triển \"vượt trước\" và kết tinh, \"vật hóa\" vào mọi yếu tố sản xuất (Giáo trình, tr. 296)."
+  },
+  {
+    "id": "V3.5",
+    "c": 3,
+    "n": 5,
+    "lvl": "kho",
+    "q": "Khi phân tích sự phát triển của lực lượng sản xuất ở cả hai phương diện \"tính chất\" và \"trình độ\", dấu hiệu nào sau đây phản ánh đúng phương diện \"tính chất\" của lực lượng sản xuất?",
+    "opts": [
+      "Mức độ hiện đại của dây chuyền tự động hóa và trình độ tay nghề chuyên môn của đội ngũ kỹ sư",
+      "Tỷ lệ phần trăm lợi nhuận doanh nghiệp được phân phối cho người lao động vào cuối mỗi quý sản xuất",
+      "Chế độ sở hữu nhà nước hay chế độ sở hữu tư nhân đối với toàn bộ nhà xưởng và hệ thống máy móc",
+      "Tính chất cá nhân hay tính chất xã hội hóa trong quá trình sử dụng các tư liệu sản xuất"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Tính chất của LLSX nói lên tính chất cá nhân hoặc tính chất xã hội hóa trong việc sử dụng tư liệu sản xuất; còn trình độ thể hiện ở công cụ, tổ chức, khoa học, kỹ năng và phân công lao động (Giáo trình, tr. 295-296)."
+  },
+  {
+    "id": "V3.6",
+    "c": 3,
+    "n": 6,
+    "lvl": "vua",
+    "q": "Một công ty phần mềm trả lương cào bằng như nhau cho cả lập trình viên sáng tạo năng suất cao lẫn người làm việc cầm chừng, khiến nhân sự giỏi rời đi và năng suất chung sụt giảm mạnh. Dưới góc độ cấu trúc quan hệ sản xuất, bất cập này phát sinh trực tiếp từ mặt nào?",
+    "opts": [
+      "Quan hệ phân phối sản phẩm lao động bất hợp lý làm triệt tiêu động lực lợi ích của người lao động",
+      "Quan hệ kỹ thuật giữa con người với giới tự nhiên trong khâu khai thác nguyên liệu thô ban đầu",
+      "Quan hệ chính trị - pháp quyền thuộc kiến trúc thượng tầng của bộ máy quản lý hành chính xã hội",
+      "Quan hệ sở hữu công hữu đối với tài nguyên thiên nhiên và đất đai trên phạm vi toàn quốc gia"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Quan hệ phân phối kích thích trực tiếp lợi ích con người, là \"chất xúc tác\" kinh tế thúc đẩy tốc độ, nhịp điệu sản xuất; hoặc ngược lại làm trì trệ, kìm hãm sản xuất (Giáo trình, tr. 298)."
+  },
+  {
+    "id": "V3.7",
+    "c": 3,
+    "n": 7,
+    "lvl": "vua",
+    "q": "Trước năm 1986 ở Việt Nam, trong khi trình độ lực lượng sản xuất còn thấp, phổ biến là lao động thủ công phân tán, nhưng ta lại nóng vội xóa bỏ sớm các thành phần kinh tế tư nhân, cá thể để nhanh chóng thiết lập chế độ công hữu quy mô lớn thuần nhất. Sai lầm này thuộc dạng không phù hợp nào giữa quan hệ sản xuất và lực lượng sản xuất?",
+    "opts": [
+      "Quan hệ sản xuất \"đi sau\" quá xa so với lực lượng sản xuất vốn đã đạt trình độ tự động hóa rất cao",
+      "Sự phù hợp tuyệt đối khiến lực lượng sản xuất mất đi mọi mâu thuẫn bên trong để tiếp tục phát triển",
+      "Quan hệ sản xuất \"vượt trước\" quá xa một cách giả tạo so với trình độ thực tế của lực lượng sản xuất",
+      "Bất cập thuần túy về phương tiện vận tải và hạ tầng kỹ thuật giao thông tại từng địa phương riêng lẻ"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Quan hệ sản xuất \"đi sau\" hay \"vượt trước\" quá xa trình độ phát triển của LLSX đều không phù hợp và đều kìm hãm LLSX (Giáo trình, tr. 108, 302)."
+  },
+  {
+    "id": "V3.8",
+    "c": 3,
+    "n": 8,
+    "lvl": "kho",
+    "q": "Theo Giáo trình, đặc điểm vận động riêng của quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất dưới chủ nghĩa xã hội là gì?",
+    "opts": [
+      "Sự phù hợp luôn diễn ra hoàn toàn tự động ngay sau khi giai cấp công nhân giành được chính quyền",
+      "Không diễn ra \"tự động\" mà đòi hỏi trình độ tự giác cao; nếu vận dụng sai quan hệ này vẫn có thể \"biến dạng\"",
+      "Dưới chủ nghĩa xã hội hoàn toàn triệt tiêu mọi sự khác biệt giữa lực lượng sản xuất và quan hệ sản xuất",
+      "Dưới chủ nghĩa xã hội, quan hệ sản xuất quyết định hoàn toàn lực lượng sản xuất bằng mệnh lệnh hành chính"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Trong xã hội XHCN, sự phù hợp không diễn ra \"tự động\", đòi hỏi trình độ tự giác cao; quan hệ biện chứng LLSX - QHSX có thể bị \"biến dạng\" nếu nhận thức và vận dụng không đúng quy luật (Giáo trình, tr. 304)."
+  },
+  {
+    "id": "V3.9",
+    "c": 3,
+    "n": 9,
+    "lvl": "vua",
+    "q": "Trong thực tế đời sống xã hội, một số người vẫn hay dùng cụm từ \"cơ sở hạ tầng\" để nói về đường cao tốc, cầu cảng, lưới điện. Tuy nhiên, trong triết học Mác - Lênin, khái niệm \"cơ sở hạ tầng\" của xã hội thực chất dùng để chỉ điều gì?",
+    "opts": [
+      "Hệ thống công trình giao thông, viễn thông, năng lượng và cơ sở vật chất kỹ thuật của nền kinh tế",
+      "Toàn bộ hệ thống công cụ lao động và đối tượng lao động hiện đại của quốc gia thời công nghiệp hóa",
+      "Toàn bộ quan hệ sản xuất (thống trị, tàn dư, mầm mống) hợp thành cơ cấu kinh tế hiện thực của xã hội",
+      "Toàn bộ các cơ quan hành chính nhà nước cấp cơ sở từ cấp quận, huyện đến cấp phường, xã địa phương"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Cần phân biệt nghĩa thông thường với phạm trù triết học: cơ sở hạ tầng là toàn bộ những quan hệ sản xuất (thống trị, tàn dư, mầm mống) hợp thành cơ cấu kinh tế hiện thực của xã hội (Giáo trình, tr. 305-306)."
+  },
+  {
+    "id": "V3.10",
+    "c": 3,
+    "n": 10,
+    "lvl": "kho",
+    "q": "Khi cơ sở hạ tầng của một xã hội biến đổi căn bản từ chế độ phong kiến sang chế độ tư bản chủ nghĩa, bộ phận nào của kiến trúc thượng tầng thường có mối liên hệ trực tiếp nhất với cơ sở hạ tầng nên biến đổi nhanh chóng, còn bộ phận nào có liên hệ gián tiếp nên biến đổi chậm hơn?",
+    "opts": [
+      "Chính trị và pháp lý biến đổi nhanh chóng; tôn giáo, nghệ thuật, triết học, đạo đức biến đổi chậm hơn",
+      "Tôn giáo, nghệ thuật và đạo đức biến đổi nhanh nhất; còn chính trị, pháp luật và nhà nước chậm nhất",
+      "Toàn bộ các hình thái ý thức và thiết chế kiến trúc thượng tầng đều biến đổi đồng loạt cùng một nhịp",
+      "Chỉ có đạo đức và nghệ thuật thay đổi nhanh chóng, còn thiết chế chính trị và nhà nước giữ nguyên cũ"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Chính trị và pháp lý có liên hệ trực tiếp với CSHT nên thay đổi nhanh chóng cùng CSHT; tôn giáo, nghệ thuật, triết học, đạo đức liên hệ gián tiếp nên thay đổi chậm hơn (Giáo trình, tr. 307, 310)."
+  },
+  {
+    "id": "V3.11",
+    "c": 3,
+    "n": 11,
+    "lvl": "kho",
+    "q": "Ph.Ăngghen khẳng định: \"Bạo lực (tức là quyền lực nhà nước) - cũng là một sức mạnh kinh tế\". Vận dụng luận điểm này vào vai trò của Nhà nước đối với phát triển kinh tế, nhận định nào sau đây là ĐÚNG?",
+    "opts": [
+      "Quyền lực nhà nước có thể tự đặt ra quy luật kinh tế trái quy luật khách quan mà vẫn thúc đẩy tăng trưởng",
+      "Nhà nước chỉ thực hiện chức năng trấn áp chính trị thuần túy chứ không có khả năng tác động vào kinh tế",
+      "Bạo lực và quyền lực nhà nước luôn luôn là yếu tố kìm hãm nền kinh tế trong tất cả các chế độ xã hội",
+      "Nhà nước tác động mạnh mẽ trở lại kinh tế: cùng chiều quy luật thì thúc đẩy nhanh, ngược chiều sẽ kìm hãm"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Quyền lực nhà nước tác động mạnh mẽ trở lại kinh tế theo 2 chiều cơ bản: cùng hướng với sự phát triển kinh tế sẽ thúc đẩy nhanh hơn; ngược hướng sẽ kìm hãm (Giáo trình, tr. 312-313)."
+  },
+  {
+    "id": "V3.12",
+    "c": 3,
+    "n": 12,
+    "lvl": "kho",
+    "q": "So sánh sự hình thành cơ sở hạ tầng và kiến trúc thượng tầng xã hội chủ nghĩa với các chế độ xã hội trước đó (như tư bản chủ nghĩa), đâu là điểm đặc thù quan trọng được Giáo trình nhấn mạnh?",
+    "opts": [
+      "Cơ sở hạ tầng xã hội chủ nghĩa tự phát hình thành hoàn chỉnh ngay trong lòng xã hội tư bản trước cách mạng",
+      "Không hình thành tự phát trong xã hội cũ; kiến trúc thượng tầng chính trị XHCN là tiền đề tạo cơ sở hạ tầng XHCN",
+      "Kiến trúc thượng tầng xã hội chủ nghĩa chỉ ra đời sau khi đã hoàn tất xây dựng 100% cơ sở hạ tầng mới",
+      "Nhà nước xã hội chủ nghĩa đứng ngoài trung lập, không trực tiếp định hướng và tổ chức xây dựng cơ sở kinh tế"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "CSHT và KTTT XHCN không hình thành tự phát trong lòng xã hội cũ; sự thiết lập KTTT chính trị XHCN (sau khi giành chính quyền) là tiền đề cho sự hình thành, phát triển CSHT XHCN (Giáo trình, tr. 313-314)."
+  },
+  {
+    "id": "V3.13",
+    "c": 3,
+    "n": 13,
+    "lvl": "vua",
+    "q": "Trong sự nghiệp đổi mới đất nước, Đảng Cộng sản Việt Nam vận dụng quy luật quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng (giữa kinh tế và chính trị) theo phương châm cụ thể nào?",
+    "opts": [
+      "Tập trung đổi mới triệt để toàn bộ hệ thống chính trị trước rồi mới tiến hành cải cách kinh tế",
+      "Chỉ tiến hành đổi mới mạnh mẽ về kinh tế, giữ nguyên hoàn toàn hệ thống chính trị như cũ",
+      "Đổi mới toàn diện, lấy đổi mới kinh tế là trung tâm đồng thời đổi mới chính trị thận trọng, vững chắc",
+      "Tiến hành liệu pháp sốc xóa bỏ đồng loạt vai trò định hướng kinh tế của Nhà nước và hệ thống chính trị"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Đảng chủ trương đổi mới toàn diện cả kinh tế và chính trị, trong đó đổi mới kinh tế là trung tâm, đồng thời đổi mới chính trị từng bước thận trọng vững chắc, gắn đổi mới - ổn định - phát triển (Giáo trình, tr. 316)."
+  },
+  {
+    "id": "V3.14",
+    "c": 3,
+    "n": 14,
+    "lvl": "kho",
+    "q": "V.I.Lênin viết: \"Chính trị là sự biểu hiện tập trung của kinh tế... Chính trị không thể không chiếm địa vị hàng đầu so với kinh tế\". Cách hiểu nào sau đây đúng tinh thần biện chứng duy vật lịch sử đối với luận điểm này?",
+    "opts": [
+      "Kinh tế xét đến cùng quyết định, nhưng phải giải quyết đúng chính trị mới bảo vệ, thúc đẩy lợi ích kinh tế",
+      "V.I.Lênin đã thay đổi lập trường duy vật lịch sử để khẳng định chính trị sinh ra và quyết định kinh tế",
+      "Mọi hoạt động sản xuất kinh tế đều phải tạm dừng vô thời hạn cho đến khi giải quyết xong vấn đề chính trị",
+      "Lĩnh vực chính trị tồn tại hoàn toàn độc lập, không liên hệ gì với lợi ích kinh tế cơ bản của các giai cấp"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Kinh tế quyết định chính trị, nhưng KTTT tác động mạnh mẽ trở lại CSHT chủ yếu qua đường lối, chính sách của đảng và nhà nước vì lợi ích kinh tế sống còn nên chính trị giữ vai trò định hướng hàng đầu (Giáo trình, tr. 315-316)."
+  },
+  {
+    "id": "V3.15",
+    "c": 3,
+    "n": 15,
+    "lvl": "vua",
+    "q": "Trong học thuyết hình thái kinh tế - xã hội, tiêu chuẩn quan trọng nhất để phân biệt bản chất của các chế độ xã hội khác nhau (ví dụ chế độ phong kiến khác chế độ tư bản chủ nghĩa) là yếu tố nào, và yếu tố nào là tiêu chuẩn khách quan phân biệt các thời đại kinh tế?",
+    "opts": [
+      "Kiến trúc thượng tầng phân biệt chế độ xã hội; còn tâm lý xã hội phân biệt các thời đại kinh tế",
+      "Điều kiện địa lý tự nhiên phân biệt chế độ xã hội; còn quy mô dân số phân biệt các thời đại kinh tế",
+      "Hình thái tôn giáo chủ đạo phân biệt chế độ xã hội; còn hệ thống pháp luật phân biệt thời đại kinh tế",
+      "Quan hệ sản xuất phân biệt bản chất các chế độ xã hội; còn lực lượng sản xuất phân biệt thời đại kinh tế"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Lực lượng sản xuất là tiêu chuẩn khách quan phân biệt các thời đại kinh tế; quan hệ sản xuất là tiêu chuẩn quan trọng nhất phân biệt bản chất các chế độ xã hội khác nhau (Giáo trình, tr. 294, 317)."
+  },
+  {
+    "id": "V3.16",
+    "c": 3,
+    "n": 16,
+    "lvl": "kho",
+    "q": "Theo học thuyết hình thái kinh tế - xã hội, vì sao nhiều quốc gia (như Mỹ bỏ qua phong kiến, Việt Nam bỏ qua chế độ tư bản chủ nghĩa) có thể phát triển \"bỏ qua\" một hình thái kinh tế - xã hội mà vẫn tuân theo quy luật lịch sử - tự nhiên?",
+    "opts": [
+      "Vì lịch sử nhân loại vận động hoàn toàn ngẫu nhiên, không có bất kỳ quy luật khách quan chung nào chi phối",
+      "Do phát triển không đều, giao lưu quốc tế, kế thừa lịch sử và nhân tố chủ quan giúp tăng trưởng nhảy vọt LLSX",
+      "Vì các quốc gia đi sau có thể hoàn toàn bỏ qua nhiệm vụ xây dựng lực lượng sản xuất và khoa học công nghệ",
+      "Vì ý chí chủ quan của nhà cầm quyền có thể tùy ý chọn bất kỳ chế độ xã hội nào bất chấp điều kiện thời đại"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Do quy luật phát triển không đều, giao lưu hợp tác quốc tế, quy luật kế thừa và nhân tố chủ quan, một số quốc gia có thể rút ngắn/bỏ qua hình thái KT-XH; cốt lõi là tăng trưởng nhảy vọt LLSX (Giáo trình, tr. 320-321, 323)."
+  },
+  {
+    "id": "V3.17",
+    "c": 3,
+    "n": 17,
+    "lvl": "kho",
+    "q": "Một số học giả hiện đại đề xuất dùng lý thuyết \"ba làn sóng văn minh\" (nông nghiệp — công nghiệp — hậu công nghiệp/trí tuệ) của Alvin Toffler để thay thế hoàn toàn học thuyết hình thái kinh tế - xã hội của C.Mác. Căn cứ vào Giáo trình, hạn chế cốt lõi khiến lý thuyết của Toffler không thể thay thế học thuyết của C.Mác là gì?",
+    "opts": [
+      "Tuyệt đối hóa yếu tố kỹ thuật - LLSX, xem nhẹ quan hệ sản xuất và kiến trúc thượng tầng của chế độ xã hội",
+      "Hoàn toàn không đề cập tới sự phát triển của khoa học - công nghệ hay vai trò của nền kinh tế tri thức",
+      "Chỉ tập trung giải thích các xung đột tôn giáo và bản sắc văn hóa mà bỏ quên vai trò kỹ thuật sản xuất",
+      "Phủ nhận sạch trơn sự tồn tại thực tế của nền văn minh nông nghiệp và văn minh công nghiệp trong lịch sử"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Cách tiếp cận nền văn minh của A. Toffler có giá trị cập nhật KH-CN nhưng sai lầm nếu thay thế học thuyết hình thái KT-XH vì tuyệt đối hóa LLSX, xem nhẹ QHSX và KTTT, xóa nhòa bản chất chế độ xã hội (Giáo trình, tr. 324, 328-329)."
+  },
+  {
+    "id": "V3.18",
+    "c": 3,
+    "n": 18,
+    "lvl": "vua",
+    "q": "Học thuyết \"Sự kết thúc của lịch sử\" (1989, 1992) của Francis Fukuyama tuyên bố dân chủ tự do tư bản phương Tây là điểm dừng cuối cùng của lịch sử nhân loại. Thực tiễn lịch sử đầu thế kỷ XXI nào đã trực tiếp bác bỏ tín điều này theo phân tích của Giáo trình?",
+    "opts": [
+      "Sự bùng nổ của cuộc Cách mạng công nghiệp lần thứ nhất tại nước Anh vào nửa cuối thế kỷ XVIII",
+      "Sự ra đời của học thuyết tế bào và học thuyết tiến hóa của các loài sinh vật trong thế kỷ XIX",
+      "Vụ 11/9, khủng hoảng tài chính 2007 - 2008 và phong trào Chiếm phố Wall 2011 phơi bày mâu thuẫn CNTB",
+      "Sự hoàn tất quá trình đồng hóa mọi bản sắc văn hóa dân tộc trên thế giới thành một mô hình duy nhất"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Thực tiễn như vụ 11/9, khủng hoảng tài chính 2007-2008, phong trào Chiếm phố Wall 2011 đã bác bỏ luận điểm Fukuyama, phơi bày bản chất bất bình đẳng và mâu thuẫn của CNTB (Giáo trình, tr. 325-326)."
+  },
+  {
+    "id": "V3.19",
+    "c": 3,
+    "n": 19,
+    "lvl": "kho",
+    "q": "Khi phê phán học thuyết \"Sự va chạm của các nền văn minh\" của Samuel P. Huntington (cho rằng nguyên nhân căn bản của xung đột toàn cầu tương lai là văn hóa giữa 7 nền văn minh chứ không phải kinh tế hay ý thức hệ), Giáo trình chỉ ra những điểm phiến diện chủ yếu nào?",
+    "opts": [
+      "Quá đề cao vai trò của lợi ích kinh tế và đấu tranh giai cấp nên xem nhẹ sự đa dạng của các nền văn hóa",
+      "Lạc quan một chiều khi cho rằng thế giới sau Chiến tranh lạnh sẽ hoàn toàn hòa bình không còn xung đột",
+      "Đứng trên lập trường giai cấp vô sản cực đoan để kêu gọi xóa bỏ toàn bộ giá trị các nền văn minh cổ đại",
+      "Quá đề cao yếu tố văn minh, xem nhẹ kinh tế - chính trị - quân sự và bỏ qua xung đột trong cùng văn minh"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Huntington quá đề cao yếu tố văn minh, xem nhẹ kinh tế - chính trị - quân sự và bỏ qua thực tế xung đột diễn ra ngay giữa các nước trong cùng một nền văn minh hay trong một quốc gia (Giáo trình, tr. 327-328)."
+  },
+  {
+    "id": "V3.20",
+    "c": 3,
+    "n": 20,
+    "lvl": "vua",
+    "q": "Nhiều nhà xã hội học tư sản phân chia giai cấp trong xã hội hiện đại dựa theo các tiêu chí như mức thu nhập, nghề nghiệp, trình độ học vấn, lối sống hoặc uy tín xã hội. Dưới góc nhìn của chủ nghĩa duy vật lịch sử, mục đích và hạn chế thực chất của cách phân chia này là gì?",
+    "opts": [
+      "Làm sáng tỏ nguồn gốc kinh tế sâu xa của tình trạng áp bức và bóc lột giá trị thặng dư trong xã hội",
+      "Dùng tiêu chí chủ quan để né tránh vấn đề sở hữu tư liệu sản xuất, nhằm làm mờ sự đối kháng giai cấp",
+      "Hoàn toàn thống nhất với định nghĩa giai cấp kinh điển của V.I.Lênin trong tác phẩm Sáng kiến vĩ đại",
+      "Phản ánh đầy đủ và chính xác địa vị của từng tập đoàn người trong hệ thống tổ chức lao động xã hội"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Các lý thuyết tư sản dựa trên tiêu chí chủ quan (lối sống, mức sống, uy tín...) nhằm né tránh vấn đề sở hữu TLSX chủ yếu, mưu toan làm mờ sự khác biệt và đối kháng giai cấp (Giáo trình, tr. 330-331)."
+  },
+  {
+    "id": "V3.21",
+    "c": 3,
+    "n": 21,
+    "lvl": "kho",
+    "q": "Trong thư gửi G. Vâyđơmayơ ngày 5/3/1852, C.Mác đã tự khái quát ba điểm mới đột phá trong lý luận giai cấp của mình (khác với các nhà sử học và kinh tế học tư sản trước đó đã phát hiện ra giai cấp). Nội dung nào sau đây thuộc ba điểm mới đó?",
+    "opts": [
+      "Chứng minh giai cấp tồn tại vĩnh viễn gắn liền với bản năng tự nhiên của xã hội loài người từ thuở sơ khai",
+      "Chứng minh đấu tranh giai cấp tự động chấm dứt nhờ thỏa hiệp lợi ích mà không cần đến chuyên chính vô sản",
+      "Giai cấp gắn với giai đoạn lịch sử sản xuất; đấu tranh giai cấp tất yếu dẫn tới chuyên chính vô sản để xóa giai cấp",
+      "Chứng minh nguyên nhân kinh tế trực tiếp sản sinh ra các giai cấp là sự khác biệt về tôn giáo và chủng tộc"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Ba cống hiến mới của C.Mác trong thư gửi Vâyđơmayơ (5/3/1852): giai cấp gắn với giai đoạn lịch sử nhất định của sản xuất; đấu tranh giai cấp tất yếu dẫn tới chuyên chính vô sản; chuyên chính vô sản là bước quá độ thủ tiêu mọi giai cấp (Giáo trình, tr. 330)."
+  },
+  {
+    "id": "V3.22",
+    "c": 3,
+    "n": 22,
+    "lvl": "vua",
+    "q": "Trong kết cấu xã hội - giai cấp của một xã hội có giai cấp, tầng lớp trí thức được xác định vị trí và đặc điểm như thế nào theo chủ nghĩa duy vật lịch sử?",
+    "opts": [
+      "Tầng lớp trung gian không có địa vị kinh tế độc lập, luôn phân hóa và phục vụ các giai cấp tùy điều kiện",
+      "Giai cấp cơ bản nắm độc quyền sở hữu các tư liệu sản xuất chủ yếu trong mọi phương thức sản xuất xã hội",
+      "Giai cấp tàn dư của phương thức sản xuất cũ và tất yếu sẽ bị tiêu vong nhanh chóng khi khoa học phát triển",
+      "Lực lượng siêu giai cấp đứng tách biệt hoàn toàn ngoài mọi quan hệ giai cấp và không bao giờ bị phân hóa"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Các tầng lớp trung gian (trí thức, nhân sĩ, giới tu hành...) không có địa vị kinh tế độc lập, có vai trò quan trọng, luôn bị phân hóa và tùy điều kiện lịch sử mà phục vụ giai cấp này hay giai cấp khác (Giáo trình, tr. 341)."
+  },
+  {
+    "id": "V3.23",
+    "c": 3,
+    "n": 23,
+    "lvl": "vua",
+    "q": "Theo chủ nghĩa duy vật lịch sử, mục đích cao nhất xét đến cùng mà một cuộc đấu tranh giai cấp tiến bộ trong lịch sử cần đạt tới là gì?",
+    "opts": [
+      "Chỉ nhằm trả thù và loại bỏ về mặt thể xác từng cá nhân xuất thân từ giai cấp thống trị cũ",
+      "Duy trì vĩnh viễn trật tự quan hệ sở hữu cũ nhưng thay đổi tên gọi của bộ phận cầm quyền mới",
+      "Chỉ dừng ở yêu sách đòi tăng tiền công trước mắt mà vẫn giữ nguyên vẹn chế độ áp bức bóc lột",
+      "Giải phóng lực lượng sản xuất khỏi sự kìm hãm của quan hệ sản xuất lỗi thời, thúc đẩy xã hội tiến lên"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Mục đích cao nhất của đấu tranh giai cấp không chỉ là đánh đổ một giai cấp cụ thể mà là giải phóng LLSX khỏi sự kìm hãm của QHSX lỗi thời, đẩy nhanh phát triển xã hội (Giáo trình, tr. 345)."
+  },
+  {
+    "id": "V3.24",
+    "c": 3,
+    "n": 24,
+    "lvl": "kho",
+    "q": "Khi tập hợp lực lượng trong đấu tranh cách mạng, một chính đảng liên kết chặt chẽ giai cấp công nhân với giai cấp nông dân vì có sự thống nhất về lợi ích cơ bản lâu dài, đồng thời có lúc tạm thời liên minh với một số bộ phận địa chủ yêu nước để chống kẻ thù xâm lược trước mắt. Dưới góc độ lý luận về liên minh giai cấp, hai dạng liên kết này lần lượt mang tính chất gì?",
+    "opts": [
+      "Liên minh sách lược tạm thời trước mắt và liên minh chiến lược lâu dài cơ bản",
+      "Liên minh chiến lược lâu dài (lợi ích căn bản) và liên minh sách lược tạm thời (lợi ích trước mắt)",
+      "Đều là sự thỏa hiệp vô nguyên tắc làm đánh mất bản chất lập trường giai cấp công nhân",
+      "Liên minh kinh tế tự phát thuần túy và liên minh tôn giáo mang tính truyền thống lịch sử"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Liên minh giai cấp có tính chiến lược lâu dài khi thống nhất về lợi ích căn bản; là sách lược tạm thời khi dựa trên lợi ích trước mắt không cơ bản (Giáo trình, tr. 345-346)."
+  },
+  {
+    "id": "V3.25",
+    "c": 3,
+    "n": 25,
+    "lvl": "vua",
+    "q": "Trong cuộc đấu tranh của giai cấp vô sản khi chưa giành được chính quyền, vì sao đấu tranh kinh tế tuy rất quan trọng nhưng không thể tự nó đạt tới mục tiêu cuối cùng là xóa bỏ chế độ tư bản chủ nghĩa, mà nhất thiết phải nâng lên hình thức đấu tranh chính trị?",
+    "opts": [
+      "Đấu tranh kinh tế chỉ hạn chế bóc lột; chỉ đấu tranh chính trị mới đánh đổ nhà nước tư sản, giành chính quyền",
+      "Đấu tranh kinh tế hoàn toàn không có tác dụng gì trong việc bảo vệ đời sống hay giác ngộ giai cấp công nhân",
+      "Đấu tranh chính trị mang tính độc lập tuyệt đối nên không bao giờ cần phối hợp với đấu tranh kinh tế, tư tưởng",
+      "Giai cấp tư sản sẽ tự nguyện chuyển giao quyền sở hữu tư liệu sản xuất nếu công nhân chỉ đấu tranh ôn hòa"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Đấu tranh kinh tế bảo vệ quyền lợi hằng ngày, tập hợp lực lượng nhưng chỉ hạn chế chứ không xóa bỏ được bóc lột; đấu tranh chính trị là hình thức cao nhất, quyết định nhất nhằm giành chính quyền (Giáo trình, tr. 350-352)."
+  },
+  {
+    "id": "V3.26",
+    "c": 3,
+    "n": 26,
+    "lvl": "kho",
+    "q": "Trong hai nhiệm vụ chiến lược của giai cấp vô sản thời kỳ quá độ lên chủ nghĩa xã hội (bảo vệ thành quả cách mạng và xây dựng thành công chủ nghĩa xã hội), vì sao xây dựng thành công chủ nghĩa xã hội được xác định là nhiệm vụ cơ bản, chủ yếu nhất có ý nghĩa quyết định thắng lợi hoàn toàn đối với giai cấp tư sản?",
+    "opts": [
+      "Vì sau khi giành chính quyền đã hết sạch thế lực chống phá nên nhiệm vụ bảo vệ không còn cần thiết",
+      "Vì xây dựng chủ nghĩa xã hội dễ dàng hơn nhiều và có thể hoàn tất trong thời gian ngắn hơn nhiệm vụ bảo vệ",
+      "Vì xét đến cùng năng suất lao động mới quyết định thắng lợi của chế độ mới và tạo sức mạnh bảo vệ Tổ quốc",
+      "Vì chỉ cần tuyên truyền tư tưởng thuần túy là tự động giành thắng lợi trọn vẹn trong cuộc đấu tranh \"ai thắng ai\""
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Xây dựng CNXH là nhiệm vụ cơ bản, chủ yếu nhất, lâu dài và khó khăn nhất vì theo V.I.Lênin, xét đến cùng năng suất lao động là cái quan trọng nhất bảo đảm thắng lợi hoàn toàn của chế độ mới (Giáo trình, tr. 355)."
+  },
+  {
+    "id": "V3.27",
+    "c": 3,
+    "n": 27,
+    "lvl": "vua",
+    "q": "Vì sao trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam hiện nay, đấu tranh giai cấp vẫn là một tất yếu khách quan dù giai cấp công nhân và nhân dân lao động đã làm chủ chính quyền?",
+    "opts": [
+      "Vì Đảng và Nhà nước chủ trương duy trì vĩnh viễn tình trạng đối kháng giai cấp gay gắt trong xã hội",
+      "Vì ở Việt Nam hiện nay vẫn chưa xác lập được vai trò lãnh đạo của Đảng và Nhà nước pháp quyền XHCN",
+      "Vì Việt Nam đang chủ trương quay trở lại mô hình nền kinh tế kế hoạch hóa tập trung quan liêu bao cấp",
+      "Vì sản xuất nhỏ, kinh tế nhiều thành phần còn cơ sở tự phát tư bản, tàn dư cũ và âm mưu \"diễn biến hòa bình\""
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Ở Việt Nam quá độ gián tiếp, kinh tế sản xuất nhỏ và nhiều thành phần theo cơ chế thị trường còn cơ sở nảy sinh khuynh hướng tự phát TBCN, tàn dư tư tưởng cũ và sự chống phá \"diễn biến hòa bình\" (Giáo trình, tr. 357-358)."
+  },
+  {
+    "id": "V3.28",
+    "c": 3,
+    "n": 28,
+    "lvl": "kho",
+    "q": "So với hai hình thức cộng đồng người trước đó là thị tộc và bộ lạc, bước ngoặt lịch sử quan trọng nhất khi hình thức cộng đồng \"bộ tộc\" ra đời là gì?",
+    "opts": [
+      "Bộ tộc hoàn toàn xóa bỏ sự phân chia giai cấp và xác lập sự bình đẳng tuyệt đối trong sản xuất",
+      "Lần đầu xuất hiện cộng đồng không theo huyết thống mà dựa trên liên hệ kinh tế, lãnh thổ, văn hóa và nhà nước",
+      "Bộ tộc xây dựng được nền kinh tế thị trường tư bản chủ nghĩa thống nhất mở rộng trên phạm vi toàn cầu",
+      "Bộ tộc xóa bỏ triệt để mọi thổ ngữ của các bộ lạc cũ để chỉ sử dụng duy nhất một ngôn ngữ chuẩn hóa"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Thị tộc và bộ lạc chủ yếu theo huyết thống; với sự ra đời của bộ tộc, lần đầu tiên cộng đồng người hình thành không theo huyết thống mà dựa trên kinh tế, lãnh thổ, văn hóa và gắn với nhà nước (Giáo trình, tr. 364-365)."
+  },
+  {
+    "id": "V3.29",
+    "c": 3,
+    "n": 29,
+    "lvl": "vua",
+    "q": "Trong 54 dân tộc anh em cùng sinh sống tại Việt Nam, mỗi cộng đồng như Kinh, Tày, Thái, Mông, Khmer... có tiếng nói, phong tục riêng (nghĩa hẹp — tộc người), nhưng tất cả đều thống nhất trong quốc gia - dân tộc Việt Nam (nghĩa rộng). Đặc trưng nào giúp phân biệt rõ nhất \"dân tộc - quốc gia\" với \"dân tộc - tộc người\"?",
+    "opts": [
+      "Có một nhà nước và hệ thống pháp luật thống nhất trên lãnh thổ có chủ quyền quốc gia",
+      "Có những nét phong tục tập quán, tín ngưỡng và sinh hoạt văn hóa truyền thống đặc thù riêng",
+      "Có những cộng đồng thành viên cư trú phân tán lâu đời tại nhiều châu lục khác nhau trên thế giới",
+      "Có truyền thống lao động sản xuất nông nghiệp lúa nước lâu đời hình thành từ thời kỳ cổ đại"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "\"Dân tộc là một cộng đồng người có một nhà nước và pháp luật thống nhất\" là đặc trưng cơ bản của dân tộc - quốc gia để phân biệt với dân tộc theo nghĩa tộc người (Giáo trình, tr. 371)."
+  },
+  {
+    "id": "V3.30",
+    "c": 3,
+    "n": 30,
+    "lvl": "vua",
+    "q": "Khác với quá trình hình thành dân tộc phổ biến ở Tây Âu (như Pháp, Đức, Italia) vốn gắn chặt với sự phát triển của chủ nghĩa tư bản và xóa bỏ cát cứ phong kiến, đặc thù nổi bật trong sự hình thành dân tộc Việt Nam là gì?",
+    "opts": [
+      "Dân tộc Việt Nam chỉ mới bắt đầu hình thành từ đầu thế kỷ XX sau khi chủ nghĩa tư bản phương Tây du nhập",
+      "Dân tộc Việt Nam hình thành thuần túy do mở rộng thương mại hàng hải xóa bỏ cát cứ giống như ở Tây Âu",
+      "Dân tộc Việt Nam chưa hề có ngôn ngữ giao tiếp chung và nhà nước thống nhất trước giai đoạn hiện đại",
+      "Hình thành rất sớm từ Đại Việt không gắn với CNTB, mà gắn với dựng nước, giữ nước và cải tạo thiên nhiên"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Dân tộc Việt Nam hình thành rất sớm, không gắn với sự ra đời của CNTB, gắn với nhu cầu dựng nước - giữ nước, chống ngoại xâm, trị thủy/cải tạo thiên nhiên (bắt đầu từ Đại Việt trên 1.000 năm trước đến Lý - Trần) (Giáo trình, tr. 374)."
+  },
+  {
+    "id": "V3.31",
+    "c": 3,
+    "n": 31,
+    "lvl": "kho",
+    "q": "Vận dụng sáng tạo quan hệ biện chứng giữa giai cấp và dân tộc của chủ nghĩa Mác - Lênin vào điều kiện các nước thuộc địa, Chủ tịch Hồ Chí Minh đã khẳng định một luận điểm đột phá nào về mối quan hệ giữa cách mạng giải phóng dân tộc ở thuộc địa với cách mạng vô sản ở chính quốc?",
+    "opts": [
+      "Cách mạng ở nước thuộc địa phải thụ động chờ cách mạng vô sản ở nước chính quốc giành thắng lợi trước",
+      "Ở thuộc địa cần tách rời hoàn toàn mục tiêu độc lập dân tộc khỏi định hướng cách mạng vô sản quốc tế",
+      "Giải phóng giai cấp phải bắt đầu từ giải phóng dân tộc và cách mạng thuộc địa có thể thành công trước chính quốc",
+      "Giai cấp công nhân thuộc địa không đủ sức lãnh đạo mà phải nhường quyền lãnh đạo cho giai cấp tư sản bản xứ"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Chủ tịch Hồ Chí Minh khẳng định ở nước thuộc địa giải phóng giai cấp phải bắt đầu từ giải phóng dân tộc, và cách mạng ở thuộc địa không thụ động mà có thể thành công trước cách mạng ở chính quốc (Giáo trình, tr. 378-379)."
+  },
+  {
+    "id": "V3.32",
+    "c": 3,
+    "n": 32,
+    "lvl": "kho",
+    "q": "Trong thời đại ngày nay, các vấn đề toàn cầu như biến đổi khí hậu, dịch bệnh, cạn kiệt tài nguyên đe dọa sự sống còn của toàn nhân loại. Vận dụng quan điểm duy vật lịch sử về mối quan hệ biện chứng giữa giai cấp, dân tộc và nhân loại, nhận định nào là ĐÚNG nhất?",
+    "opts": [
+      "Lợi ích chung của nhân loại hoàn toàn tách rời và đối lập tuyệt đối với lợi ích dân tộc và giai cấp công nhân",
+      "Nhân loại là tiền đề cho dân tộc - giai cấp; lợi ích giai cấp công nhân thống nhất căn bản với dân tộc, nhân loại",
+      "Do các vấn đề toàn cầu mang tính nhân loại chung nên mâu thuẫn giai cấp và áp bức dân tộc đã hoàn toàn biến mất",
+      "Các quốc gia cần hy sinh chủ quyền dân tộc để giải quyết vấn đề toàn cầu theo áp đặt của tư bản xuyên quốc gia"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Sự tồn tại của nhân loại là tiền đề cho dân tộc và giai cấp; trong xã hội có giai cấp lợi ích nhân loại không tách rời lợi ích giai cấp - dân tộc, và giai cấp công nhân muốn giải phóng mình phải đồng thời giải phóng dân tộc và nhân loại (Giáo trình, tr. 381-383)."
+  },
+  {
+    "id": "V3.33",
+    "c": 3,
+    "n": 33,
+    "lvl": "kho",
+    "q": "Theo bản chất chung, nhà nước luôn là công cụ chuyên chính của giai cấp thống trị về kinh tế. Tuy nhiên, Ph.Ăngghen cũng lưu ý một trường hợp ngoại lệ trong lịch sử khiến chính quyền nhà nước tựa hồ như \"kẻ trung gian\" có mức độ độc lập tạm thời nhất định. Ngoại lệ đó xuất hiện trong điều kiện nào?",
+    "opts": [
+      "Khi hai giai cấp đối địch tạm thời đạt thế bình quân lực lượng hoặc tạm thỏa hiệp quyền lợi",
+      "Khi xã hội đã xóa bỏ triệt để chế độ tư hữu tư liệu sản xuất và không còn bất kỳ giai cấp nào",
+      "Khi bộ máy nhà nước tự nguyện từ bỏ bản chất giai cấp để phụng sự lợi ích trừu tượng siêu nhiên",
+      "Khi nhà nước chấm dứt việc thu thuế khóa và giải tán hoàn toàn hệ thống pháp luật cưỡng chế"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Ph.Ăngghen chỉ rõ trường hợp ngoại lệ khi các giai cấp đang đấu tranh gần đạt thế bình quân khiến chính quyền nhà nước tựa hồ kẻ trung gian, tạm thời có mức độ độc lập nhất định đối với cả hai giai cấp (Giáo trình, tr. 389)."
+  },
+  {
+    "id": "V3.34",
+    "c": 3,
+    "n": 34,
+    "lvl": "vua",
+    "q": "Để phân biệt tổ chức nhà nước với các tổ chức xã hội khác (như thị tộc, hội đoàn, câu lạc bộ), chủ nghĩa Mác - Lênin chỉ ra ba đặc trưng cơ bản của nhà nước. Bộ ba đặc trưng đó là gì?",
+    "opts": [
+      "Quản lý cư dân theo quan hệ huyết thống; hoạt động hoàn toàn tự nguyện; không thu đóng góp tài chính",
+      "Nắm quyền sở hữu toàn bộ đất đai; chỉ thực hiện chức năng đối ngoại; trao quyền lực theo thế tập",
+      "Quản lý cư dân theo lãnh thổ; cơ quan quyền lực chuyên nghiệp cưỡng chế; hệ thống thuế khóa",
+      "Đứng trên mọi giai cấp xã hội; tồn tại vĩnh viễn cùng nhân loại; quản lý chủ yếu bằng dư luận đạo đức"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Ba đặc trưng cơ bản của nhà nước: (1) quản lý cư dân theo lãnh thổ; (2) cơ quan quyền lực chuyên nghiệp mang tính cưỡng chế; (3) hệ thống thuế khóa nuôi bộ máy chính quyền (Giáo trình, tr. 390-392)."
+  },
+  {
+    "id": "V3.35",
+    "c": 3,
+    "n": 35,
+    "lvl": "vua",
+    "q": "Ph.Ăngghen đã chứng minh rằng nhiều chính quyền chuyên chế cổ đại ở Ba Tư và Ấn Độ bị sụp đổ khi bỏ bê việc \"tưới nước cho các thung lũng\" phục vụ sản xuất nông nghiệp. Bài học lịch sử này nhấn mạnh tầm quan trọng của chức năng nào đối với sự tồn tại lâu dài của nhà nước?",
+    "opts": [
+      "Chức năng đối ngoại nhằm mở rộng chiến tranh xâm chiếm thêm các vùng lãnh thổ bên ngoài",
+      "Chức năng xã hội trong quản lý công việc chung vì đây là cơ sở của sự thống trị chính trị",
+      "Chức năng trấn áp quân sự thuần túy bất chấp nhu cầu sản xuất và đời sống cư dân trong nước",
+      "Chức năng truyền bá tín ngưỡng tôn giáo nhằm thay thế toàn bộ hoạt động tổ chức kinh tế"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Ph.Ăngghen khẳng định chức năng xã hội là cơ sở của sự thống trị chính trị; nếu chính quyền nhà nước không chú ý chức năng xã hội thì sớm muộn sẽ sụp đổ (Giáo trình, tr. 393-394)."
+  },
+  {
+    "id": "V3.36",
+    "c": 3,
+    "n": 36,
+    "lvl": "kho",
+    "q": "Các nước tư bản hiện đại tồn tại dưới nhiều hình thức nhà nước khác nhau như cộng hòa tổng thống (Mỹ), cộng hòa đại nghị (Đức), quân chủ lập hiến (Anh, Nhật Bản). Dựa trên sự phân biệt giữa \"kiểu nhà nước\" và \"hình thức nhà nước\" của V.I.Lênin, kết luận bản chất nào là đúng?",
+    "opts": [
+      "Mỗi hình thức tổ chức nhà nước nêu trên đại diện cho một kiểu nhà nước khác hẳn nhau về giai cấp",
+      "Các chế độ quân chủ lập hiến ngày nay thực chất vẫn thuộc kiểu nhà nước phong kiến chuyên chế cũ",
+      "Chế độ cộng hòa tổng thống là kiểu nhà nước phi giai cấp đứng trung lập hoàn toàn trên toàn xã hội",
+      "Dù đa dạng về hình thức tổ chức quyền lực nhưng xét về kiểu và bản chất đều là chuyên chính tư sản"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "V.I.Lênin chỉ rõ: các hình thức nhà nước tư sản hết sức khác nhau nhưng thực chất chung quy lại đều là nền chuyên chính tư sản, công cụ thống trị của giai cấp tư sản (Giáo trình, tr. 399-400)."
+  },
+  {
+    "id": "V3.37",
+    "c": 3,
+    "n": 37,
+    "lvl": "kho",
+    "q": "Sự sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu cuối thế kỷ XX để lại bài học cảnh tỉnh sâu sắc về mối quan hệ giữa hai chức năng nào của nhà nước vô sản trong thời kỳ quá độ?",
+    "opts": [
+      "Chức năng tổ chức, xây dựng (quyết định tồn tại) và chức năng trấn áp chống đối (giữ vững chính quyền)",
+      "Chức năng thu thuế sản xuất nông nghiệp truyền thống và chức năng điều tiết phát hành tiền tệ quốc gia",
+      "Chức năng quản lý cộng đồng theo quan hệ huyết thống và chức năng quản lý hành chính theo lãnh thổ",
+      "Chức năng tự tiêu vong ngay lập tức sau cách mạng và chức năng mở rộng chiến tranh ra bên ngoài"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Nhà nước vô sản phải thực hiện tốt cả chức năng tổ chức, xây dựng (quyết định sự tồn tại) và không được xem nhẹ chức năng trấn áp (điều kiện giữ vững chính quyền; bài học Liên Xô và Đông Âu) (Giáo trình, tr. 401)."
+  },
+  {
+    "id": "V3.38",
+    "c": 3,
+    "n": 38,
+    "lvl": "vua",
+    "q": "Theo quan điểm mácxít về tương lai của nhà nước, hiện tượng nhà nước vô sản \"tự tiêu vong\" sẽ diễn ra trong điều kiện nào?",
+    "opts": [
+      "Ngay lập tức sau khi giai cấp vô sản giành chính quyền bằng một sắc lệnh hành chính bãi bỏ nhà nước",
+      "Khi giai cấp tư sản giành lại quyền sở hữu các tư liệu sản xuất chủ yếu và kiểm soát kinh tế thị trường",
+      "Khi hoàn thành chức năng lịch sử, xã hội đạt giai đoạn cao cộng sản chủ nghĩa và vận hành \"tự giác\"",
+      "Nhà nước vô sản không bao giờ tiêu vong mà sẽ ngày càng mở rộng bộ máy cưỡng chế vĩnh viễn theo thời gian"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Khi nhà nước vô sản hoàn thành chức năng, kinh tế - xã hội đạt giai đoạn cao (giai đoạn cộng sản chủ nghĩa), xã hội tồn tại theo nguyên tắc \"tự giác\" thì nhà nước \"tự tiêu vong\" (Giáo trình, tr. 402)."
+  },
+  {
+    "id": "V3.39",
+    "c": 3,
+    "n": 39,
+    "lvl": "vua",
+    "q": "Theo Văn kiện Đại hội XIII của Đảng được trình bày trong Giáo trình, việc hoàn thiện mô hình tổ chức quyền lực của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam được thực hiện theo nguyên tắc nào?",
+    "opts": [
+      "Tam quyền phân lập đối lập tuyệt đối giữa ba nhánh quyền lực theo khuôn mẫu tư sản phương Tây",
+      "Quyền lực nhà nước thống nhất, phân công, phối hợp lập pháp - hành pháp - tư pháp và kiểm soát quyền lực",
+      "Tập trung tuyệt đối toàn bộ quyền lập pháp, hành pháp và tư pháp vào tay một cá nhân đứng đầu",
+      "Loại bỏ hoàn toàn vai trò quản lý, điều tiết vĩ mô của Nhà nước để thị trường tự vận hành tuyệt đối"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Đại hội XIII nhấn mạnh hoàn thiện mô hình tổ chức Nhà nước: phân công, phối hợp giữa các quyền lập pháp, hành pháp, tư pháp, coi trọng kiểm soát quyền lực nhà nước; xây dựng nhà nước kiến tạo, chính phủ liêm chính, hành động, phục vụ (Giáo trình, tr. 403-404)."
+  },
+  {
+    "id": "V3.40",
+    "c": 3,
+    "n": 40,
+    "lvl": "vua",
+    "q": "Một nhóm tướng lĩnh quân đội tiến hành vũ trang bất ngờ lật đổ tổng thống đương nhiệm để lên nắm quyền, nhưng vẫn giữ nguyên chế độ sở hữu tư nhân tư bản chủ nghĩa và toàn bộ trật tự xã hội cũ. Sự kiện chính trị này được định danh chính xác là gì theo chủ nghĩa duy vật lịch sử?",
+    "opts": [
+      "Cách mạng xã hội theo nghĩa rộng làm biến đổi toàn bộ hình thái kinh tế - xã hội",
+      "Tiến hóa xã hội tự phát làm thay đổi từ từ từng lĩnh vực của đời sống kinh tế",
+      "Cải cách xã hội tiến bộ nhằm hoàn thiện dần các thiết chế trong khuôn khổ chế độ cũ",
+      "Đảo chính vì chỉ thay đổi nhóm cầm quyền chứ không làm thay đổi căn bản chế độ xã hội"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Đảo chính là phương thức của một nhóm người nhằm giành chính quyền nhưng không làm thay đổi căn bản chế độ xã hội; khác về bản chất với cách mạng xã hội (Giáo trình, tr. 408)."
+  },
+  {
+    "id": "V3.41",
+    "c": 3,
+    "n": 41,
+    "lvl": "kho",
+    "q": "Trong phong trào công nhân quốc tế cuối thế kỷ XIX đầu thế kỷ XX, V.I.Lênin kiên quyết đấu tranh phê phán \"chủ nghĩa cải lương\" và hai khuynh hướng lệch lạc khi xử lý quan hệ giữa cải cách xã hội với cách mạng xã hội. Hai khuynh hướng lệch lạc đó là gì?",
+    "opts": [
+      "Tả khuynh (coi thường cải cách) và hữu khuynh (tuyệt đối hóa cải cách, từ bỏ cách mạng xã hội)",
+      "Chủ nghĩa duy vật tầm thường cơ giới và chủ nghĩa duy tâm chủ quan trong nhận thức tự nhiên",
+      "Chủ nghĩa dân tộc hẹp hòi biệt lập và chủ nghĩa cá nhân vị kỷ thực dụng trong đời sống xã hội",
+      "Tả khuynh (chỉ bám đấu tranh nghị trường) và hữu khuynh (phủ nhận sạch trơn mọi cải cách xã hội)"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "V.I.Lênin phê phán cả khuynh hướng tả khuynh (chỉ coi trọng CMXH, coi thường cải cách) lẫn hữu khuynh và chủ nghĩa cải lương (tuyệt đối hóa cải cách, nghị trường, từ bỏ đấu tranh giai cấp và CMXH) (Giáo trình, tr. 408)."
+  },
+  {
+    "id": "V3.42",
+    "c": 3,
+    "n": 42,
+    "lvl": "kho",
+    "q": "Trong tác phẩm Sự phá sản của Quốc tế II, V.I.Lênin chỉ ra ba dấu hiệu của \"tình thế cách mạng\" (điều kiện khách quan). Tuy nhiên, vì sao trong lịch sử có nhiều nước rơi vào khủng hoảng kinh tế - chính trị nghiêm trọng (có tình thế cách mạng) nhưng cách mạng xã hội vẫn không nổ ra thành công?",
+    "opts": [
+      "Vì bản thân tình thế cách mạng hoàn toàn là sản phẩm do ý muốn chủ quan của một đảng phái tạo ra",
+      "Vì bất kỳ chính phủ cũ nào khi rơi vào khủng hoảng cũng đều tự sụp đổ mà không cần lực lượng lật đổ",
+      "Vì còn thiếu nhân tố chủ quan chín muồi về giác ngộ, tổ chức và hành động đủ mạnh để lật đổ chính phủ cũ",
+      "Vì chỉ cần tầng lớp dưới bất mãn chứ không cần điều kiện giai cấp thống trị không thể thống trị như cũ"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "V.I.Lênin khẳng định: không phải tình thế cách mạng nào cũng làm nổ ra cách mạng; cần thêm nhân tố chủ quan vì chính phủ cũ ngay trong khủng hoảng cũng không bao giờ \"đổ\" nếu không đẩy cho nó \"ngã\" (Giáo trình, tr. 411-413)."
+  },
+  {
+    "id": "V3.43",
+    "c": 3,
+    "n": 43,
+    "lvl": "vua",
+    "q": "Sự kiện tháng 8/1945 tại Việt Nam: phát xít Nhật đầu hàng Đồng minh, chính quyền tay sai hoang mang tê liệt (điều kiện khách quan chín muồi), đồng thời Đảng Cộng sản Đông Dương đã chuẩn bị đầy đủ lực lượng, ra lệnh Tổng khởi nghĩa kịp thời trước khi quân Đồng minh vào giải giáp (nhân tố chủ quan chín muồi). Sự hội tụ đặc biệt này thể hiện phạm trù nào của lý luận cách mạng xã hội?",
+    "opts": [
+      "Động lực cách mạng thúc đẩy quá trình phát triển lực lượng sản xuất xã hội",
+      "Đối tượng cách mạng bao gồm các giai cấp và lực lượng phản động cần đánh đổ",
+      "Phương pháp cải cách nghị trường từng bước trong khuôn khổ pháp luật cũ",
+      "Thời cơ cách mạng khi cả điều kiện khách quan và nhân tố chủ quan cùng chín muồi"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Thời cơ cách mạng là thời điểm đặc biệt khi cả điều kiện khách quan và nhân tố chủ quan đã chín muồi, có ý nghĩa quyết định thành bại của cách mạng (Giáo trình, tr. 414)."
+  },
+  {
+    "id": "V3.44",
+    "c": 3,
+    "n": 44,
+    "lvl": "kho",
+    "q": "Theo lý luận về phương pháp cách mạng xã hội trong Giáo trình, việc giành chính quyền bằng \"phương pháp hòa bình\" (không dùng bạo lực cách mạng) chỉ có thể xảy ra trong thực tế khi hội tụ đủ hai điều kiện nào?",
+    "opts": [
+      "Giai cấp thống trị tự nguyện từ bỏ quyền lực vì lòng nhân ái và xã hội không còn mâu thuẫn kinh tế",
+      "Giai cấp thống trị không còn bộ máy bạo lực đáng kể hoặc mất ý chí chống lại, còn lực lượng cách mạng áp đảo",
+      "Lực lượng cách mạng đơn phương tuyên bố từ bỏ mọi hình thức bạo lực cách mạng theo chủ trương quá độ hòa bình",
+      "Có sự can thiệp áp đảo bằng sức mạnh quân sự từ các cường quốc bên ngoài vào công việc nội bộ quốc gia"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Phương pháp hòa bình rất có lợi nhưng hiếm khi xảy ra; chỉ có thể xảy ra khi: (1) giai cấp thống trị không còn bộ máy bạo lực đáng kể hoặc mất hết ý chí chống lại; (2) lực lượng cách mạng phát triển mạnh áp đảo kẻ thù (Giáo trình, tr. 416)."
+  },
+  {
+    "id": "V3.45",
+    "c": 3,
+    "n": 45,
+    "lvl": "vua",
+    "q": "Trong bối cảnh thế giới đương đại với cách mạng khoa học - công nghệ, kinh tế tri thức và xu hướng đối thoại, hòa giải chiếm ưu thế, Giáo trình nhận định sự biến đổi mang tính cách mạng của xã hội hiện đại có xu hướng diễn ra chủ yếu dưới hình thức nào?",
+    "opts": [
+      "Chuyển hóa, cải cách, đổi mới dần từng lĩnh vực (từ LLSX đến QHSX, CSHT, KTTT) làm biến đổi toàn xã hội",
+      "Bùng nổ liên tiếp các cuộc khởi nghĩa bạo lực điển hình giống hệt thế kỷ XVII - XVIII ở mọi quốc gia",
+      "Chấm dứt hoàn toàn khả năng chuyển hóa tiến bộ giữa các hình thái kinh tế - xã hội trên toàn cầu",
+      "Quay ngược tiến trình lịch sử trở lại các hình thái kinh tế - xã hội tiền tư bản chủ nghĩa khép kín"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Trong thời đại ngày nay khó bùng nổ các cuộc CMXH điển hình như trước, mà diễn ra dưới hình thức chuyển hóa, thay đổi dần từng yếu tố, bộ phận từ LLSX -> QHSX -> CSHT -> KTTT dẫn đến biến đổi toàn bộ xã hội (Giáo trình, tr. 417-419)."
+  },
+  {
+    "id": "V3.46",
+    "c": 3,
+    "n": 46,
+    "lvl": "kho",
+    "q": "Theo tinh thần Nghị quyết Trung ương 4 khóa XII được trích dẫn trong Giáo trình, ngoài âm mưu \"diễn biến hòa bình\" từ bên ngoài, nguy cơ trực tiếp nào từ bên trong đang đe dọa sự tồn vong của Đảng và chế độ ở Việt Nam hiện nay?",
+    "opts": [
+      "Quá trình mở rộng quan hệ đối ngoại đa phương và chủ động hội nhập sâu rộng kinh tế quốc tế",
+      "Tốc độ phát triển ngày càng nhanh của khoa học công nghệ hiện đại và nền kinh tế tri thức số",
+      "Suy thoái tư tưởng chính trị, đạo đức, lối sống, tham nhũng và biểu hiện \"tự diễn biến\", \"tự chuyển hóa\"",
+      "Chủ trương đẩy mạnh cải cách thủ tục hành chính và tinh giản biên chế bộ máy nhà nước hiện nay"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Suy thoái về tư tưởng chính trị, đạo đức, lối sống, tham nhũng, lãng phí và những biểu hiện \"tự diễn biến\", \"tự chuyển hóa\" trong nội bộ làm suy giảm niềm tin nhân dân, là nguy cơ trực tiếp đe dọa sự tồn vong của Đảng và chế độ (Giáo trình, tr. 416-417)."
+  },
+  {
+    "id": "V3.47",
+    "c": 3,
+    "n": 47,
+    "lvl": "vua",
+    "q": "Trong nghiên cứu đời sống tinh thần, vì sao không được đồng nhất \"ý thức cá nhân\" với \"ý thức xã hội\" dù cả hai đều phản ánh tồn tại xã hội?",
+    "opts": [
+      "Vì ý thức cá nhân hình thành hoàn toàn biệt lập, không liên hệ gì với tồn tại xã hội hay giáo dục cộng đồng",
+      "Vì ý thức xã hội thực chất chỉ là phép cộng số học giản đơn toàn bộ ý thức của từng cá nhân trong cộng đồng",
+      "Vì ý thức cá nhân luôn là yếu tố có trước và giữ vai trò quyết định hoàn toàn đối với tồn tại xã hội",
+      "Vì thuộc hai trình độ khác nhau: ý thức cá nhân mang đặc trưng riêng nên không luôn đại diện quan điểm chung"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Ý thức xã hội và ý thức cá nhân cùng phản ánh TTXH nhưng khác nhau tương đối vì thuộc hai trình độ khác nhau; ý thức cá nhân bị quy định bởi cuộc sống riêng và không phải lúc nào cũng đại diện quan điểm chung (Giáo trình, tr. 422-423)."
+  },
+  {
+    "id": "V3.48",
+    "c": 3,
+    "n": 48,
+    "lvl": "kho",
+    "q": "Trong xã hội có giai cấp đối kháng, C.Mác và Ph.Ăngghen khẳng định tư tưởng thống trị là tư tưởng của giai cấp thống trị. Tuy nhiên, lịch sử cho thấy chính C.Mác và Ph.Ăngghen (xuất thân tầng lớp trên) lại từ bỏ giai cấp xuất thân để trở thành nhà tư tưởng của giai cấp vô sản. Hiện tượng này phản ánh khía cạnh nào về tính giai cấp của ý thức xã hội?",
+    "opts": [
+      "Ý thức xã hội trong mọi chế độ có giai cấp thực chất hoàn toàn không mang tính giai cấp",
+      "Ý thức các giai cấp tác động qua lại: trí thức tiến bộ giai cấp thống trị có thể chuyển sang hàng ngũ cách mạng",
+      "Giai cấp thống trị trong lịch sử bao giờ cũng tự nguyện ủng hộ hệ tư tưởng cách mạng của giai cấp bị trị",
+      "Hệ tư tưởng của giai cấp thống trị chỉ tác động trong nội bộ nó, không bao giờ ảnh hưởng đến giai cấp bị trị"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Không chỉ giai cấp bị trị chịu ảnh hưởng tư tưởng giai cấp thống trị, mà khi phong trào cách mạng lên cao, những người tiến bộ (nhất là trí thức) trong giai cấp thống trị cũng chịu ảnh hưởng và chuyển sang hàng ngũ giai cấp cách mạng (Giáo trình, tr. 426-427)."
+  },
+  {
+    "id": "V3.49",
+    "c": 3,
+    "n": 49,
+    "lvl": "kho",
+    "q": "Một người thuộc làu mọi chuẩn mực đạo đức, biết rõ hành vi gian lận là sai trái (có tri thức đạo đức), nhưng khi đứng trước lợi ích cá nhân vẫn thờ ơ, vô cảm và thực hiện hành vi sai trái đó. Căn cứ vào kết cấu của ý thức đạo đức trong Giáo trình, yếu tố nào giữ vai trò quan trọng nhất để biến tri thức đạo đức thành hành vi đạo đức thực tế?",
+    "opts": [
+      "Tình cảm đạo đức, vì thiếu nó thì tri thức đạo đức lý tính không chuyển hóa thành hành vi đạo đức",
+      "Pháp luật cưỡng chế, vì đây là thành tố nội tại duy nhất cấu thành ý thức đạo đức của cá nhân",
+      "Nỗi sợ hãi thế lực siêu nhiên, vì đây là yếu tố nền tảng quyết định mọi hành vi đạo đức khoa học",
+      "Tâm lý cạnh tranh tuyệt đối vì lợi ích cá nhân vị kỷ trong quan hệ trao đổi kinh tế hằng ngày"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Trong ý thức đạo đức (tri thức, tình cảm, lý tưởng đạo đức), tình cảm đạo đức là yếu tố quan trọng nhất, bởi thiếu nó thì tri thức đạo đức lý tính không thể chuyển hóa thành hành vi đạo đức (Giáo trình, tr. 430-431)."
+  },
+  {
+    "id": "V3.50",
+    "c": 3,
+    "n": 50,
+    "lvl": "kho",
+    "q": "C.Mác nhận xét rằng nghệ thuật Hy Lạp cổ đại đạt đến đỉnh cao mẫu mực khiến nhân loại nhiều nghìn năm sau vẫn ngưỡng mộ, dù trình độ lực lượng sản xuất và cơ sở vật chất thời cổ đại còn rất thấp so với thời hiện đại. Hiện tượng này chứng minh điều gì về hình thái ý thức nghệ thuật (thẩm mỹ)?",
+    "opts": [
+      "Nghệ thuật hoàn toàn không bắt nguồn từ tồn tại xã hội mà do ý niệm tuyệt đối tự sản sinh ra",
+      "Kinh tế và kỹ thuật càng phát triển cao thì giá trị nghệ thuật tất yếu càng suy thoái theo tỷ lệ nghịch",
+      "Nghệ thuật không luôn song hành trực tiếp với cơ sở vật chất và mang giá trị toàn nhân loại trường tồn",
+      "Nghệ thuật chỉ có ý nghĩa trong phạm vi giai cấp sáng tạo ra nó và hoàn toàn mất giá trị ở thời đại sau"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "C.Mác chỉ rõ những thời kỳ hưng thịnh nhất định của nghệ thuật không tương ứng trực tiếp với cơ sở vật chất; đồng thời bên cạnh tính giai cấp, nghệ thuật còn có yếu tố toàn nhân loại trường tồn (Giáo trình, tr. 432-433)."
+  },
+  {
+    "id": "V3.51",
+    "c": 3,
+    "n": 51,
+    "lvl": "vua",
+    "q": "Theo V.I.Lênin, nếu ở thời nguyên thủy nguồn gốc chủ yếu của tôn giáo là sự bất lực, sợ hãi trước sức mạnh tự nhiên, thì trong các nước tư bản chủ nghĩa hiện đại, đâu là nguồn gốc sâu xa chủ yếu nhất duy trì tôn giáo?",
+    "opts": [
+      "Sự kém phát triển hoàn toàn của khoa học tự nhiên và công nghệ thực nghiệm hiện đại",
+      "Nhu cầu giải trí thẩm mỹ thuần túy của các tầng lớp cư dân sinh sống tại các đô thị lớn",
+      "Sự lan rộng nhanh chóng của chủ nghĩa vô thần khoa học trong các trường đại học hiện đại",
+      "Nguồn gốc xã hội: nỗi sợ trước thế lực mù quáng của tư bản và sự bất lực trước áp bức giai cấp"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "V.I.Lênin nhấn mạnh: trong các nước tư bản hiện nay, nguồn gốc sâu xa của tôn giáo chủ yếu là nguồn gốc xã hội — nỗi sợ hãi trước thế lực mù quáng của tư bản và sự bất lực của giai cấp bị bóc lột (Giáo trình, tr. 435-436)."
+  },
+  {
+    "id": "V3.52",
+    "c": 3,
+    "n": 52,
+    "lvl": "kho",
+    "q": "Đầu thế kỷ XIX, trình độ phát triển kinh tế của nước Đức còn kém xa nước Anh và nước Pháp, nhưng nền triết học cổ điển Đức lại phát triển rực rỡ vượt xa hai nước kia. Dưới góc độ mối quan hệ giữa tồn tại xã hội và ý thức xã hội, hiện tượng lịch sử này minh chứng trực tiếp cho đặc điểm nào?",
+    "opts": [
+      "Ý thức xã hội giữ vai trò quyết định sự hình thành tồn tại xã hội trong mọi thời đại lịch sử",
+      "Tính kế thừa của ý thức xã hội khiến tư tưởng không phải lúc nào cũng song hành với kinh tế đương thời",
+      "Tính lạc hậu phổ biến của ý thức xã hội so với sự phát triển kinh tế ở các quốc gia châu Âu",
+      "Sự tách rời tuyệt đối giữa tư duy triết học trừu tượng với mọi điều kiện lịch sử - xã hội hiện thực"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Do có tính kế thừa trong phát triển tư tưởng (Pháp TK XVIII hơn Anh về tư tưởng, Đức đầu TK XIX hơn Anh - Pháp về triết học dù kinh tế kém hơn), nên YTXH không bao giờ chỉ giải thích cơ học từ trình độ kinh tế hiện tại (Giáo trình, tr. 444)."
+  },
+  {
+    "id": "V3.53",
+    "c": 3,
+    "n": 53,
+    "lvl": "kho",
+    "q": "Trong xã hội có giai cấp, tính kế thừa của ý thức xã hội luôn mang tính chọn lọc theo lập trường giai cấp. Bằng chứng lịch sử nào trong Giáo trình minh họa cho việc giai cấp thống trị lỗi thời thường phục hồi tư tưởng bảo thủ của quá khứ để chống lại giai cấp tiến bộ?",
+    "opts": [
+      "Giai cấp tư sản cuối thế kỷ XIX đầu XX phục hồi chủ nghĩa Kant mới, Thomas mới chống chủ nghĩa Mác",
+      "Giai cấp vô sản kế thừa phép biện chứng của Hegel để xây dựng nên chủ nghĩa duy vật biện chứng mới",
+      "Tầng lớp trí thức tiến bộ thời Phục hưng khôi phục tư tưởng nhân văn chống giáo quyền thời trung cổ",
+      "Đảng Cộng sản Việt Nam kế thừa truyền thống yêu nước của dân tộc trong sự nghiệp đổi mới hiện nay"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Giai cấp lỗi thời đi xuống luôn chọn tiếp thu tư tưởng bảo thủ phản tiến bộ; điển hình là giai cấp tư sản cuối TK XIX đầu XX phục hồi chủ nghĩa Kant mới và Thomas mới chống lại chủ nghĩa Mác (Giáo trình, tr. 444)."
+  },
+  {
+    "id": "V3.54",
+    "c": 3,
+    "n": 54,
+    "lvl": "vua",
+    "q": "Xét biểu hiện \"sự tác động qua lại giữa các hình thái ý thức xã hội\" qua các thời kỳ lịch sử, ở Tây Âu thời Trung cổ hình thái ý thức nào chi phối mạnh mẽ nhất toàn bộ các hình thái khác (chính trị, pháp quyền, triết học, đạo đức, nghệ thuật), và trong thế giới đương đại hình thái nào giữ vai trò chi phối chủ đạo nhất?",
+    "opts": [
+      "Thời Trung cổ là ý thức nghệ thuật; thời đương đại là ý thức tôn giáo",
+      "Thời Trung cổ là ý thức khoa học; thời đương đại là ý thức đạo đức",
+      "Thời Trung cổ là ý thức tôn giáo; thời đương đại là ý thức chính trị",
+      "Cả thời Trung cổ lẫn thời đương đại đều do ý thức thẩm mỹ chi phối hoàn toàn"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Ở Tây Âu thời trung cổ, ý thức tôn giáo chi phối mạnh nhất mọi hình thái khác; từ sau thời trung cổ và đặc biệt trong thế giới đương đại, ý thức chính trị ngày càng giữ vai trò chủ đạo và chi phối mạnh mẽ nhất (Giáo trình, tr. 428, 445)."
+  },
+  {
+    "id": "V3.55",
+    "c": 3,
+    "n": 55,
+    "lvl": "kho",
+    "q": "Sự tác động trở lại của ý thức xã hội đối với tồn tại xã hội mạnh hay yếu, tích cực hay tiêu cực phụ thuộc vào nhiều yếu tố, trong đó Giáo trình nhấn mạnh yếu tố đặc biệt quan trọng nào?",
+    "opts": [
+      "Mức độ kỳ bí, trừu tượng và siêu nhiên của các học thuyết tư tưởng được truyền bá rộng rãi",
+      "Thiện chí cá nhân đơn lẻ của tác giả sáng lập học thuyết tách rời khỏi lợi ích giai cấp xã hội",
+      "Số lượng văn bản in ấn được phát hành mà không phụ thuộc vào cơ sở quan hệ kinh tế hiện thực",
+      "Điều kiện lịch sử, quan hệ kinh tế, sức lan tỏa và đặc biệt là vai trò lịch sử của giai cấp đại diện"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Mức độ tác động trở lại của YTXH phụ thuộc: điều kiện lịch sử cụ thể, quan hệ kinh tế làm cơ sở, trình độ phản ánh - sức lan tỏa, và đặc biệt là vai trò lịch sử của giai cấp đại diện ngọn cờ tư tưởng đó (Giáo trình, tr. 446-447)."
+  },
+  {
+    "id": "V3.56",
+    "c": 3,
+    "n": 56,
+    "lvl": "vua",
+    "q": "C.Mác viết: \"Giới tự nhiên... là thân thể vô cơ của con người... đời sống thể xác và tinh thần của con người gắn liền với giới tự nhiên\". Luận điểm này đặt nền tảng phương pháp luận trực tiếp cho vấn đề cấp bách nào của nhân loại hiện nay?",
+    "opts": [
+      "Khai thác cạn kiệt mọi tài nguyên thiên nhiên bằng mọi giá để tối đa hóa tăng trưởng ngắn hạn",
+      "Giải quyết khủng hoảng sinh thái, bảo vệ môi trường và phát triển bền vững hòa hợp với tự nhiên",
+      "Từ bỏ hoàn toàn nền sản xuất công nghiệp hiện đại để quay về săn bắt, hái lượm như thời nguyên thủy",
+      "Khẳng định con người là thực thể tinh thần thuần túy tồn tại độc lập với hệ sinh thái tự nhiên"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Giới tự nhiên là \"thân thể vô cơ của con người\"; con người phải dựa vào, gắn bó, hòa hợp với tự nhiên — đây là nền tảng lý luận, phương pháp luận thời sự trước khủng hoảng sinh thái và phát triển bền vững (Giáo trình, tr. 448-449)."
+  },
+  {
+    "id": "V3.57",
+    "c": 3,
+    "n": 57,
+    "lvl": "kho",
+    "q": "Khi đánh giá quan niệm của L. Feuerbach về con người, vì sao C.Mác và Ph.Ăngghen dù kế thừa tinh thần duy vật của ông nhưng vẫn phê phán sâu sắc quan niệm này?",
+    "opts": [
+      "Xem xét con người tách rời lịch sử và thực tiễn sản xuất, coi là đối tượng cảm tính trừu tượng",
+      "Phủ nhận hoàn toàn mặt sinh học của con người và khẳng định con người là sản phẩm do Thượng đế tạo ra",
+      "Quá đề cao vai trò của đấu tranh giai cấp và cách mạng xã hội bạo lực trong việc giải phóng con người",
+      "Đồng nhất hoàn toàn bản chất sinh học và đời sống tâm lý con người với cỗ máy cơ học vô tri vô giác"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Feuerbach xem con người tách khỏi điều kiện lịch sử và thực tiễn sản xuất, chỉ là đối tượng cảm tính trừu tượng và tuyệt đối hóa tình yêu được lý tưởng hóa (Giáo trình, tr. 452)."
+  },
+  {
+    "id": "V3.58",
+    "c": 3,
+    "n": 58,
+    "lvl": "kho",
+    "q": "Tại sao trong luận điểm nổi tiếng \"Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội\", C.Mác lại dùng từ \"tổng hòa\" chứ không dùng từ \"tổng cộng\" hay \"phép gộp đơn giản\"?",
+    "opts": [
+      "Vì mỗi con người trong đời sống thực tế chỉ tham gia duy nhất một quan hệ là quan hệ sản xuất kinh tế",
+      "Vì toàn bộ các quan hệ xã hội không bao giờ biến đổi nên bản chất con người là bất biến vĩnh viễn",
+      "Vì các quan hệ xã hội có vị trí, vai trò khác nhau, tác động qua lại hữu cơ không tách rời nhau",
+      "Vì sự hình thành bản chất con người không hề cần đến các tiền đề tự nhiên, sinh học làm cơ sở tồn tại"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Các quan hệ xã hội tạo nên bản chất con người không phải sự kết hợp giản đơn hay tổng cộng mà là sự \"tổng hòa\": mỗi quan hệ có vị trí, vai trò khác nhau, tác động qua lại hữu cơ không tách rời nhau (Giáo trình, tr. 456-457)."
+  },
+  {
+    "id": "V3.59",
+    "c": 3,
+    "n": 59,
+    "lvl": "kho",
+    "q": "Trong một dây chuyền lắp ráp công nghiệp tư bản chủ nghĩa, người công nhân lặp đi lặp lại một thao tác đơn điệu suốt ngày do máy móc quy định, cảm thấy lao động là cực hình bị cưỡng bức để kiếm sống và chỉ cảm thấy tự do, là chính mình khi ăn uống, ngủ nghỉ. Theo C.Mác, hiện tượng này biểu hiện điều gì?",
+    "opts": [
+      "Sự phát triển toàn diện năng lực trí tuệ sáng tạo của công nhân nhờ chuyên môn hóa dây chuyền hiện đại",
+      "Quy luật sinh học tự nhiên tồn tại vĩnh viễn ở mọi chế độ xã hội kể cả trong xã hội cộng sản chủ nghĩa",
+      "Kết quả tất yếu của việc xóa bỏ triệt để chế độ tư hữu tư nhân đối với các tư liệu sản xuất chủ yếu",
+      "Tha hóa lao động: con người bị đánh mất mình trong lao động và chỉ thấy tự do ở chức năng sinh học"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Biểu hiện đầu tiên của tha hóa con người (thực chất là lao động bị tha hóa) là tính trái ngược chức năng: lao động sáng tạo biến thành cưỡng bức như con vật, còn khi ăn ngủ sinh con lại thấy mình tự do như con người (Giáo trình, tr. 458-460)."
+  },
+  {
+    "id": "V3.60",
+    "c": 3,
+    "n": 60,
+    "lvl": "kho",
+    "q": "Theo C.Mác, nguyên nhân gốc rễ sinh ra hiện tượng tha hóa con người là gì, và điều kiện, tiền đề căn bản để giải phóng triệt để con người khỏi mọi sự tha hóa là gì?",
+    "opts": [
+      "Do sự ra đời của máy móc công nghiệp; giải phóng bằng cách đập phá máy móc quay về sản xuất thủ công",
+      "Do chế độ tư hữu tư liệu sản xuất; giải phóng bằng cách xóa bỏ giai cấp, tư hữu và phát triển sức sản xuất cao",
+      "Do bản năng ích kỷ bẩm sinh của loài người; sự giải phóng đích thực chỉ có thể đạt được ở thế giới bên kia",
+      "Do thiếu chuẩn mực đạo đức phổ quát; chỉ cần tuyên truyền tình yêu thương trừu tượng là xóa hết mọi tha hóa"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Nguyên nhân tha hóa là chế độ tư hữu TLSX (cao nhất dưới CNTB); điều kiện, tiền đề giải phóng triệt để là xóa bỏ giai cấp, xóa bỏ tư hữu TLSX, phát triển sức sản xuất rất cao và khắc phục tha hóa trên mọi mặt đời sống (Giáo trình, tr. 458, 461-462)."
+  },
+  {
+    "id": "V3.61",
+    "c": 3,
+    "n": 61,
+    "lvl": "vua",
+    "q": "Luận điểm kinh điển của C.Mác và Ph.Ăngghen: \"Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người\" khẳng định nguyên tắc nhân văn nào trong quan hệ giữa cá nhân và xã hội?",
+    "opts": [
+      "Đề cao tuyệt đối tự do vị kỷ của cá nhân bất chấp lợi ích chung và sự ổn định của cộng đồng xã hội",
+      "Hy sinh hoàn toàn nhu cầu phát triển riêng của cá nhân nhằm duy trì một tập thể đồng nhất cứng nhắc",
+      "Giải phóng xã hội gắn liền giải phóng từng cá nhân, phát triển của mỗi người và xã hội là tiền đề cho nhau",
+      "Chỉ ưu tiên tạo điều kiện phát triển tự do tối đa cho một nhóm nhỏ cá nhân kiệt xuất trong xã hội"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Xã hội không thể giải phóng mình nếu không giải phóng mỗi cá nhân riêng biệt; sự phát triển tự do của mỗi người và của xã hội là điều kiện, tiền đề cho nhau (Giáo trình, tr. 462-464)."
+  },
+  {
+    "id": "V3.62",
+    "c": 3,
+    "n": 62,
+    "lvl": "kho",
+    "q": "Khi xét sự thống nhất biện chứng giữa tính cá nhân, tính giai cấp, tính dân tộc và tính nhân loại trong mỗi con người, các nhà kinh điển của chủ nghĩa Mác nhận định thuộc tính nào mang tính lịch sử (sẽ mất dần theo tiến bộ xã hội) và thuộc tính nào là vĩnh viễn?",
+    "opts": [
+      "Tính giai cấp và tính dân tộc mang tính lịch sử sẽ mất dần; tính nhân loại và cá nhân là vĩnh viễn",
+      "Tính giai cấp và tính dân tộc là vĩnh viễn; còn tính cá nhân và tính nhân loại sẽ dần tiêu biến",
+      "Cả bốn thuộc tính đều tồn tại cố định vĩnh viễn, không bao giờ thay đổi cùng sự phát triển xã hội",
+      "Chỉ có tính giai cấp là vĩnh viễn vì xã hội loài người không thể xóa bỏ sự phân chia giai cấp"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Theo các nhà kinh điển chủ nghĩa Mác, tính giai cấp và tính dân tộc mang tính lịch sử sẽ mất dần theo sự phát triển tiến bộ của xã hội, còn tính nhân loại và cá nhân sẽ là vĩnh viễn (Giáo trình, tr. 468)."
+  },
+  {
+    "id": "V3.63",
+    "c": 3,
+    "n": 63,
+    "lvl": "vua",
+    "q": "Trong mối quan hệ biện chứng giữa quần chúng nhân dân và lãnh tụ, yếu tố nào được Giáo trình xác định là \"cầu nối, là mắt xích quyết định\" để quần chúng nhân dân và lãnh tụ có thể kết thành khối xã hội thống nhất về ý chí và hành động?",
+    "opts": [
+      "Mối quan hệ huyết thống gia tộc trực hệ giữa cá nhân lãnh tụ và đông đảo quần chúng nhân dân",
+      "Uy quyền cá nhân tuyệt đối không chịu sự giám sát hay phê bình từ phong trào quần chúng",
+      "Sự áp đặt bằng mệnh lệnh hành chính cưỡng chế từ bên ngoài đối với mọi tầng lớp lao động",
+      "Sự thống nhất về mục đích và lợi ích giữa đông đảo quần chúng nhân dân và người lãnh tụ"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Mục đích và lợi ích của quần chúng nhân dân và lãnh tụ là thống nhất; lợi ích luôn là cầu nối, mắt xích quyết định, là động lực kết thành khối thống nhất về ý chí và hành động (Giáo trình, tr. 476)."
+  },
+  {
+    "id": "V3.64",
+    "c": 3,
+    "n": 64,
+    "lvl": "vua",
+    "q": "Chủ tịch Hồ Chí Minh khẳng định: \"Nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì\" và \"Vô luận việc gì, đều do người làm ra...\". Hai luận điểm này thể hiện tập trung tư tưởng cốt lõi nào về con người trong cách mạng Việt Nam?",
+    "opts": [
+      "Con người chỉ đóng vai trò công cụ, phương tiện thuần túy phục vụ mục tiêu tăng trưởng kinh tế",
+      "Con người vừa là mục tiêu, vừa là nguồn gốc, động lực của sự nghiệp cách mạng và phát triển xã hội",
+      "Chỉ cần giành được độc lập chính trị là tự động hoàn thành trọn vẹn mọi mục tiêu giải phóng con người",
+      "Chỉ các nhà lãnh đạo kiệt xuất mới sáng tạo thành quả cách mạng, còn nhân dân chỉ là người thụ hưởng"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Đây là thực chất của tư tưởng Hồ Chí Minh và đường lối của Đảng ta: đặt con người ở vị trí trung tâm, vừa là mục tiêu, vừa là nguồn gốc, động lực của sự nghiệp cách mạng và đổi mới (Giáo trình, tr. 481-482, 484)."
+  },
+  {
+    "id": "V3.65",
+    "c": 3,
+    "n": 65,
+    "lvl": "vua",
+    "q": "Vận dụng tư tưởng Hồ Chí Minh về phát triển con người toàn diện (\"vừa hồng vừa chuyên\") và Nghị quyết Hội nghị Trung ương 9 khóa XI về xây dựng con người Việt Nam hiện nay, khẳng định nào sau đây là ĐÚNG?",
+    "opts": [
+      "Kết hợp hài hòa đức và tài (đức là gốc), gắn giáo dục với tự giáo dục hướng tới chân - thiện - mỹ",
+      "Chỉ cần đào tạo chuyên môn kỹ thuật, không cần rèn đạo đức vì đạo đức tự nâng lên theo thu nhập",
+      "Đạo đức cách mạng là phẩm chất bẩm sinh ở một số người nên không cần tu dưỡng, rèn luyện hằng ngày",
+      "Xây dựng con người hiện đại đòi hỏi đề cao lối sống cá nhân thực dụng, đặt lợi ích riêng lên trên cộng đồng"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Con người toàn diện có cả đức và tài (trong đó đức là gốc), phải rèn luyện bền bỉ qua thực tiễn, kết hợp giáo dục và tự giáo dục; phát triển toàn diện hướng đến chân - thiện - mỹ (Giáo trình, tr. 483-487)."
+  }
+]

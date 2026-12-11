@@ -1,0 +1,530 @@
+[
+  {
+    "id": "V2.33",
+    "c": 2,
+    "n": 33,
+    "lvl": "vua",
+    "q": "Khi phân tích một vụ cháy nhà xưởng: sự chập mạch điện gây phát sinh tia lửa trong môi trường chứa nhiều vật liệu dễ cháy, trong khi việc nhân viên quên tắt cầu dao là tình huống mở đầu sự kiện. Theo phép biện chứng duy vật về nguyên nhân, điều kiện và nguyên cớ, nhận định nào sau đây phản ánh đúng nhất?",
+    "opts": [
+      "Bất kỳ sự kiện nào xảy ra trước về mặt thời gian đều mặc nhiên là nguyên nhân duy nhất gây ra vụ cháy",
+      "Nguyên nhân luôn đồng nhất với điều kiện nên chỉ cần bỏ một yếu tố bên ngoài là triệt tiêu mọi nguy cơ",
+      "Sự tương tác giữa chập mạch và vật liệu dễ cháy sinh ra vụ cháy; cần phân biệt nguyên nhân, điều kiện, nguyên cớ",
+      "Sự kiện diễn ra trước về thời gian luôn là kết quả ngược chiều của sự kiện xuất hiện sau trong chuỗi nhân quả"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Nguyên nhân là sự tương tác gây biến đổi; nguyên nhân, điều kiện và nguyên cớ khác nhau nhưng liên hệ chặt chẽ, một kết quả có thể do nhiều nguyên nhân trong hoàn cảnh nhất định (Giáo trình, tr. 216-219)."
+  },
+  {
+    "id": "V2.34",
+    "c": 2,
+    "n": 34,
+    "lvl": "kho",
+    "q": "Trong mối quan hệ biện chứng giữa nguyên nhân và kết quả, có thể xảy ra chuyển hóa qua lại trong chuỗi phát triển vô tận. Tuy nhiên, trường hợp nào sau đây KHÔNG BAO GIỜ có thể xảy ra theo phép biện chứng duy vật?",
+    "opts": [
+      "Kết quả trở thành nguyên nhân của chính nguyên nhân đã trực tiếp sinh ra nó",
+      "Một nguyên nhân trong những điều kiện khác nhau vẫn sinh ra những kết quả khác nhau",
+      "Kết quả sau khi xuất hiện có thể tác động ngược trở lại thúc đẩy hoặc kìm hãm nguyên nhân",
+      "Cái là kết quả trong mối quan hệ này trở thành nguyên nhân của hiện tượng khác tiếp theo"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Giáo trình nêu rõ: kết quả có thể tác động trở lại nguyên nhân và trở thành nguyên nhân loại khác, nhưng \"kết quả không thể là nguyên nhân của chính nguyên nhân gây ra nó\" (Giáo trình, tr. 218)."
+  },
+  {
+    "id": "V2.35",
+    "c": 2,
+    "n": 35,
+    "lvl": "vua",
+    "q": "Việc các nhà khoa học lặp đi lặp lại thành công một phản ứng hóa học trong phòng thí nghiệm bằng cách tự tạo lập các yếu tố tác động ban đầu để thu được đúng chất mong muốn đã minh chứng cho luận điểm nào của Ph.Ăngghen?",
+    "opts": [
+      "Mối liên hệ nhân quả chỉ là thói quen liên tưởng tâm lý chủ quan khi quan sát các sự kiện kế tiếp nhau",
+      "Nguyên nhân sâu xa cuối cùng của mọi biến đổi vật chất đều xuất phát từ ý muốn sáng tạo của nhà thí nghiệm",
+      "Trong giới tự nhiên khách quan hoàn toàn không tồn tại tính nhân quả nếu thiếu sự can thiệp của con người",
+      "Hoạt động thực tiễn và thực nghiệm là \"hòn đá thử vàng\" chứng minh tính khách quan của mối liên hệ nhân quả"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Ph.Ăngghen nhấn mạnh \"hoạt động của con người là hòn đá thử vàng của tính nhân quả\" vì con người có thể tự gây ra hiện tượng trong thực nghiệm giống như trong tự nhiên (Giáo trình, tr. 217)."
+  },
+  {
+    "id": "V2.36",
+    "c": 2,
+    "n": 36,
+    "lvl": "kho",
+    "q": "Trong sản xuất nông nghiệp, ban đầu việc xuất hiện một cá thể giống lúa đột biến cho năng suất vượt trội chỉ là hiện tượng ngẫu nhiên hiếm gặp. Sau đó, các nhà chọn giống chủ động lai tạo, nhân rộng đặc tính ấy để hình thành giống lúa ổn định trên diện rộng. Quá trình này vận dụng trực tiếp ý nghĩa phương pháp luận nào của cặp phạm trù tất nhiên và ngẫu nhiên?",
+    "opts": [
+      "Gạt bỏ hoàn toàn yếu tố ngẫu nhiên khỏi nghiên cứu khoa học để chỉ giữ lại cái tất nhiên thuần túy",
+      "Tạo lập điều kiện chuyển hóa để chủ động \"biến\" ngẫu nhiên phù hợp với thực tiễn thành tất nhiên",
+      "Khẳng định ranh giới phân định giữa tất nhiên và ngẫu nhiên là bất biến, tuyệt đối không thể chuyển hóa",
+      "Đồng nhất mọi hiện tượng lặp lại phổ biến bên ngoài với cái tất nhiên mang tính quy luật bản chất"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Vì ranh giới giữa tất nhiên và ngẫu nhiên chỉ là tương đối nên có thể tạo điều kiện thuận lợi để \"biến\" ngẫu nhiên phù hợp thực tiễn thành tất nhiên (Giáo trình, tr. 221-222)."
+  },
+  {
+    "id": "V2.37",
+    "c": 2,
+    "n": 37,
+    "lvl": "vua",
+    "q": "Một doanh nghiệp xuất khẩu xây dựng chiến lược tăng trưởng dựa trên xu thế nhu cầu dài hạn của thị trường thế giới, đồng thời vẫn trích lập quỹ dự phòng rủi ro trước biến động bất ngờ của tỷ giá và thiên tai. Cách làm này phản ánh sự vận dụng hài hòa cặp phạm trù nào?",
+    "opts": [
+      "Bản chất và hiện tượng",
+      "Nội dung và hình thức",
+      "Tất nhiên và ngẫu nhiên",
+      "Cái riêng và cái đơn nhất"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Trong thực tiễn phải căn cứ vào cái tất nhiên (xu thế khách quan), đồng thời không bỏ qua cái ngẫu nhiên mà phải có phương án dự phòng sự cố bất ngờ (Giáo trình, tr. 221-222)."
+  },
+  {
+    "id": "V2.38",
+    "c": 2,
+    "n": 38,
+    "lvl": "kho",
+    "q": "So sánh mối quan hệ giữa \"cái chung\" và \"cái tất nhiên\", nhận định nào sau đây là ĐÚNG theo phép biện chứng duy vật?",
+    "opts": [
+      "Cái chung và cái tất nhiên luôn đồng nhất tuyệt đối với nhau trong mọi lĩnh vực tự nhiên và xã hội",
+      "Cái tất nhiên hoàn toàn tách rời với cái chung và chỉ biểu hiện dưới hình thức của cái đơn nhất biệt lập",
+      "Chỉ có cái ngẫu nhiên mới mang tính phổ biến rộng rãi, còn cái tất nhiên luôn chỉ mang tính cá biệt",
+      "Cái chung liên hệ với tất nhiên nhưng không đồng nhất, vì cái chung có thể tồn tại dưới dạng ngẫu nhiên"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Tất nhiên có liên hệ với cái chung, nhưng cái chung không phải lúc nào cũng là tất nhiên, bởi cái chung có thể thể hiện vừa trong hình thức của tất nhiên vừa trong hình thức của ngẫu nhiên (Giáo trình, tr. 221)."
+  },
+  {
+    "id": "V2.39",
+    "c": 2,
+    "n": 39,
+    "lvl": "vua",
+    "q": "Khi cải cách một tổ chức, một nhóm đề xuất giữ nguyên hoàn toàn bộ máy quản trị cũ đã chật hẹp bất chấp quy mô hoạt động tăng gấp nhiều lần; nhóm khác lại đòi xóa sạch mọi quy chế cũ dù một số vẫn còn phát huy tác dụng tốt. Theo V.I.Lênin về ý nghĩa phương pháp luận của cặp phạm trù nội dung và hình thức, cả hai nhóm đều sai lầm vì sao?",
+    "opts": [
+      "Cần linh hoạt dùng cả hình thức mới và cải biến hình thức cũ, chống cả bảo thủ lẫn nóng vội xóa bỏ",
+      "Vì hình thức bao giờ cũng giữ vai trò quyết định nội dung nên mọi cải cách không được thay đổi hình thức",
+      "Vì mỗi nội dung luôn chỉ tương ứng duy nhất với một hình thức cố định trong suốt quá trình tồn tại",
+      "Vì nội dung và hình thức tồn tại độc lập nên việc đổi mới hình thức không ảnh hưởng gì tới nội dung"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "V.I.Lênin kịch liệt phê phán cả thái độ bảo thủ chỉ thừa nhận hình thức cũ lẫn thái độ nóng vội phủ nhận tùy tiện vai trò hình thức cũ trong hoàn cảnh mới (Giáo trình, tr. 225)."
+  },
+  {
+    "id": "V2.40",
+    "c": 2,
+    "n": 40,
+    "lvl": "kho",
+    "q": "Theo Giáo trình, trong quá trình nhận thức sự vật, phạm trù \"nội dung\" và phạm trù \"hình thức\" lần lượt trả lời cho hai câu hỏi nhận thức nào, và hình thức không chỉ là vỏ ngoài mà còn bao hàm yếu tố gì?",
+    "opts": [
+      "Nội dung trả lời \"đối tượng ở đâu?\", hình thức trả lời \"khi nào?\"; hình thức chỉ là dáng vẻ bề ngoài",
+      "Nội dung trả lời \"đối tượng là gì?\", hình thức trả lời \"như thế nào?\"; gồm cả cấu trúc liên hệ bên trong",
+      "Nội dung trả lời \"vì sao có nó?\", hình thức trả lời \"đi về đâu?\"; hình thức tách rời hoàn toàn nội dung",
+      "Nội dung và hình thức cùng trả lời một câu hỏi duy nhất về kích thước và khối lượng của đối tượng"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Hình thức không chỉ là cái biểu hiện bên ngoài mà còn là cấu trúc bên trong bền vững giữa các yếu tố nội dung; nội dung trả lời \"đối tượng là gì?\", hình thức trả lời \"đối tượng là như thế nào?\" (Giáo trình, tr. 222-223)."
+  },
+  {
+    "id": "V2.41",
+    "c": 2,
+    "n": 41,
+    "lvl": "vua",
+    "q": "C.Mác nhận định: \"Nếu hình thái biểu hiện và bản chất của sự vật trực tiếp đồng nhất với nhau, thì mọi khoa học sẽ trở nên thừa\". Luận điểm này cảnh báo điều gì trong hoạt động nhận thức và đánh giá con người, hiện tượng xã hội?",
+    "opts": [
+      "Hiện tượng bề ngoài hoàn toàn tách biệt bản chất nên người nghiên cứu không cần quan sát hiện tượng",
+      "Khoa học chỉ nên khảo sát các hiện tượng bề ngoài dễ thấy vì bản chất ẩn sâu là cái bất khả tri",
+      "Không được dừng ở vẻ bề ngoài vốn có thể xuyên tạc bản chất, mà phải phân tích sâu tìm ra bản chất",
+      "Bản chất của sự vật luôn bất biến tuyệt đối nên một khi nhận thức được thì không cần kiểm chứng lại"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Hiện tượng thường biểu hiện bản chất dưới hình thức bị cải biến, thậm chí xuyên tạc bởi hoàn cảnh cụ thể; vì vậy không thể chỉ nhìn bề ngoài mà phải đi sâu làm sáng tỏ bản chất bên trong (Giáo trình, tr. 226-227)."
+  },
+  {
+    "id": "V2.42",
+    "c": 2,
+    "n": 42,
+    "lvl": "kho",
+    "q": "Trong giai đoạn trước, một loại vi khuẩn gây bệnh rất nhạy cảm với kháng sinh X nên phác đồ cũ đạt hiệu quả cao. Nay do đột biến gen, bản chất sinh học của chủng vi khuẩn đã thay đổi thành kháng thuốc, nhưng bác sĩ vẫn giữ nguyên phác đồ cũ. Sai lầm này vi phạm yêu cầu phương pháp luận nào của cặp phạm trù bản chất và hiện tượng?",
+    "opts": [
+      "Khi bản chất đối tượng đã biến đổi sang dạng khác thì phải thay đổi phương pháp tác động cho phù hợp",
+      "Vì bản chất tương đối ổn định hơn hiện tượng nên khi xuất hiện kháng thuốc vẫn không cần đổi phác đồ",
+      "Cần tách rời bản chất sinh học của chủng vi khuẩn khỏi mọi triệu chứng lâm sàng bên ngoài của bệnh nhân",
+      "Cần coi mọi sự thay đổi bản chất ở cấp độ vi sinh chỉ là hiện tượng nhất thời không cần can thiệp"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Khi mâu thuẫn bên trong được giải quyết làm biến đổi bản chất đối tượng sang dạng khác thì các phương pháp áp dụng trước đây cũng phải thay đổi cho phù hợp bản chất mới (Giáo trình, tr. 228)."
+  },
+  {
+    "id": "V2.43",
+    "c": 2,
+    "n": 43,
+    "lvl": "kho",
+    "q": "Một tỉnh miền núi dự định lập kế hoạch phát triển kinh tế 5 năm tới. Có hai phương án: (1) phát triển nông nghiệp dược liệu dựa trên thổ nhưỡng, khí hậu và kỹ thuật sẵn có; (2) kỳ vọng trúng thưởng nguồn tài trợ ngẫu nhiên từ bên ngoài để xây trung tâm tài chính quốc tế. Dưới góc độ phân loại \"khả năng thực\" và \"khả năng hình thức\", nhận xét nào đúng?",
+    "opts": [
+      "Cả hai phương án đều là khả năng thực nên có giá trị như nhau khi xây dựng kế hoạch phát triển",
+      "Phương án (2) là khả năng cụ thể vì đã sẵn sàng mọi điều kiện, còn phương án (1) là khả năng trừu tượng",
+      "Trong quản lý kinh tế nên ưu tiên khả năng hình thức vì nó tạo ra bước nhảy nhanh hơn khả năng thực",
+      "Phương án (1) là khả năng thực để lập kế hoạch, còn phương án (2) là khả năng hình thức do ngẫu nhiên"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Khả năng thực do các thuộc tính, mối liên hệ tất nhiên quy định nên làm cơ sở lập kế hoạch; khả năng hình thức do ngẫu nhiên quy định, không thể làm cơ sở cho hoạt động có kế hoạch (Giáo trình, tr. 231)."
+  },
+  {
+    "id": "V2.44",
+    "c": 2,
+    "n": 44,
+    "lvl": "kho",
+    "q": "Vận dụng sự phân biệt giữa \"khả năng cụ thể\" và \"khả năng trừu tượng\" trong cặp phạm trù khả năng và hiện thực, khi lập kế hoạch giải quyết các nhiệm vụ thực tiễn trước mắt đã chín muồi, chủ thể phải xuất phát từ loại khả năng nào?",
+    "opts": [
+      "Xuất phát từ khả năng trừu tượng vì nó thể hiện tầm nhìn dài hạn ở tương lai xa",
+      "Xuất phát từ khả năng cụ thể vì ở hiện tại đã có đủ điều kiện để thực hiện",
+      "Xuất phát từ khả năng hình thức để tăng tính linh hoạt cho các kế hoạch ngắn hạn",
+      "Xuất phát từ mong muốn chủ quan rồi mới đi tìm kiếm điều kiện khách quan tương ứng"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Khả năng cụ thể là khả năng hiện đã đủ điều kiện thực hiện; để lập kế hoạch trước mắt giải quyết nhiệm vụ đã chín muồi phải xuất phát từ khả năng cụ thể, không thể căn cứ vào khả năng trừu tượng (Giáo trình, tr. 231)."
+  },
+  {
+    "id": "V2.45",
+    "c": 2,
+    "n": 45,
+    "lvl": "vua",
+    "q": "Một sinh viên có đầy đủ năng lực tư duy và điều kiện học tập để đạt học bổng xuất sắc (khả năng khách quan), nhưng suốt học kỳ không chịu ôn bài mà chỉ ngồi chờ kết quả tự đến. Kết cục không đạt học bổng của sinh viên này minh họa trực tiếp nguyên tắc nào trong mối quan hệ giữa khả năng và hiện thực?",
+    "opts": [
+      "Trong xã hội, khả năng chỉ thành hiện thực qua hoạt động thực tiễn và nỗ lực chủ quan",
+      "Trong đời sống xã hội, mọi khả năng khách quan đều tự động chuyển hóa thành hiện thực",
+      "Trong nhận thức và hành động chỉ cần dựa vào khả năng mà không cần căn cứ vào hiện thực",
+      "Khả năng và hiện thực tồn tại đối lập tuyệt đối nên không thể chuyển hóa sang nhau"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Trong phát triển xã hội, khả năng khách quan không tự động thành hiện thực; hiện thực tốt đẹp chỉ sinh thành nhờ hoạt động thực tiễn kết hợp điều kiện khách quan với nỗ lực chủ quan (Giáo trình, tr. 232, 234)."
+  },
+  {
+    "id": "V2.46",
+    "c": 2,
+    "n": 46,
+    "lvl": "kho",
+    "q": "Một miếng đất quy hoạch ven đô có hai khả năng: xây khu công nghiệp nặng hoặc xây khu bảo tồn sinh thái tự nhiên; nếu thực hiện phương án này thì phương án kia sẽ bị triệt tiêu hoàn toàn. Theo Giáo trình, đây là mối quan hệ giữa hai loại khả năng nào?",
+    "opts": [
+      "Khả năng tương hợp",
+      "Khả năng chức năng",
+      "Khả năng loại trừ",
+      "Khả năng hình thức"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Khảo sát khả năng qua quan hệ mâu thuẫn chia thành khả năng loại trừ (thực hiện nó khiến khả năng khác bị triệt tiêu) và khả năng tương hợp (không thủ tiêu khả năng khác) (Giáo trình, tr. 232)."
+  },
+  {
+    "id": "V2.47",
+    "c": 2,
+    "n": 47,
+    "lvl": "kho",
+    "q": "Con người không thể hủy bỏ quy luật vạn vật hấp dẫn của tự nhiên, nhưng bằng cách nhận thức đúng nó và vận dụng quy luật phản lực khí động học, con người đã chế tạo được máy bay và tàu vũ trụ bay khỏi Trái Đất. Thực tế này minh chứng sâu sắc điều gì về nhận thức và vận dụng quy luật khách quan?",
+    "opts": [
+      "Con người hoàn toàn có thể dùng ý chí sáng tạo ra quy luật tự nhiên mới và xóa bỏ quy luật cũ",
+      "Các quy luật khoa học trong sách vở luôn giữ vai trò quyết định sự tồn tại của quy luật khách quan",
+      "Con người mãi mãi là nô lệ của \"tính tất yếu mù quáng\" dù trình độ khoa học kỹ thuật phát triển",
+      "Hiểu quy luật khách quan giúp con người dựa vào nó hoặc dùng quy luật này kiềm chế tác động quy luật khác"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "V.I.Lênin chỉ rõ: khi hiểu quy luật khách quan, con người thoát khỏi \"tính tất yếu mù quáng\", tổ chức hoạt động phù hợp và có thể nhờ một số quy luật kiềm chế, vô hiệu hóa tác động của quy luật khác (Giáo trình, tr. 235)."
+  },
+  {
+    "id": "V2.48",
+    "c": 2,
+    "n": 48,
+    "lvl": "vua",
+    "q": "Kim cương rất cứng còn than chì lại rất mềm dù cả hai đều được cấu tạo từ cùng một nguyên tố hóa học là cácbon; tương tự, cùng một nhóm nhân sự nhưng khi sắp xếp lại cơ cấu tổ chức hợp lý thì năng suất và sức mạnh của tập thể thay đổi hẳn về chất. Từ quy luật lượng - chất, điều này chứng minh bài học phương pháp luận nào?",
+    "opts": [
+      "Sự biến đổi về chất của sự vật chỉ phụ thuộc duy nhất vào việc gia tăng số lượng yếu tố cấu thành",
+      "Chất còn do phương thức liên kết quy định, nên cần biết tác động vào kết cấu để tạo ra chất mới",
+      "Phương thức liên kết giữa các bộ phận chỉ làm đổi hình dáng bên ngoài chứ không tác động đến chất",
+      "Mọi sự vật được tạo nên từ cùng một thành phần vật chất thì tất yếu có cùng một chất giống nhau"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Chất còn do phương thức liên kết (kết cấu) giữa các yếu tố tạo thành quy định (ví dụ kim cương - than chì, tập thể); từ đó phải biết lựa chọn phương pháp tác động vào phương thức liên kết (Giáo trình, tr. 239-240, 245)."
+  },
+  {
+    "id": "V2.49",
+    "c": 2,
+    "n": 49,
+    "lvl": "vua",
+    "q": "Xét hai mối quan hệ khác nhau đối với cùng một đối tượng là con người: khi so sánh với loài vật, khả năng chế tạo công cụ và tư duy là thuộc tính cơ bản làm nên chất \"người\"; nhưng khi phân biệt giữa các công dân cụ thể với nhau trong điều tra hình sự, dấu vân tay và nhân dạng lại trở thành thuộc tính cơ bản. Ví dụ này trong Giáo trình khẳng định điều gì?",
+    "opts": [
+      "Sự phân chia thuộc tính cơ bản hay không cơ bản và xác định chất mang tính tương đối theo quan hệ cụ thể",
+      "Mỗi sự vật hiện tượng chỉ sở hữu duy nhất một chất bất biến trong mọi hệ quy chiếu và mối quan hệ",
+      "Thuộc tính cơ bản của sự vật hoàn toàn do cảm xúc và ý muốn chủ quan của người quan sát tự gán ghép",
+      "Giữa con người và giới động vật bậc cao hoàn toàn không tồn tại bất kỳ thuộc tính chung nào về sinh học"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Thuộc tính chỉ bộc lộ qua các mối liên hệ cụ thể nên sự phân chia thuộc tính cơ bản và không cơ bản mang tính tương đối; mỗi sự vật có thể có nhiều chất (Giáo trình, tr. 238-239)."
+  },
+  {
+    "id": "V2.50",
+    "c": 2,
+    "n": 50,
+    "lvl": "kho",
+    "q": "So sánh sự chuyển biến từ loài vượn cổ thành con người (kéo dài hàng triệu năm qua tích lũy dần yếu tố mới, loại bỏ dần yếu tố cũ) với sự phát nổ của một khối lượng chất phóng xạ khi đạt tới khối lượng tới hạn. Theo cách phân loại bước nhảy căn cứ vào thời gian và cơ chế thay đổi chất, hai hiện tượng này lần lượt thuộc loại nào?",
+    "opts": [
+      "Bước nhảy tức thời và bước nhảy cục bộ",
+      "Bước nhảy cục bộ và bước nhảy toàn bộ",
+      "Bước nhảy đột biến và bước nhảy tuần hoàn",
+      "Bước nhảy dần dần và bước nhảy tức thời"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Căn cứ vào thời gian và cơ chế thay đổi chất, có bước nhảy tức thời (biến đổi mau chóng ở mọi bộ phận) và bước nhảy dần dần (tích lũy dần yếu tố chất mới, loại bỏ dần yếu tố chất cũ) (Giáo trình, tr. 243)."
+  },
+  {
+    "id": "V2.51",
+    "c": 2,
+    "n": 51,
+    "lvl": "vua",
+    "q": "Một doanh nghiệp sau khi tích lũy đủ vốn, nhân lực và công nghệ (đạt điểm nút) đã chuyển đổi mô hình từ xưởng sản xuất thủ công lên nhà máy tự động hóa hiện đại (chất mới). Ngay sau đó, quy mô sản lượng và tốc độ tăng trưởng của doanh nghiệp tăng vọt gấp chục lần so với trước. Diễn biến sau bước nhảy này minh họa chiều tác động nào của quy luật lượng - chất?",
+    "opts": [
+      "Chất mới sau khi hình thành sẽ ổn định tĩnh tại tuyệt đối và chấm dứt mọi sự biến đổi về lượng",
+      "Mọi sự thay đổi nhỏ nhất về lượng đều lập tức phá vỡ độ cũ ngay từ giai đoạn khởi đầu",
+      "Chất mới ra đời tác động trở lại, tạo ra lượng mới và quy định quy mô, tốc độ biến đổi mới của lượng",
+      "Bước nhảy về chất là sự gián đoạn tuyệt đối làm kết thúc vĩnh viễn chuỗi vận động của sự vật"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Quy luật còn nói lên chiều ngược lại: khi chất mới khẳng định mình, nó tạo ra lượng mới phù hợp và tiếp tục tác động trở lại duy trì sự thay đổi mới của lượng (Giáo trình, tr. 242-243)."
+  },
+  {
+    "id": "V2.52",
+    "c": 2,
+    "n": 52,
+    "lvl": "kho",
+    "q": "Trong quy luật thống nhất và đấu tranh của các mặt đối lập, khái niệm \"thống nhất giữa các mặt đối lập\" KHÔNG bao gồm khía cạnh nào sau đây?",
+    "opts": [
+      "Các mặt đối lập cần đến nhau, nương tựa vào nhau làm tiền đề tồn tại cho nhau",
+      "Các mặt đối lập tác động ngang nhau, cân bằng biểu hiện cuộc đấu tranh giữa mới và cũ",
+      "Giữa các mặt đối lập có yếu tố tương đồng, đồng nhất để có thể chuyển hóa vào nhau",
+      "Các mặt đối lập triệt tiêu mọi khác biệt và chấm dứt vĩnh viễn sự đấu tranh lẫn nhau"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Thống nhất giữa các mặt đối lập gồm 3 khía cạnh (nương tựa nhau, tác động ngang bằng, có yếu tố tương đồng để chuyển hóa) và không tách rời sự khác nhau, đấu tranh (Giáo trình, tr. 246-247)."
+  },
+  {
+    "id": "V2.53",
+    "c": 2,
+    "n": 53,
+    "lvl": "vua",
+    "q": "Trong chiến lược phát triển đất nước, Đảng ta luôn xác định \"nội lực là quyết định, ngoại lực là quan trọng\" và phải phát huy nội lực để tranh thủ, chuyển hóa hiệu quả các nguồn lực từ hội nhập quốc tế. Quan điểm này vận dụng trực tiếp mối quan hệ giữa loại mâu thuẫn nào?",
+    "opts": [
+      "Mâu thuẫn bên trong giữ vai trò quyết định và mâu thuẫn bên ngoài phát huy tác dụng qua bên trong",
+      "Mâu thuẫn đối kháng lợi ích cơ bản và mâu thuẫn không đối kháng trong xã hội có giai cấp",
+      "Mâu thuẫn thứ yếu tạm thời và mâu thuẫn không cơ bản trong lĩnh vực đời sống tinh thần",
+      "Mâu thuẫn chủ quan trong tư tưởng và mâu thuẫn giả tạo nảy sinh do nhận thức phiến diện"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Mâu thuẫn bên trong quy định trực tiếp sự vận động, phát triển của sự vật; mâu thuẫn bên ngoài tuy có ảnh hưởng nhưng phải thông qua mâu thuẫn bên trong mới phát huy tác dụng (Giáo trình, tr. 248-249)."
+  },
+  {
+    "id": "V2.54",
+    "c": 2,
+    "n": 54,
+    "lvl": "kho",
+    "q": "Trong một công ty đang cạnh tranh gay gắt, có mâu thuẫn giữa bộ phận thiết kế và bộ phận sản xuất về quy trình chuẩn hóa sản phẩm (cùng chung mục tiêu phát triển công ty). Nếu ban lãnh đạo giải quyết mâu thuẫn này bằng cách \"dĩ hòa vi quý\", che giấu không dám đối mặt tranh luận để tìm giải pháp chung, cách làm đó mắc sai lầm nào theo quy luật mâu thuẫn?",
+    "opts": [
+      "Đẩy mạnh đấu tranh quá gay gắt làm phá vỡ hoàn toàn sự thống nhất nội bộ doanh nghiệp",
+      "Điều hòa mâu thuẫn, đi ngược nguyên tắc giải quyết mâu thuẫn bằng đấu tranh thích hợp",
+      "Nhầm lẫn mâu thuẫn nội bộ không đối kháng thành mâu thuẫn đối kháng giai cấp gay gắt",
+      "Chủ quan nóng vội giải quyết mâu thuẫn khi các điều kiện khách quan đã quá chín muồi"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Nguyên tắc phương pháp luận của quy luật mâu thuẫn đòi hỏi giải quyết mâu thuẫn bằng đấu tranh giữa các mặt đối lập (với hình thức phù hợp từng loại mâu thuẫn), không điều hòa mâu thuẫn (Giáo trình, tr. 251)."
+  },
+  {
+    "id": "V2.55",
+    "c": 2,
+    "n": 55,
+    "lvl": "vua",
+    "q": "Khi chuyển đổi một doanh nghiệp truyền thống sang mô hình doanh nghiệp số, ban giám đốc giữ nguyên si toàn bộ quy trình duyệt giấy tờ cũ rườm rà song song với phần mềm mới, khiến công việc càng chồng chéo, trì trệ. Theo quy luật phủ định của phủ định, thái độ \"giữ nguyên si cái cũ đã lỗi thời\" này thuộc kiểu kế thừa nào?",
+    "opts": [
+      "Kế thừa biện chứng nhằm cải tạo các yếu tố hợp lý của cái cũ để phục vụ cái mới",
+      "Phủ định sạch trơn nhằm xóa bỏ toàn bộ nền tảng tổ chức của doanh nghiệp cũ",
+      "Kế thừa siêu hình khi giữ lại nguyên si cả yếu tố lạc hậu đang cản trở phát triển",
+      "Phủ định của phủ định nhằm hoàn thành một chu kỳ phát triển trên cơ sở cao hơn"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Kế thừa siêu hình là giữ lại nguyên si những gì đã có, không rũ bỏ yếu tố lạc hậu lỗi thời vốn đang ngáng đường, ngăn cản sự phát triển tiếp theo của đối tượng mới (Giáo trình, tr. 253)."
+  },
+  {
+    "id": "V2.56",
+    "c": 2,
+    "n": 56,
+    "lvl": "kho",
+    "q": "Trong tiến trình phát triển từ xã hội cũ sang xã hội mới, Giáo trình đề cập đến vai trò của \"khâu trung gian\" (cái trung giới theo Hegel) trong kế thừa biện chứng. Bản chất của khâu trung gian này là gì?",
+    "opts": [
+      "Giai đoạn đứng im tuyệt đối, hoàn toàn không còn tồn tại cuộc đấu tranh giữa cái cũ và cái mới",
+      "Sự quay trở lại y nguyên trạng thái ban đầu của sự vật cũ trên cùng một mặt phẳng phát triển",
+      "Giai đoạn đã hoàn tất mọi bước nhảy nên không còn giữ lại bất kỳ yếu tố hay tàn dư nào của cái cũ",
+      "Bước chuyển quá độ vừa có yếu tố cũ đang mất đi, vừa có yếu tố mới trưởng thành và cải tạo cái hợp lý"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Trong cái trung giới (khâu trung gian, bước chuyển quá độ) chứa đựng cả yếu tố cũ lỗi thời đang dần mất đi và yếu tố mới đang trưởng thành, đồng thời cải tạo mạnh mẽ yếu tố còn phù hợp từ cái cũ (Giáo trình, tr. 253)."
+  },
+  {
+    "id": "V2.57",
+    "c": 2,
+    "n": 57,
+    "lvl": "vua",
+    "q": "Khi sự nghiệp cải cách ở một quốc gia gặp bước ngoặt quanh co, có lúc tạm thời chững lại hoặc vấp váp trước khó khăn mới, một số người tỏ ra bi quan và cho rằng toàn bộ con đường tiến bộ là sai lầm. Vận dụng ý nghĩa phương pháp luận của quy luật phủ định của phủ định, thái độ nhận thức nào là khoa học?",
+    "opts": [
+      "Phát triển luôn đi theo đường thẳng tắp, nên mọi sự vấp váp đều chứng tỏ mục tiêu ban đầu sai lầm",
+      "Phát triển đi theo đường xoáy ốc quanh co, có thể thụt lùi tạm thời nhưng xu hướng chung vẫn tiến lên",
+      "Phát triển là vòng tròn khép kín nên trước sau gì lịch sử xã hội cũng quay về đúng điểm xuất phát cũ",
+      "Trong đời sống xã hội, cái mới tự phát chiến thắng cái cũ nên con người không cần hành động có ý thức"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Quy luật phủ định của phủ định giúp nhận thức phát triển là quá trình quanh co, phức tạp, không thẳng tắp và có thể có thụt lùi tạm thời nhưng khuynh hướng chung vẫn tiến lên theo đường xoáy ốc (Giáo trình, tr. 254, 256)."
+  },
+  {
+    "id": "V2.58",
+    "c": 2,
+    "n": 58,
+    "lvl": "kho",
+    "q": "Khi phân tích khái niệm \"khách thể nhận thức\" và \"đối tượng nhận thức\" trong lý luận nhận thức duy vật biện chứng, nhận định nào sau đây là CHÍNH XÁC?",
+    "opts": [
+      "Khách thể nhận thức là bộ phận hiện thực nằm trong miền nhận thức (vật chất hay tinh thần) và rộng hơn đối tượng",
+      "Khách thể nhận thức hoàn toàn đồng nhất với toàn bộ thế giới hiện thực khách quan rộng lớn trong vũ trụ",
+      "Khách thể nhận thức chỉ bao gồm các vật thể vật chất hữu hình, tuyệt đối không thể là tư duy hay tinh thần",
+      "Khách thể nhận thức mang tính bất biến trong suốt lịch sử, không thay đổi theo trình độ phát triển thực tiễn"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Khách thể nhận thức không đồng nhất với toàn bộ hiện thực khách quan, có thể là vật chất hoặc tư duy/tinh thần, mang tính lịch sử - xã hội và rộng hơn đối tượng nhận thức (Giáo trình, tr. 265)."
+  },
+  {
+    "id": "V2.59",
+    "c": 2,
+    "n": 59,
+    "lvl": "vua",
+    "q": "Các nhà vật lý xây dựng máy gia tốc hạt lớn LHC để tạo ra những vụ va chạm hạt ở mức năng lượng cực cao không sẵn có trên mặt đất nhằm kiểm chứng sự tồn tại của hạt Higgs. Hoạt động này thuộc hình thức cơ bản nào của thực tiễn và có đặc điểm nổi bật gì?",
+    "opts": [
+      "Hoạt động sản xuất vật chất nhằm trực tiếp tạo ra của cải và tư liệu tiêu dùng hàng ngày",
+      "Hoạt động chính trị - xã hội nhằm cải biến các quan hệ quyền lực và thiết chế nhà nước",
+      "Hoạt động tư duy trừu tượng thuần túy không thuộc phạm vi hoạt động thực tiễn vật chất",
+      "Thực nghiệm khoa học: con người chủ động tạo điều kiện không sẵn có để nghiên cứu theo mục đích"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Thực nghiệm khoa học là hình thức đặc biệt của thực tiễn, trong đó con người chủ động tạo ra các điều kiện không có sẵn trong tự nhiên để nghiên cứu theo mục đích đề ra (Giáo trình, tr. 270)."
+  },
+  {
+    "id": "V2.60",
+    "c": 2,
+    "n": 60,
+    "lvl": "kho",
+    "q": "Trong lịch sử khoa học, cơ học Newton từng được thực tiễn kiểm chứng là đúng đắn suốt hàng trăm năm, nhưng đến đầu thế kỷ XX thực tiễn thí nghiệm tốc độ gần ánh sáng lại cho thấy giới hạn của nó và mở đường cho thuyết tương đối Einstein. Sự kiện này giải thích điều gì về \"tính tuyệt đối\" và \"tính tương đối\" của thực tiễn với tư cách tiêu chuẩn chân lý?",
+    "opts": [
+      "Thực tiễn không còn là tiêu chuẩn duy nhất của chân lý mà cần thay bằng sự đồng thuận của số đông",
+      "Do thực tiễn mang tính tương đối nên toàn bộ thành tựu khoa học trước đây đều là sai lầm hoàn toàn",
+      "Thực tiễn là tiêu chuẩn khách quan duy nhất nhưng luôn phát triển nên không xác nhận vĩnh viễn một lần",
+      "Chỉ có suy luận lôgích hình thức mới có tính tuyệt đối, còn thực tiễn hoàn toàn mang tính chủ quan"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Thực tiễn là tiêu chuẩn chân lý vừa có tính tuyệt đối (tiêu chuẩn khách quan duy nhất) vừa có tính tương đối (bản thân thực tiễn luôn phát triển nên không xác nhận hay bác bỏ hoàn toàn một lần là xong) (Giáo trình, tr. 273)."
+  },
+  {
+    "id": "V2.61",
+    "c": 2,
+    "n": 61,
+    "lvl": "vua",
+    "q": "Sau khi rời khỏi phòng trưng bày ô tô điện, khách hàng vẫn có thể hình dung lại khá rõ nét dáng vẻ, màu sắc và nội thất của chiếc xe đó trong đầu dù chiếc xe không còn trực tiếp tác động vào giác quan nữa. Hình ảnh này thuộc hình thức nào của quá trình nhận thức?",
+    "opts": [
+      "Cảm giác: phản ánh từng thuộc tính riêng lẻ khi vật tác động trực tiếp vào giác quan",
+      "Biểu tượng: tái hiện hình ảnh sự vật trong óc và là khâu trung gian lên nhận thức lý tính",
+      "Tri giác: tổng hợp trực tiếp nhiều cảm giác tại thời điểm đang quan sát trực tiếp sự vật",
+      "Khái niệm: hình thức tư duy trừu tượng phản ánh những thuộc tính bản chất chung của sự vật"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Biểu tượng là hình ảnh sự vật được tái hiện trong óc khi sự vật không trực tiếp tác động vào giác quan; là hình thức cao nhất của nhận thức cảm tính và khâu trung gian lên lý tính (Giáo trình, tr. 275-276)."
+  },
+  {
+    "id": "V2.62",
+    "c": 2,
+    "n": 62,
+    "lvl": "kho",
+    "q": "Trong một doanh nghiệp, người thứ nhất chỉ tin vào những gì mắt thấy tai nghe tại xưởng, coi thường phân tích dữ liệu và lý thuyết quản trị; người thứ hai lại chỉ ngồi phòng lạnh xây dựng mô hình toán học trừu tượng mà không bao giờ khảo sát thực tế sản xuất. Dưới góc độ quan hệ giữa nhận thức cảm tính và nhận thức lý tính, hai người này lần lượt sa vào khuynh hướng sai lầm nào?",
+    "opts": [
+      "Chủ nghĩa duy cảm và chủ nghĩa duy lý",
+      "Chủ nghĩa duy lý và chủ nghĩa duy cảm",
+      "Thuyết khả tri và thuyết bất khả tri",
+      "Phép biện chứng và chủ nghĩa siêu hình"
+    ],
+    "ans": 0,
+    "err": false,
+    "exp": "Cường điệu nhận thức cảm tính, hạ thấp lý tính rơi vào chủ nghĩa duy cảm; ngược lại, cường điệu thái quá nhận thức lý tính, hạ thấp cảm tính rơi vào chủ nghĩa duy lý (Giáo trình, tr. 279)."
+  },
+  {
+    "id": "V2.63",
+    "c": 2,
+    "n": 63,
+    "lvl": "vua",
+    "q": "Một nhà nghiên cứu quan sát 500 doanh nghiệp áp dụng chuyển đổi số thành công và rút ra nhận định khái quát cho cả ngành; sau đó, một chuyên gia khác lấy quy luật chung của ngành để phân tích dự báo cho một doanh nghiệp cụ thể. Hai thao tác tư duy lý tính này lần lượt là loại hình suy lý nào?",
+    "opts": [
+      "Suy lý diễn dịch (từ chung đến riêng) và suy lý quy nạp (từ riêng đến chung)",
+      "Phán đoán đơn nhất về từng đối tượng và phán đoán đặc thù về một nhóm",
+      "Suy lý quy nạp (từ cái riêng đến cái chung) và suy lý diễn dịch (từ cái chung đến cái riêng)",
+      "Tri giác tổng hợp trực tiếp và biểu tượng tái hiện cảm tính trong trí nhớ"
+    ],
+    "ans": 2,
+    "err": false,
+    "exp": "Quy nạp đi từ tri thức về riêng từng đối tượng khái quát thành tri thức chung; diễn dịch đi từ tri thức chung rút ra kết luận về riêng từng đối tượng (Giáo trình, tr. 278)."
+  },
+  {
+    "id": "V2.64",
+    "c": 2,
+    "n": 64,
+    "lvl": "kho",
+    "q": "Trên mạng xã hội, một thông tin sai lệch nhận được hàng triệu lượt thích và sự tán thành của số đông, đồng thời mang lại lợi nhuận lớn cho người đăng tải. Nếu có người cho rằng \"cái gì được số đông tán thành và có ích cho mình thì đó là chân lý\", quan điểm này vi phạm trực tiếp tính chất nào của chân lý theo triết học Mác - Lênin?",
+    "opts": [
+      "Tính tương đối của chân lý khi cho rằng tri thức luôn biến đổi theo cảm xúc cộng đồng",
+      "Tính trừu tượng của chân lý khi tách rời tri thức khỏi các điều kiện lịch sử cụ thể",
+      "Tính cảm tính của chân lý khi khẳng định tri thức chỉ được xác nhận qua giác quan",
+      "Tính khách quan của chân lý vì chân lý phù hợp thực tại, không lệ thuộc số đông hay lợi ích"
+    ],
+    "ans": 3,
+    "err": false,
+    "exp": "Chân lý bao giờ cũng khách quan: chỉ phụ thuộc vào thực tại khách quan và được thực tiễn kiểm nghiệm, không phụ thuộc số đông, lợi ích hay sự quy ước (Giáo trình, tr. 272, 281)."
+  },
+  {
+    "id": "V2.65",
+    "c": 2,
+    "n": 65,
+    "lvl": "kho",
+    "q": "Khẳng định \"nước sôi ở 100°C\" chỉ đúng trong điều kiện áp suất tiêu chuẩn 1 atm với nước nguyên chất; lên đỉnh núi cao áp suất thấp hơn thì nước sôi ở nhiệt độ thấp hơn. Ví dụ này minh họa rõ nhất tính chất nào của chân lý và đòi hỏi nguyên tắc phương pháp luận gì?",
+    "opts": [
+      "Tính tương đối cực đoan, dẫn tới phủ nhận hoàn toàn tính khách quan của tri thức khoa học",
+      "Tính cụ thể của chân lý, đòi hỏi quán triệt quan điểm lịch sử - cụ thể và sáng tạo",
+      "Tính chủ quan của chân lý, khẳng định định luật vật lý tùy thuộc vị trí người quan sát",
+      "Tính giáo điều của chân lý, đòi hỏi áp dụng cứng nhắc thông số 100°C cho mọi độ cao"
+    ],
+    "ans": 1,
+    "err": false,
+    "exp": "Không có chân lý trừu tượng, chung chung; chân lý luôn cụ thể gắn với điều kiện, không gian, thời gian xác định, do đó đòi hỏi quan điểm lịch sử - cụ thể và sáng tạo (Giáo trình, tr. 282-283)."
+  }
+]
